@@ -165,6 +165,44 @@ are in `docs/i18n.md`.
   - Model codes and series names.
   - `product_image.caption_md`, which renders nowhere.
 
+## Writing a scheduled piece
+
+Two checks bracket every piece in `docs/content-schedule-2026-q4.md`, new or improved.
+
+**Before writing, read the results page, once per edition.** Search the edition's own term
+from the keyword map: Google set to Malaysia, or Ubersuggest's SERP analysis (Malaysia). Open
+the top three to five results and note:
+
+- **Format**: a buying guide, a category page, a recipe carousel, a how-to, a video. Match it.
+- **AI Overview, featured snippet, People Also Ask**: whether each appears, and what the AI
+  Overview already says. A page that only repeats it earns no click. The People Also Ask
+  questions are the FAQ's first candidates.
+- **What every result covers**, which the reader expects, and **what is stale or missing**.
+- **What only VATTI can add**: the model's own specs and dimension drawings, the fit checker,
+  the steam and air fry modes, dealers near the reader.
+
+Put the notes, five bullets per edition, in the commit message body (there are no PRs here).
+
+**Before committing, a fresh session reviews the built page.** The session that wrote it
+remembers what it meant to write, not what rendered. Give a subagent only the schedule row,
+the results-page notes and the page on a running build (`pnpm build && pnpm start -p 3900`, or
+a preview deployment). Not the drafting conversation. It reads every edition and checks:
+
+1. The question is answered in the first paragraph.
+2. No other brand is named, and there are no prices, running costs or installation copy.
+3. Every figure is one VATTI publishes for that model, never borrowed from another model.
+4. Every model mentioned links to its product page, and the piece links up to its pillar.
+5. It covers what the results-page notes say every result covers, and has the thing only
+   VATTI can add.
+6. Each edition targets its own keyword-map term, and has the same blocks as the English:
+   every table, FAQ, image and product link. A dropped block raises no error and only shows
+   on the page.
+
+It returns defects, each naming the section, what is wrong and the fix ("FAQ 2: the 90 cm
+width is the V929's, not this hood's. Use its own drawing or cut it"), not "make it more
+engaging". Fix only those sections, review them again, **two rounds at most**, and list
+anything still open in the commit message under **Open** for the owner.
+
 ## Conventions
 
 - **Queries live in `src/lib/queries/`**, one file per entity, each exporting plain functions that
