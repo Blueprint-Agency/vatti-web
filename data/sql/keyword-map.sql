@@ -182,3 +182,12 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Firecrawl KL', '2026-11-05',
    'Nothing measures on Ubersuggest MY zh (蒸蛋糕, 马来糕). Malaysian bakers title it 蒸巧克力蛋糕 and 蒸润湿巧克力蛋糕 (Kathrine Kwa, TSL, Oriental Cuisine).');
 
+-- N14, Chinese steamed egg (content schedule, December). English target
+-- recorded in the article header, see piece-n14-steamed-egg.sql.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:chinese-steamed-egg-recipe', 'ms-MY', 'telur kukus', 'resepi telur kukus', 390, 'volume',
+   'Ubersuggest MY ms; Firecrawl KL', '2026-12-02',
+   'SD 24; resepi telur kukus 170, SD 14. The loanword steam egg measures 2,900 in the Malay data, so the title carries it. telur stim and telur kukus cina 50 each; telur kukus chinese style 20, but page one titles the dish that way (Rasa, Ajinomoto, TikTok), so the title says it too. Slug spells resepi, as searched.'),
+  ('article:chinese-steamed-egg-recipe', 'zh-MY', '蒸蛋', '蒸水蛋', 1300, 'volume',
+   'Ubersuggest MY zh; Firecrawl KL', '2026-12-02',
+   'SD 42; 蒸水蛋 720 (SD 47), 蒸蛋做法 260, 鸡蛋羹 260, 水蒸蛋 320. The first Chinese recipe term on the schedule that measures. Title leads with 蒸蛋做法, h1 with 蒸水蛋, the name Malaysian Chinese cooks use (SanTaste, Daigasikfaan).');

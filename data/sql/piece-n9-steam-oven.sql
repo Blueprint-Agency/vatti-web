@@ -79,7 +79,7 @@ Fish is the dish that sells most people on steam cooking. Steam on every side co
 
 ### Steamed egg
 
-A smooth Chinese steamed egg (蒸蛋) is mostly about gentle, steady heat and no water dripping onto the surface. A lower steam setting and a closed cavity give you both, which is how you get a surface like glass instead of a honeycomb.
+A smooth Chinese steamed egg (蒸蛋) is mostly about gentle, steady heat and no water dripping onto the surface. A lower steam setting and a closed cavity give you both, which is how you get a surface like glass instead of a honeycomb. Our [Chinese steamed egg recipe](/recipe/chinese-steamed-egg-recipe/) gives the water ratio and the setting.
 
 ### Pau, dim sum and kuih
 
