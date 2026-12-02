@@ -182,6 +182,17 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Firecrawl KL', '2026-11-05',
    'Nothing measures on Ubersuggest MY zh (蒸蛋糕, 马来糕). Malaysian bakers title it 蒸巧克力蛋糕 and 蒸润湿巧克力蛋糕 (Kathrine Kwa, TSL, Oriental Cuisine).');
 
+-- N15, air fryer salmon (content schedule, December). English target
+-- (`salmon air fryer recipes`, 480, SD 7) recorded in the article header, see
+-- piece-n15-air-fryer-salmon.sql.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:air-fryer-salmon', 'ms-MY', 'resepi ikan salmon', 'air fryer salmon', 720, 'volume',
+   'Ubersuggest MY ms; Firecrawl MY', '2026-12-02',
+   'SD 25; resepi salmon 720 (SD 24). The loanword air fryer salmon measures 590 (SD 20) in the Malay data, but its page one is English videos and blogs. Nothing Malay and air-fryer-specific measures (resepi salmon air fryer, salmon air fryer, ikan salmon air fryer, suhu air fryer salmon are autocomplete only), so the honest target is the measured Malay recipe term, with the loanword in the title and slug. Malay salmon recipes rank as salmon grill sos madu and salmon lada hitam, the two cards.'),
+  ('article:air-fryer-salmon', 'zh-MY', '空气炸锅三文鱼', '气炸三文鱼', NULL, 'competitor',
+   'Firecrawl MY', '2026-12-02',
+   'Nothing measures on Ubersuggest MY zh (空气炸锅三文鱼, 气炸锅三文鱼, 气炸三文鱼, 三文鱼, 三文鱼做法, 空气炸锅). Malaysian Chinese recipe pages write 空气炸锅 and 三文鱼 (orientalcuisine.my, sunnyfish.my, nanyangkitchen.co); 气炸 and 鲑鱼 are Taiwan and mainland usage.');
+
 -- N14, Chinese steamed egg (content schedule, December). English target
 -- recorded in the article header, see piece-n14-steamed-egg.sql.
 INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
