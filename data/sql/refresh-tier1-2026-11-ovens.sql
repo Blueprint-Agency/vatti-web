@@ -150,13 +150,22 @@ Not before two thirds of the baking time has passed. The drop in temperature sta
 WHERE path = 'tips-tricks/baking-cake-oven-setting' AND lang = 'en-MY';
 
 -- tips-tricks/oven-symbols-and-meanings
+-- 2026-12-02: the chart gains a picture of the icons. The page fell from about
+-- 10 to 30 in late November (Search Console) while page one for `oven symbols`
+-- is image-led (an image pack, then manufacturers' icon guides); the page had a
+-- stock photo and a text table but no icon. The chart is drawn as SVG, not
+-- generated, so each icon matches its table row exactly; the table stays for
+-- answer engines. 2026/12/oven-symbols-chart.webp, 1600 x 790, on R2.
+INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
+  (9134, 'https://cdn.vattimalaysia.com/2026/12/oven-symbols-chart.webp', NULL,
+   'Oven symbols chart: two lines is conventional bake, a fan in a circle is convection, a fan with a line beneath is fan with bottom heat, one line at the bottom is bottom heat, one line at the top is top heat, a zigzag is the grill, a zigzag with a fan is fan grill, a fan alone is defrost, a bulb is the light, and water drops are cleaning.', 1600, 790);
 UPDATE article SET
   title = 'Oven Symbols and Meanings: Fan, Grill and Bake Icons',
   h1 = 'Oven Symbols and Meanings: Every Icon Explained',
   meta_description = 'Two lines is bake, a fan in a circle is convection, a zigzag is the grill and one bottom line is bottom heat. Every oven icon and what to cook with it.',
   word_count = 1800,
   reading_minutes = 9,
-  modified_at = '2026-11-05T22:00:00+08:00',
+  modified_at = '2026-12-02T20:00:00+08:00',
   body_md = 'Every oven symbol tells the oven where to make heat and whether to move it. Get the symbol right and the temperature usually looks after itself. Get it wrong and a cake crusts over before it has risen, a pizza base stays pale, or a roast chars on top while the middle is still raw. The core icons are standardised across almost every oven sold in Malaysia, so once you know them you can use any oven.
 
 ### Quick answer
@@ -170,6 +179,8 @@ UPDATE article SET
 ![oven symbols and meanings](https://cdn.vattimalaysia.com/2026/02/oven-symbols-and-meanings.webp)
 
 ## Oven symbols chart
+
+![Oven symbols chart: two lines is conventional bake, a fan in a circle is convection, a fan with a line beneath is fan with bottom heat, one line at the bottom is bottom heat, one line at the top is top heat, a zigzag is the grill, a zigzag with a fan is fan grill, a fan alone is defrost, a bulb is the light, and water drops are cleaning.](https://cdn.vattimalaysia.com/2026/12/oven-symbols-chart.webp)
 
 | Symbol | What it looks like | What the oven does | Use it for |
 | --- | --- | --- | --- |
@@ -723,6 +734,8 @@ WHERE path = 'tips-tricks/what-is-auto-clean' AND lang = 'en-MY';
 -- what-is-auto-clean).
 INSERT INTO article_image (article_id, image_id, position) VALUES (90, 9059, 1), (90, 9062, 2), (90, 292, 3);
 INSERT INTO article_image (article_id, image_id, position) VALUES (91, 9062, 1), (91, 9059, 2), (91, 292, 3);
+-- The symbols chart (2026-12-02, see the article's block above).
+INSERT INTO article_image (article_id, image_id, position) VALUES (91, 9134, 4);
 INSERT INTO article_image (article_id, image_id, position) VALUES (89, 9062, 1), (89, 9059, 2), (89, 292, 3);
 INSERT INTO article_image (article_id, image_id, position) VALUES (92, 9059, 1), (92, 9062, 2), (92, 292, 3);
 INSERT INTO article_image (article_id, image_id, position) VALUES (95, 9059, 1), (95, 9062, 2), (95, 292, 3);
