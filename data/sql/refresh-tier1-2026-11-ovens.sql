@@ -156,6 +156,9 @@ WHERE path = 'tips-tricks/baking-cake-oven-setting' AND lang = 'en-MY';
 -- stock photo and a text table but no icon. The chart is drawn as SVG, not
 -- generated, so each icon matches its table row exactly; the table stays for
 -- answer engines. 2026/12/oven-symbols-chart.webp, 1600 x 790, on R2.
+-- Same day: the grill and cookies posts fold in (grill section rebuilt with
+-- part grill, grill with bottom heat and broil; a cookie section; two FAQs);
+-- both 301 here, see the merge block at the foot of this file.
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
   (9134, 'https://cdn.vattimalaysia.com/2026/12/oven-symbols-chart.webp', NULL,
    'Oven symbols chart: two lines is conventional bake, a fan in a circle is convection, a fan with a line beneath is fan with bottom heat, one line at the bottom is bottom heat, one line at the top is top heat, a zigzag is the grill, a zigzag with a fan is fan grill, a fan alone is defrost, a bulb is the light, and water drops are cleaning.', 1600, 790);
@@ -163,8 +166,8 @@ UPDATE article SET
   title = 'Oven Symbols and Meanings: Fan, Grill and Bake Icons',
   h1 = 'Oven Symbols and Meanings: Every Icon Explained',
   meta_description = 'Two lines is bake, a fan in a circle is convection, a zigzag is the grill and one bottom line is bottom heat. Every oven icon and what to cook with it.',
-  word_count = 1800,
-  reading_minutes = 9,
+  word_count = 2250,
+  reading_minutes = 11,
   modified_at = '2026-12-02T20:00:00+08:00',
   body_md = 'Every oven symbol tells the oven where to make heat and whether to move it. Get the symbol right and the temperature usually looks after itself. Get it wrong and a cake crusts over before it has risen, a pizza base stays pale, or a roast chars on top while the middle is still raw. The core icons are standardised across almost every oven sold in Malaysia, so once you know them you can use any oven.
 
@@ -173,7 +176,7 @@ UPDATE article SET
 - **Two horizontal lines:** conventional or bake mode, top and bottom heat with no fan, for cakes, bread and single roasts.
 - **Fan in a circle:** convection or fan mode, hot air blown around the cavity, for cookies and several trays at once.
 - **Fan with a line underneath:** fan plus bottom heat, the pizza symbol, for crisp bases.
-- **Zigzag line at the top:** the grill, full power from above, for toast, cheese and thin cuts.
+- **Zigzag line at the top:** the grill, called broil on American ovens, full power from above, for toast, cheese and thin cuts.
 - **One line at the bottom:** bottom heat only, for finishing a pale base or keeping a dish warm.
 
 ![oven symbols and meanings](https://cdn.vattimalaysia.com/2026/02/oven-symbols-and-meanings.webp)
@@ -205,7 +208,7 @@ Use it for cakes, sponges, cheesecakes, bread and pastries, and for a single roa
 
 The fan symbol, also labelled convection, shows a fan inside a circle. A heating element around the fan at the back of the oven warms the air and the fan pushes it around the cavity. Every shelf gets the same temperature, so three trays of cookies colour evenly at once.
 
-Fan mode cooks faster and browns more, so lower the temperature by about 20°C from a recipe written for a conventional oven. It suits cookies, biscuits, roast vegetables and anything on more than one tray. It does not suit a delicate sponge, which sets on the outside before it has finished rising. See the [oven symbol for baking cookies](/tips-tricks/oven-symbol-for-baking-cookies/) for fan mode in practice.
+Fan mode cooks faster and browns more, so lower the temperature by 10 to 20°C from a recipe written for a conventional oven. It suits cookies, biscuits, roast vegetables and anything on more than one tray. It does not suit a delicate sponge, which sets on the outside before it has finished rising. The cookie section below gives the setting for each kind of cookie.
 
 ## Fan with bottom heat: the pizza symbol
 
@@ -219,9 +222,21 @@ One line at the top runs only the upper element. It browns the surface of a dish
 
 ## Grill symbols: the zigzag line
 
-A zigzag line at the top is the grill. The element runs at full power and the food sits close to it, so this is for toast, melting cheese, and thin cuts that cook in minutes. Follow the manual on the door: most ovens grill with it closed.
+A zigzag line at the top of the square is the grill, the setting American ovens call broil, and the top element the broiler. The heat comes straight down from the top element, so it browns and crisps fast. Ovens show up to four versions of it:
 
-Add a fan to the zigzag line and you have fan grill, which turns the grill into a slower, more even roaster. It suits chicken thighs, sausages and thicker chops, which would burn under a plain grill before the middle cooked. Our [oven symbol for grill](/tips-tricks/oven-symbol-for-grill/) guide covers both.
+- **Full grill:** a zigzag across the whole top. The full element at full power, for toast, melting cheese and thin cuts that cook in minutes. Use a high rack and stay close.
+- **Part grill (half grill):** a shorter zigzag, often centred. Only the middle of the element runs, for a single dish or a small tray.
+- **Fan grill:** a zigzag with a fan. The fan moves the grill''s heat around the food, so thicker pieces cook through before the top burns: chicken thighs, sausages, thick chops.
+- **Grill with bottom heat:** a zigzag at the top and a line at the bottom, on some multifunction ovens. Both elements run, for a thick piece that has to cook through while the top browns.
+
+| Grill symbol | Use it for | Avoid it for |
+| --- | --- | --- |
+| Full grill | Toast, cheese, thin cuts | Thick meat |
+| Part grill | One dish or a small tray | A full tray |
+| Fan grill | Chicken pieces, sausages, thick chops | Delicate fish |
+| Grill with bottom heat | Thick cuts that must cook through | Quick browning |
+
+Grill or fan grill? The plain grill sears the surface in minutes and suits anything thin. Fan grill is slower and more even, and suits anything thick enough that the outside would char before the middle cooks. Either way, preheat the grill for a few minutes, put the food on a rack over a tray so the fat drips away, and follow the manual on whether the door stays closed: most ovens grill with it shut.
 
 ## Steam, air fry and other special symbols
 
@@ -231,9 +246,9 @@ Newer ovens add a handful of icons on top of the classic set. These vary more be
 
 - **Bread or dough:** a loaf, or a bowl of rising dough, sets a low, steady temperature for proving.
 
-- **Steam:** droplets or a cloud mean the steam generator is running, on its own for fish, vegetables and rice, or with dry heat for crusty bread and moist roasts. Our guide to [what a steam oven is](/buying-guide/what-is-a-steam-oven/) explains the modes.
+- **Steam:** a cloud or steam waves mean the steam generator is running, on its own for fish, vegetables and rice, or with dry heat for crusty bread and moist roasts. Our guide to [what a steam oven is](/buying-guide/what-is-a-steam-oven/) explains the modes.
 
-- **Air fry:** a basket, or a fan with heat lines, runs fast hot air for a fried finish with little oil.
+- **Air fry:** a basket runs fast hot air for a fried finish with little oil.
 
 - **Keep warm:** a plate or a low thermometer holds food at serving temperature without cooking it further.
 
@@ -264,13 +279,26 @@ Match the mode to the dish before you touch the temperature. The mode decides wh
 | Dish | Symbol | Note |
 | --- | --- | --- |
 | Cakes, sponges, pastries | Two lines (conventional) | Middle rack |
-| Cookies, two or three trays | Fan | About 20°C lower |
+| Cookies, two or three trays | Fan | 10 to 20°C lower |
 | Pizza, quiche, tarts | Fan with bottom heat | Lower rack |
 | A single roast | Conventional or fan | Grill for a few minutes at the end for colour |
 | Gratins and finishing | Top heat or grill | Watch closely |
 | Frozen food to thaw | Fan only | No heat |
 
 Then preheat properly. Our guide to [how long to preheat an oven](/tips-tricks/how-long-to-preheat-oven/) gives the time for each temperature.
+
+## Oven symbol for baking cookies
+
+The fan symbol suits most cookies: the moving air colours every cookie on every tray evenly. Lower a conventional recipe by 10 to 20°C when you use it. Conventional heat is better for one tray of thin, delicate cookies, which can dry out in fan mode.
+
+| Cookies | Symbol | Note |
+| --- | --- | --- |
+| Two or three trays | Fan | 10 to 20°C below the recipe |
+| One tray of thin or delicate cookies | Conventional (two lines) | Middle rack |
+| Thick, chunky cookies | Fan | Check from halfway |
+| Shortbread or biscotti | Bottom heat, to finish | Firms the base |
+
+Preheat fully before the tray goes in, line it with baking paper, and leave space between the cookies so the air can move. If one side browns first, turn the tray halfway through.
 
 ## Common mistakes with oven symbols
 
@@ -290,16 +318,22 @@ Then preheat properly. Our guide to [how long to preheat an oven](/tips-tricks/h
 Two horizontal lines, one at the top of the square and one at the bottom. It runs both elements without the fan and is the mode most baking recipes assume.
 
 **What does the fan symbol on an oven mean?**
-Convection. A heating element around the fan warms the air and the fan circulates it, so every shelf cooks at the same temperature. Lower the recipe temperature by about 20°C.
+Convection. A heating element around the fan warms the air and the fan circulates it, so every shelf cooks at the same temperature. Lower the recipe temperature by 10 to 20°C.
 
 **Which oven symbol is bake?**
 The two horizontal lines, conventional heat, on the middle rack. See our guides to the [oven symbol for baking cakes](/tips-tricks/oven-symbol-for-baking/) and the [best oven setting for baking cakes](/tips-tricks/baking-cake-oven-setting/).
 
 **Are oven symbols the same on every brand?**
-The core set is: conventional, fan, grill, bottom heat and fan grill look the same almost everywhere. Special programmes such as steam, air fry and auto menus differ, so check the manual for those.
+Mostly. Conventional, fan, grill, bottom heat and fan grill look the same almost everywhere. Special programmes such as steam, air fry and auto menus differ, so check the manual for those.
 
 **What is the difference between the fan symbol and the fan with a line underneath?**
 The plain fan is convection. The fan with a line underneath adds the bottom element, which crisps the base, so use it for pizza and tarts.
+
+**What is the grill symbol on an oven?**
+A zigzag line at the top of the square, the setting American ovens call broil. A full zigzag is the full grill, a shorter one is the part grill, and a zigzag with a fan is fan grill, which cooks thicker food through before the top burns.
+
+**Which oven symbol is best for cookies?**
+The fan symbol, with the temperature 10 to 20°C below a conventional recipe, for even colour across one or several trays. Use conventional heat, the two lines, for a single tray of thin or delicate cookies.
 
 [Ask us about oven modes](https://wa.me/60123366082)'
 WHERE path = 'tips-tricks/oven-symbols-and-meanings' AND lang = 'en-MY';
@@ -343,7 +377,7 @@ Use it for sponges, butter cakes, pound cakes, brownies, loaf cakes, banana brea
 
 ## The fan symbol: when it works and when it does not
 
-The fan symbol circulates hot air, so every shelf bakes at the same temperature. That suits two or three trays of cupcakes, thin sheet cakes and cookies. It is the wrong choice for a tall sponge: the moving air sets the surface before the centre has risen, and the cake domes, cracks or sinks. If a recipe gives a conventional temperature and you use the fan, lower it by 10 to 20°C. For biscuits, see the [oven symbol for baking cookies](/tips-tricks/oven-symbol-for-baking-cookies/).
+The fan symbol circulates hot air, so every shelf bakes at the same temperature. That suits two or three trays of cupcakes, thin sheet cakes and cookies. It is the wrong choice for a tall sponge: the moving air sets the surface before the centre has risen, and the cake domes, cracks or sinks. If a recipe gives a conventional temperature and you use the fan, lower it by 10 to 20°C. For biscuits, our [oven symbols guide](/tips-tricks/oven-symbols-and-meanings/) has a section on cookies.
 
 ## Bottom heat: cheesecakes and pale bases
 
@@ -740,3 +774,15 @@ INSERT INTO article_image (article_id, image_id, position) VALUES (89, 9062, 1),
 INSERT INTO article_image (article_id, image_id, position) VALUES (92, 9059, 1), (92, 9062, 2), (92, 292, 3);
 INSERT INTO article_image (article_id, image_id, position) VALUES (95, 9059, 1), (95, 9062, 2), (95, 292, 3);
 INSERT INTO article_image (article_id, image_id, position) VALUES (106, 9028, 4), (106, 9030, 5), (106, 9035, 6), (106, 9018, 7), (106, 9016, 8), (106, 9059, 9), (106, 9062, 10), (106, 9058, 11);
+
+-- ── merge: the grill and cookies symbol posts (2026-12-02) ────────────────
+-- Content schedule item 17, revised: fold only these two into the general
+-- guide. oven-symbol-for-grill had 1,548 impressions at 24.3 in November,
+-- mostly for broil and grill symbol terms; oven-symbol-for-baking-cookies
+-- had 79. Their unique content (part grill, grill with bottom heat, broil,
+-- grill against fan grill, symbols by cookie type) is in the guide above.
+-- Baking and pizza keep their pages: they rank about 6 for their own terms.
+UPDATE article SET is_published = 0 WHERE path IN ('tips-tricks/oven-symbol-for-grill', 'tips-tricks/oven-symbol-for-baking-cookies') AND lang = 'en-MY';
+INSERT INTO redirect (from_path, to_path, code) VALUES
+  ('/tips-tricks/oven-symbol-for-grill/', '/tips-tricks/oven-symbols-and-meanings/', 301),
+  ('/tips-tricks/oven-symbol-for-baking-cookies/', '/tips-tricks/oven-symbols-and-meanings/', 301);
