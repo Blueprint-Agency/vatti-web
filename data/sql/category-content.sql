@@ -1011,7 +1011,7 @@ INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
   -- original ten follow as 4 to 13.
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 2,
    'What size is a built-in oven?',
-   'Most built-in ovens sold in Malaysia are 60 cm wide, and every VATTI oven is one. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) are 595 mm wide, 595 mm high and 563 mm deep; the [O7559](/vatti-built-in-air-fryer-oven-07559/) is 598 by 592 mm and 577 mm deep. All three take a cabinet opening 570 to 600 mm wide and 595 to 600 mm high. Capacity is 70 litres on the combis and 75 on the O7559.'),
+   'Most built-in ovens sold in Malaysia are 60 cm wide, and every VATTI oven is one. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) are 595 mm wide, 595 mm high and 563 mm deep; the [O7559](/vatti-built-in-air-fryer-oven-07559/) is 598 by 592 mm and 577 mm deep. All three take a cabinet opening 570 to 600 mm wide and 595 to 600 mm high. Capacity is 70 litres on the combis and 75 on the O7559. Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) shows how to measure the cabinet.'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 3,
    'Is there a built-in oven with a microwave?',
