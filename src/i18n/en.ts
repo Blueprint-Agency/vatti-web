@@ -72,6 +72,7 @@ export const en = {
 
   article: {
     minRead: "min read",
+    updated: "Updated",
     jumpToRecipe: "Jump to recipe",
     more: (section: string) => `More ${section}`,
     seeAll: "See all",

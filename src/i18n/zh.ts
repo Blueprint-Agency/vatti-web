@@ -67,6 +67,7 @@ export const zh: Dict = {
 
   article: {
     minRead: "分钟阅读",
+    updated: "更新于",
     jumpToRecipe: "跳至食谱",
     more: (section: string) => `更多${section}`,
     seeAll: "查看全部",

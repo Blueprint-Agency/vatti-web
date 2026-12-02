@@ -67,6 +67,7 @@ export const ms: Dict = {
 
   article: {
     minRead: "minit bacaan",
+    updated: "Dikemas kini",
     jumpToRecipe: "Terus ke resipi",
     more: (section: string) => `Lagi ${section}`,
     seeAll: "Lihat semua",

@@ -103,6 +103,10 @@ export function ArticlePage({
   const more = getMoreFromSection(article.section, article.id, article.lang);
   const d = dict(locale);
   const t = labels(d, getSectionName(article.section, locale));
+  const updatedAt =
+    article.modified_at && article.modified_at.slice(0, 10) > article.published_at.slice(0, 10)
+      ? article.modified_at
+      : null;
   const sectionHref = archiveHref(locale, article.section);
   const href = articleHref(article.lang, article.path);
   const editions = editionsOf(article);
@@ -181,9 +185,22 @@ export function ArticlePage({
           </h1>
 
           <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-paper-muted">
-            <time className="readout" dateTime={article.published_at.slice(0, 10)}>
-              {formatDate(article.published_at, article.lang)}
-            </time>
+            {/* The updated date when there is one, so the date a reader sees is
+                the one the Article JSON-LD gives as dateModified. Both columns
+                carry a +08:00 offset, so the first ten characters compare as
+                Malaysian calendar dates. */}
+            {updatedAt ? (
+              <span>
+                {t.updated}{" "}
+                <time className="readout" dateTime={updatedAt.slice(0, 10)}>
+                  {formatDate(updatedAt, article.lang)}
+                </time>
+              </span>
+            ) : (
+              <time className="readout" dateTime={article.published_at.slice(0, 10)}>
+                {formatDate(article.published_at, article.lang)}
+              </time>
+            )}
             {article.reading_minutes && (
               <>
                 <span aria-hidden="true">·</span>
@@ -319,6 +336,7 @@ function labels(d: Dict, section: string) {
     home: d.nav.home,
     section,
     minRead: d.article.minRead,
+    updated: d.article.updated,
     jumpToRecipe: d.article.jumpToRecipe,
     more: d.article.more,
     seeAll: d.article.seeAll,
