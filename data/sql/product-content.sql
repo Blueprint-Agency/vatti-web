@@ -1037,6 +1037,11 @@ SELECT id, 8, 'How much is the DWBB7 and where can I buy it?',
 UPDATE product SET intro_md =
   'Two boxes under the sink and one tap above it: the WDHG01 filters through four stages to a 0.0001 micron RO membrane, and the V818WD heats on demand, so hot water arrives in three seconds and a glass fills in six. Four temperatures on the tap, 100°C for tea down to room temperature. You change the filters yourself, and the display tells you when.'
   WHERE slug = 'vatti-one-tap-water-purifier-wdhg01-with-v818wd';
+-- The scraped meta said "purified hot and cold water"; the unit has no chilled
+-- setting (2026-12-02).
+UPDATE product SET meta_description =
+  'VATTI One Tap water purifier WDHG01 + V818WD: under-sink RO to 0.0001 micron, one tap at 100°C, 85°C, 45°C or room temperature, 1.5 litres a minute.'
+  WHERE slug = 'vatti-one-tap-water-purifier-wdhg01-with-v818wd';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 1, 'product', 'Purifier width', '439 mm', 'the WDHG01 body', 'width', 439, 439 FROM product WHERE slug = 'vatti-one-tap-water-purifier-wdhg01-with-v818wd';

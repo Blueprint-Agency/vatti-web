@@ -64,11 +64,21 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Firecrawl KL', '2026-10-03',
    'Malaysian Chinese posts (liveinmalaysia88, leesharing.com) and Facebook groups all write 洗碗机.'),
 
-  ('category:one-tap-purifier-in-malaysia', 'ms-MY', 'penapis air', 'dispenser air panas', NULL, 'competitor',
-   'Ubersuggest MY ms', '2026-10-03',
-   'penapis air returns 0 with every brand variant also 0, which reads as a data gap rather than no demand. The term every Malaysian brand uses.'),
-  ('category:one-tap-purifier-in-malaysia', 'zh-MY', '净水器', NULL, 320, 'volume',
-   'Ubersuggest MY zh', '2026-10-03',
+  -- Re-chosen 2026-12-02 with the English head (water purifier malaysia). Search
+  -- Console (1 Oct to 30 Nov): penapis air paip 8.1 (44 impressions), penapis
+  -- paip 9.2. Page one for penapis air RO bawah sinki (Firecrawl MY, 2 Dec) is
+  -- sellers titling "Penapis Air Bawah Sinki / Under Sink Water Filter"; the ms
+  -- data measures the loanword (water filter malaysia 2,900, under sink water
+  -- filter malaysia 260). dispenser air panas leaves the head: N13 owns it.
+  ('category:one-tap-purifier-in-malaysia', 'ms-MY', 'penapis air bawah sinki', 'penapis air; water filter', NULL, 'competitor',
+   'Ubersuggest MY ms; Search Console; Firecrawl MY', '2026-12-02',
+   'Was penapis air (2026-10-03). penapis air still returns 0 with every brand variant also 0, which reads as a data gap rather than no demand; it stays in the title. bawah sinki names the format the page sells, and the loanword water filter carries the measured volume.'),
+  -- Kept 2026-12-02; 厨下式 and RO added, and 冷热 dropped from the title (the
+  -- unit has no chilled setting). Search Console: the page shows at 48 for 净水器.
+  -- Page one (Firecrawl MY) is this page, then sellers writing RO 净水器 and
+  -- 即热饮水机.
+  ('category:one-tap-purifier-in-malaysia', 'zh-MY', '净水器', '厨下式净水器; RO 净水器', 320, 'volume',
+   'Ubersuggest MY zh; Search Console; Firecrawl MY', '2026-12-02',
    'coway 净水器 140/mo: the category is searched by brand.'),
 
   ('article:types-of-range-hoods', 'ms-MY', 'jenis hood dapur', 'cara memilih hood dapur', NULL, 'competitor',
@@ -171,3 +181,4 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
   ('article:moist-chocolate-steamed-cake', 'zh-MY', '蒸巧克力蛋糕', '湿润巧克力蛋糕', NULL, 'competitor',
    'Firecrawl KL', '2026-11-05',
    'Nothing measures on Ubersuggest MY zh (蒸蛋糕, 马来糕). Malaysian bakers title it 蒸巧克力蛋糕 and 蒸润湿巧克力蛋糕 (Kathrine Kwa, TSL, Oriental Cuisine).');
+

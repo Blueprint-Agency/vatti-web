@@ -92,11 +92,14 @@ INSERT INTO product_category_i18n
    '一台 VATTI 华帝 DWBB7 洗碗机嵌在灰色橱柜中，门板放下，碗篮亮着灯，后方是大理石墙面。'),
 
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY',
+   -- Head rewritten 2026-12-02. The old title said 冷热净水器 (hot and cold),
+   -- but the unit has no chilled setting. 净水器 stays first; 厨下式 and RO
+   -- join it. See keyword-map.sql.
    'one-tap-purifier-in-malaysia', '净水器',
-   '单龙头净水器与即热饮水机',
-   '净水器马来西亚 | VATTI 华帝 One Tap 冷热净水器',
-   '马来西亚 VATTI 华帝净水器：RO 反渗透膜加多级过滤，一个龙头就有常温、45°C、85°C 和 100°C 四种水温，主机装在水槽下方，台面不占位。',
-   '按一下，就有安全干净的饮用水。VATTI 华帝单龙头净水系统结合 RO 反渗透膜过滤、多级净化与精准控温，日常使用方便省心。',
+   '马来西亚厨下式 RO 净水器：一个龙头，即热四种水温',
+   '马来西亚净水器 | VATTI 华帝厨下式 RO 净水器，一个龙头出热水',
+   '马来西亚 VATTI 华帝净水器：厨下式 RO 反渗透，过滤精度 0.0001 微米，一个龙头出 100°C、85°C、45°C 和常温水，每分钟 1.5 公升，台面不占位。',
+   'VATTI 华帝净水器是装在水槽下方的 RO 反渗透净水系统，台面上只有一个龙头。WDHG01 经四级过滤，其中包括 0.0001 微米 RO 膜，旁边的 V818WD 加热器提供 100°C、85°C、45°C 和常温四种水温，每分钟出水 1.5 公升。它没有冰水档，台面上也不用再放别的机器。',
    '一台 VATTI 华帝 WDHG01 净水器和它的 V818WD 加热器放在大理石台面上，旁边水槽装着不锈钢 One Tap 龙头。');
 
 -- ═══════════════════════════════════════════════════════════════════════════
@@ -492,7 +495,7 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 6,
    '滤芯要按时更换',
-   '机器会追踪滤芯寿命，到期时主动提醒您，不必靠记性。这一点很重要，因为过了寿命的滤芯，等于一台悄悄停止净水的净水器。',
+   '机器会追踪滤芯寿命，到期时主动提醒您，不必靠记性。这一点很重要，因为过了寿命的滤芯，等于一台悄悄停止净水的净水器。滤芯设计为徒手更换，无需工具。',
    NULL, NULL);
 
 INSERT INTO category_reason (category_id, lang, position, title, body_md, figure, figure_unit, icon) VALUES
@@ -522,36 +525,48 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    NULL, NULL, 'clean');
 
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 1,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 4,
    '单龙头净水器比饮水机好吗？',
    '对大多数家庭来说，是的。它在水槽边的一个龙头上完成过滤和四种水温出水，不用换水桶，不占地面空间，也不用等水加热。它没有冰水档。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 2,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 5,
    'RO 反渗透会去除矿物质吗？',
    '会去除一部分。RO 过滤非常彻底，会把天然矿物质连同重金属、氯和溶解性固体一起去除。这是这种方式的正常现象，水依然完全可以安全饮用。我们的[什么是 RO 反渗透水](/tips-tricks/what-is-reverse-osmosis-water/)指南详细说明其中的取舍。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 3,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 6,
    '可以装在水槽下面吗？',
    '它本来就是为水槽下方而设计的。过滤主机和水箱放在下方的橱柜里，台面上只露出龙头。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 4,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 7,
    '把自来水煮沸可以净化吗？',
    '只能做到一部分。煮沸能杀死大部分细菌，但对化学物质、重金属和沉淀物毫无作用，反而会把它们浓缩，而不是去除。我们的[净水器原理指南](/buying-guide/how-water-filters-work/)说明两者的差别。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 5,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 8,
    '马来西亚的自来水可以直接喝吗？',
    '自来水离开水厂时已处理到安全标准。但从水厂到您家水龙头之间情况不一：老旧水管、当地污染和季节变化，都会影响最后流出来的水。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 6,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 9,
    '我真的需要过滤自来水吗？',
    '如果水有味道或异味、大楼比较老旧，或家里有婴儿，答案是需要。否则，就看您愿意花多少心思在这件事上。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 7,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 10,
    '自来水不安全有哪些迹象？',
    '味道或气味不对、浑浊或变色、看得见沉淀物，以及喝了之后肠胃不适。出现其中任何一种，就该停止直接饮用，并找出原因。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 8,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 11,
    '净水器有什么缺点？',
    '滤芯需要定期更换，而且一定要按时换。RO 系统在膜过滤的过程中也会排出一部分水。这两点都是获得纯净水的代价，最好在购买前就了解，而不是买了才知道。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 9,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 12,
    '选购净水器要考虑什么？',
    '进水的水质、过滤方式、家里实际用来饮用和煮食的水量，以及滤芯多久需要更换一次。'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 10,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 13,
    'RO 水为什么喝起来淡而无味？',
-   '因为它非常纯净、矿物质含量低，而水的味道大多来自矿物质。这只是习惯的问题，不是缺陷。');
+   '因为它非常纯净、矿物质含量低，而水的味道大多来自矿物质。这只是习惯的问题，不是缺陷。'),
+
+  -- 1 to 3 added 2026-12-02 with the head retarget and put first; the
+  -- original ten follow as 4 to 13.
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 1,
+   '马来西亚家庭用哪种净水器最好？',
+   '对大多数使用自来水的马来西亚家庭来说，厨下式 RO 反渗透净水器最合适，因为 RO 过滤最精细：华帝 [WDHG01](/vatti-one-tap-water-purifier-wdhg01-with-v818wd/) 的 RO 膜精度是 0.0001 微米，前面还有沉淀过滤和活性炭两级，所以能拦下单靠活性炭滤不掉的溶解性固体。装在水槽下方不占台面，带加热的龙头还能取代热水壶：One Tap 提供 100°C、85°C、45°C 和常温四种水温，每分钟 1.5 公升。它没有冰水档。'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 2,
+   '厨下式净水器需要多大空间？',
+   '以华帝为例，水槽柜里要放两台机：[WDHG01](/vatti-one-tap-water-purifier-wdhg01-with-v818wd/) 净水主机 439 x 385 x 168 mm，V818WD 加热器 175 x 295 x 120 mm，上方要留空间方便打开盖子换滤芯，柜内还需要一个插座供两台机使用。台面上只有龙头，高 374 mm、出水距离 188 mm，装在标准的 27 至 30 mm 开孔上。'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'zh-MY', 3,
+   '净水器和滤水器有什么不同？',
+   '滤水器主要过滤颗粒，改善味道和气味，一般用沉淀过滤和活性炭。净水器更进一步，连溶解物和微小杂质也去除；RO 反渗透就是用膜来做到这一点，WDHG01 的膜精度是 0.0001 微米。我们的[净水器与滤水器的区别](/tips-tricks/water-purifier-vs-water-filter/)一文有详细说明。');
 
 -- ═══════════════════════════════════════════════════════════════════════════
 -- PRODUCT CARDS

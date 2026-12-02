@@ -64,7 +64,9 @@ UPDATE product_category SET h1 = 'Built-in Ovens in Malaysia: Combi, Steam and A
   WHERE slug = 'combi-and-steam-oven-in-malaysia';
 UPDATE product_category SET h1 = 'Advanced Dishwashers for Hygienic & Effortless Cleaning in Malaysia'
   WHERE slug = 'dishwasher-in-malaysia';
-UPDATE product_category SET h1 = 'Single Tap Water Purifier & Instant Hot Water Dispenser'
+-- Rewritten 2026-12-02 for the generic head term, see "the purifier page's
+-- head" below.
+UPDATE product_category SET h1 = 'Under-Sink Water Purifier in Malaysia, Hot Water on One Tap'
   WHERE slug = 'one-tap-purifier-in-malaysia';
 
 -- ── the hood page's meta description ───────────────────────────────────────
@@ -155,6 +157,27 @@ UPDATE product_category SET
   intro_md =
     'Every VATTI built-in oven is a 60 cm oven for a cabinet opening 570 to 600 mm wide. Two are combi ovens that steam, bake and air fry in one cavity, with three steam levels and a steam-rice mode; the VA06 adds porridge. The third is a 75L air fryer oven, and beside them sits a 25L built-in microwave.'
   WHERE slug = 'combi-and-steam-oven-in-malaysia';
+
+-- ── the purifier page's head ───────────────────────────────────────────────
+-- Retargeted 2026-12-02, replacing N12 ("best water purifier in Malaysia", dropped:
+-- 210/month, page one is rival brand pages and top-10 lists, and VATTI sells one
+-- purifier). Ubersuggest MY: `water purifier malaysia` 2,400 (SD 25), `water
+-- filter malaysia` 2,900 (SD 31), `under sink water filter malaysia` 260 (SD 10),
+-- `water filter tap` 720 (SD 11). Search Console (1 Sep to 30 Nov): the page never
+-- shows for the head term; it shows for under sink water filter malaysia at 33.7
+-- (181 impressions), water filter tap at 11.1 and tap water dispenser at 8.4. Page
+-- one for the head term is brand category pages (Cuckoo, LG, Coway, SK Magic,
+-- Panasonic) under an AI Overview. The old title read "One Tap Purifier ... Buy
+-- VATTI Dispenser" and the meta was the WordPress seed. "Dispenser" leaves the
+-- title so the page stops competing with N13, which owns water dispenser.
+-- Figures are the WDHG01's own: product intro, spec rows and product_dimension.
+UPDATE product_category SET
+  seo_title = 'Water Purifier Malaysia | VATTI Under-Sink RO Filter & Hot Tap',
+  meta_description =
+    'VATTI water purifier in Malaysia: an under-sink RO filter to 0.0001 micron, and one tap at 100°C, 85°C, 45°C or room temperature, 1.5 litres a minute.',
+  intro_md =
+    'VATTI''s water purifier is an under-sink reverse osmosis filter with one tap on the counter. The WDHG01 filters through four stages, one of them a 0.0001 micron RO membrane, and the V818WD heater beside it gives water at 100°C, 85°C, 45°C or room temperature, 1.5 litres a minute. There is no chilled setting, and nothing else stands on the worktop.'
+  WHERE slug = 'one-tap-purifier-in-malaysia';
 
 -- ── the model each category leads with ─────────────────────────────────────
 -- Editorial. V929 is the hood the live site fronts; the other four match the
@@ -1223,7 +1246,7 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
 
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 4,
    'The stages in front of the membrane',
-   'The VPC system runs sediment and activated carbon stages ahead of the RO membrane. They take out the particles and the chlorine taste first, and in doing so they are also what stops the expensive membrane behind them clogging early.',
+   'The VPC system runs sediment and activated carbon stages ahead of the RO membrane. They take out the particles and the chlorine taste first, and in doing so they are also what stops the membrane behind them clogging early.',
    NULL, NULL),
 
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 5,
@@ -1270,45 +1293,57 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
 
 -- ── purifier: FAQ ──────────────────────────────────────────────────────────
 INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 1,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 4,
    'Is a single-tap purifier better than a water dispenser?',
    'For most homes, yes. It filters and delivers at four temperatures from one fixture at the sink, with no bottles to refill, no floor space given up, and no waiting for water to heat. It has no chilled setting.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 2,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 5,
    'Does reverse osmosis remove minerals?',
    'Some, yes. RO is thorough enough that it takes naturally occurring minerals out along with the heavy metals, chlorine and dissolved solids. That is normal for the method, and the water stays perfectly safe to drink. Our guide to [what reverse osmosis water is](/tips-tricks/what-is-reverse-osmosis-water/) covers the trade-offs in full.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 3,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 6,
    'Can it be installed under the sink?',
-   'That is where it is designed to go. The filtration unit and the tank fit in the cabinet below and only the tap shows above. Use a professional installer so the connection to the supply is made properly.'),
+   'That is where it is designed to go. The filtration unit and the tank fit in the cabinet below and only the tap shows above.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 4,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 7,
    'Can I purify tap water by boiling it?',
    'Only partly. Boiling kills most bacteria, but it does nothing about chemicals, heavy metals or sediment, and it concentrates rather than removes them. Our [guide to how water filters work](/buying-guide/how-water-filters-work/) covers the difference.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 5,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 8,
    'Is tap water safe to drink in Malaysia?',
    'It is treated to a safe standard when it leaves the plant. What happens between there and your tap varies: old plumbing, local contamination and seasonal changes all affect what arrives.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 6,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 9,
    'Do I really need to filter my tap water?',
    'If the water tastes or smells of anything, if the building is old, or if there is an infant in the house, then yes. Otherwise it is a question of how much you want to think about it.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 7,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 10,
    'What are the signs of unsafe tap water?',
    'A bad taste or smell, cloudiness or discolouration, visible sediment, and stomach upsets that follow drinking it. Any of those is a reason to stop drinking it unfiltered and find out why.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 8,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 11,
    'What is the downside of a water purifier?',
-   'The filters are a running cost and they have to be changed on time. RO systems also send some water to drain as part of how the membrane works. Both are the price of the purity, and worth knowing before you buy rather than after.'),
+   'The filters have to be changed on time. RO systems also send some water to drain as part of how the membrane works. Both are the price of the purity, and worth knowing before you buy rather than after.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 9,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 12,
    'What should I consider when buying a water purifier?',
-   'The quality of the water going in, the filtration type, how much the household actually drinks and cooks with, and what the replacement filters cost over a few years.'),
+   'The quality of the water going in, the filtration type, how much the household actually drinks and cooks with, and how often the filters need changing.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 10,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 13,
    'Why does reverse osmosis water taste flat?',
-   'Because it is very pure and low in minerals, and minerals are most of what water tastes of. It is a matter of what you are used to rather than a fault.');
+   'Because it is very pure and low in minerals, and minerals are most of what water tastes of. It is a matter of what you are used to rather than a fault.'),
+
+  -- 1 to 3 added 2026-12-02 with the head retarget and put first; the
+  -- original ten follow as 4 to 13.
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 1,
+   'What is the best water purifier for a Malaysian home?',
+   'For most Malaysian homes on mains water, an under-sink reverse osmosis purifier, because RO filters the finest: the membrane in VATTI''s [WDHG01](/vatti-one-tap-water-purifier-wdhg01-with-v818wd/) is 0.0001 micron, behind sediment and carbon stages, so it stops the dissolved solids a carbon filter on its own lets through. Under the sink keeps the worktop clear, and a heated tap replaces the kettle: the One Tap gives 100°C, 85°C, 45°C and room temperature at 1.5 litres a minute. It has no chilled setting.'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 2,
+   'How much space does an under-sink water purifier need?',
+   'For VATTI''s, room for two units in the sink cabinet: the [WDHG01](/vatti-one-tap-water-purifier-wdhg01-with-v818wd/) purifier is 439 x 385 x 168 mm and the V818WD heater 175 x 295 x 120 mm, with space above to lift the purifier''s lid off for a filter change and a socket in the cabinet for both. On the counter there is only the tap, 374 mm tall with a 188 mm reach, through a standard 27 to 30 mm hole.'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 3,
+   'What is the difference between a water purifier and a water filter?',
+   'A filter strains out particles and improves taste and smell, usually through sediment and carbon stages. A purifier goes further and also removes what is dissolved or microscopic; reverse osmosis does that with a membrane, 0.0001 micron on the WDHG01. Our guide to [water purifier vs water filter](/tips-tricks/water-purifier-vs-water-filter/) goes through it.');
 
 -- ── purifier: the "Best for" row ───────────────────────────────────────────
 UPDATE product SET best_for = 'Condos, and homes with an infant'

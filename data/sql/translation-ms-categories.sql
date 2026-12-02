@@ -64,11 +64,13 @@ INSERT INTO product_category_i18n
    'Dua mesin basuh pinggan bersaiz untuk isi rumah yang besar, pada 17 dan 20 tetapan tempat. Kedua-duanya membasuh pada 75°C untuk menanggalkan minyak masakan, mensteril dengan UVC, dan memastikan muatan yang siap kekal kering sehingga tujuh hari di dapur yang lembap.',
    'Mesin basuh pinggan VATTI DWBB7 terbina dalam deretan kabinet kelabu, pintunya terbuka dan raknya bercahaya, di dapur berdinding belakang marmar.'),
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY',
+   -- Head rewritten 2026-12-02 for penapis air bawah sinki with the loanword
+   -- water filter, see keyword-map.sql. The slug stays: it is a live URL.
    'penapis-air', 'Penapis Air',
-   'Penapis Air Satu Paip dan Dispenser Air Panas Segera',
-   'Penapis Air & Dispenser Air Panas Satu Paip | VATTI Malaysia',
-   'Penapis air satu paip VATTI di Malaysia: penapisan membran RO pelbagai peringkat dan dispenser air panas pada empat suhu, dari suhu bilik hingga 100°C, di sinki.',
-   'Nikmati air minuman yang bersih dan selamat dengan satu sentuhan. Sistem penapis air satu paip kami menggabungkan penapisan membran RO, penulenan pelbagai peringkat dan kawalan suhu yang tepat untuk kemudahan setiap hari.',
+   'Penapis Air Bawah Sinki di Malaysia, Air Panas dari Satu Paip',
+   'Penapis Air Bawah Sinki RO (Water Filter) | VATTI Malaysia',
+   'Penapis air VATTI di Malaysia: penapis air RO bawah sinki hingga 0.0001 mikron, dan satu paip pada 100°C, 85°C, 45°C atau suhu bilik, 1.5 liter seminit.',
+   'Penapis air VATTI ialah penapis osmosis songsang (RO) bawah sinki dengan satu paip di atas kaunter. WDHG01 menapis melalui empat peringkat, termasuk membran RO 0.0001 mikron, dan pemanas V818WD di sebelahnya memberi air pada 100°C, 85°C, 45°C atau suhu bilik, 1.5 liter seminit. Ia tiada tetapan air sejuk, dan tiada apa-apa lagi di atas kaunter.',
    'Penapis air VATTI WDHG01 dan pemanas V818WD di atas kaunter marmar, dengan paip One Tap keluli tahan karat dipasang di sinki bersebelahan.');
 
 -- ── hood dapur ─────────────────────────────────────────────────────────────
@@ -467,7 +469,7 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 6,
    'Hayat penapis dijejak untuk anda',
-   'Unit ini menjejak hayat penapis dan memberitahu anda apabila penapis perlu ditukar, tanpa bergantung pada ingatan. Ini penting kerana penapis yang melepasi hayatnya ialah penapis air yang diam-diam berhenti menapis.',
+   'Unit ini menjejak hayat penapis dan memberitahu anda apabila penapis perlu ditukar, tanpa bergantung pada ingatan. Ini penting kerana penapis yang melepasi hayatnya ialah penapis air yang diam-diam berhenti menapis. Penapis direka untuk ditukar dengan tangan, tanpa alat.',
    NULL, NULL);
 
 INSERT INTO category_reason (category_id, lang, position, title, body_md, figure, figure_unit, icon) VALUES
@@ -497,36 +499,48 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    NULL, NULL, 'clean');
 
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 1,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 4,
    'Adakah penapis air satu paip lebih baik daripada dispenser air?',
    'Untuk kebanyakan rumah, ya. Ia menapis dan mengeluarkan air pada empat suhu dari satu kelengkapan di sinki, tanpa botol untuk diisi semula, tanpa mengambil ruang lantai, dan tanpa menunggu air dipanaskan. Ia tiada tetapan air sejuk.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 2,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 5,
    'Adakah osmosis songsang menyingkirkan mineral?',
    'Sebahagiannya, ya. RO cukup teliti sehingga ia turut menyingkirkan mineral semula jadi bersama logam berat, klorin dan pepejal terlarut. Itu biasa bagi kaedah ini, dan air kekal selamat untuk diminum. Panduan kami tentang [apa itu air osmosis songsang](/tips-tricks/what-is-reverse-osmosis-water/) menerangkan kebaikan dan kelemahannya dengan lengkap.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 3,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 6,
    'Bolehkah ia dipasang di bawah sinki?',
    'Di situlah ia direka untuk dipasang. Unit penapisan dan tangki dimuatkan ke dalam kabinet di bawah dan hanya paip yang kelihatan di atas.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 4,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 7,
    'Bolehkah saya menulenkan air paip dengan merebusnya?',
    'Sebahagian sahaja. Merebus membunuh kebanyakan bakteria, tetapi tidak berbuat apa-apa terhadap bahan kimia, logam berat atau sedimen, malah memekatkannya dan bukan menyingkirkannya. [Panduan cara penapis air berfungsi](/buying-guide/how-water-filters-work/) kami menerangkan perbezaannya.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 5,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 8,
    'Adakah air paip selamat diminum di Malaysia?',
    'Ia dirawat mengikut piawaian selamat apabila meninggalkan loji. Apa yang berlaku antara loji dan paip anda berbeza-beza: paip lama, pencemaran setempat dan perubahan musim semuanya mempengaruhi air yang sampai.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 6,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 9,
    'Perlukah saya benar-benar menapis air paip?',
    'Jika air berasa atau berbau sesuatu, jika bangunan sudah lama, atau jika ada bayi di rumah, ya. Selain itu, ia bergantung pada sejauh mana anda mahu memikirkannya.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 7,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 10,
    'Apakah tanda-tanda air paip yang tidak selamat?',
    'Rasa atau bau yang tidak elok, air keruh atau berubah warna, sedimen yang kelihatan, dan sakit perut selepas meminumnya. Mana-mana satu daripadanya ialah sebab untuk berhenti meminumnya tanpa ditapis dan mencari puncanya.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 8,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 11,
    'Apakah kelemahan penapis air?',
    'Penapis perlu ditukar tepat pada masanya. Sistem RO juga menyalurkan sebahagian air ke saluran pembuangan sebagai sebahagian daripada cara membran berfungsi. Kedua-duanya ialah harga untuk ketulenan, dan baik diketahui sebelum membeli, bukan selepasnya.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 9,
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 12,
    'Apa yang perlu dipertimbangkan semasa membeli penapis air?',
-   'Kualiti air yang masuk, jenis penapisan, dan berapa banyak air yang benar-benar diminum dan digunakan untuk memasak oleh isi rumah anda.'),
-  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 10,
+   'Kualiti air yang masuk, jenis penapisan, berapa banyak air yang benar-benar diminum dan digunakan untuk memasak oleh isi rumah anda, dan berapa kerap penapis perlu ditukar.'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 13,
    'Kenapa air osmosis songsang terasa tawar?',
-   'Kerana ia sangat tulen dan rendah mineral, dan mineral ialah sebahagian besar rasa air. Ia soal kebiasaan, bukan kerosakan.');
+   'Kerana ia sangat tulen dan rendah mineral, dan mineral ialah sebahagian besar rasa air. Ia soal kebiasaan, bukan kerosakan.'),
+
+  -- 1 to 3 added 2026-12-02 with the head retarget and put first; the
+  -- original ten follow as 4 to 13.
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 1,
+   'Apakah penapis air terbaik untuk rumah di Malaysia?',
+   'Bagi kebanyakan rumah di Malaysia yang menggunakan air paip, penapis osmosis songsang (RO) bawah sinki, kerana RO menapis paling halus: membran pada [WDHG01](/vatti-one-tap-water-purifier-wdhg01-with-v818wd/) VATTI ialah 0.0001 mikron, di belakang peringkat sedimen dan karbon, jadi ia menahan pepejal terlarut yang dilepaskan oleh penapis karbon sahaja. Di bawah sinki, ia mengosongkan kaunter, dan paip berpemanas menggantikan cerek: One Tap memberi air pada 100°C, 85°C, 45°C dan suhu bilik, 1.5 liter seminit. Ia tiada tetapan air sejuk.'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 2,
+   'Berapa banyak ruang yang diperlukan oleh penapis air bawah sinki?',
+   'Bagi VATTI, ruang untuk dua unit dalam kabinet sinki: penapis [WDHG01](/vatti-one-tap-water-purifier-wdhg01-with-v818wd/) berukuran 439 x 385 x 168 mm dan pemanas V818WD 175 x 295 x 120 mm, dengan ruang di atas untuk mengangkat penutup penapis semasa menukar penapis, serta soket elektrik dalam kabinet untuk kedua-duanya. Di atas kaunter hanya ada paip, setinggi 374 mm dengan jangkauan 188 mm, melalui lubang standard 27 hingga 30 mm.'),
+  ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY', 3,
+   'Apakah beza penapis air (water filter) dan penulen air (water purifier)?',
+   'Penapis menapis zarah dan memperbaiki rasa serta bau, biasanya melalui peringkat sedimen dan karbon. Penulen pergi lebih jauh dan turut menyingkirkan bahan terlarut dan mikroskopik; osmosis songsang melakukannya dengan membran, 0.0001 mikron pada WDHG01. Jadi WDHG01, walaupun dikenali sebagai penapis air RO, ialah penulen dalam erti ini. Panduan kami tentang [penulen air dan penapis air](/tips-tricks/water-purifier-vs-water-filter/) menerangkannya.');
 
 -- ── product cards ──────────────────────────────────────────────────────────
 -- Every published product: its Malay name and best_for. Series names and model
