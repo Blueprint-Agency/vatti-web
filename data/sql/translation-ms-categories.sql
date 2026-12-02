@@ -57,11 +57,13 @@ INSERT INTO product_category_i18n
    'Setiap ketuhar terbina dalam (built-in oven) VATTI ialah ketuhar 60 cm untuk bukaan kabinet selebar 570 hingga 600 mm. Dua daripadanya ketuhar kombi (combi oven) yang mengukus, membakar dan menggoreng udara dalam satu ruang, dengan tiga tahap stim dan mod nasi stim; VA06 menambah mod bubur. Yang ketiga ialah ketuhar penggoreng udara 75L, dan di sebelahnya ada ketuhar gelombang mikro terbina dalam 25L.',
    'Ketuhar kombi terbina dalam VATTI dipasang pada paras mata dalam deretan kabinet walnut gelap, paparannya menyala di sebelah dinding belakang marmar.'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'ms-MY',
-   'mesin-basuh-pinggan', 'Mesin Basuh Pinggan',
-   'Mesin Basuh Pinggan Canggih untuk Pencucian yang Bersih dan Mudah di Malaysia',
-   'Mesin Basuh Pinggan (Dishwasher) di Malaysia | VATTI',
-   'Mesin basuh pinggan VATTI di Malaysia untuk 17 dan 20 tetapan tempat: basuhan 75°C untuk periuk berminyak, pensterilan UVC dan simpanan segar sehingga 7 hari.',
-   'Dua mesin basuh pinggan bersaiz untuk isi rumah yang besar, pada 17 dan 20 tetapan tempat. Kedua-duanya membasuh pada 75°C untuk menanggalkan minyak masakan, mensteril dengan UVC, dan memastikan muatan yang siap kekal kering sehingga tujuh hari di dapur yang lembap.',
+   -- Head rewritten 2026-12-02 for mesin pencuci pinggan, see keyword-map.sql.
+   -- The slug stays mesin-basuh-pinggan: it is a live URL.
+   'mesin-basuh-pinggan', 'Mesin Pencuci Pinggan',
+   'Mesin Pencuci Pinggan di Malaysia untuk Keluarga Besar',
+   'Mesin Pencuci Pinggan (Dishwasher) di Malaysia | VATTI',
+   'Mesin pencuci pinggan (mesin basuh pinggan) VATTI untuk 17 dan 20 tetapan tempat: basuhan 75°C untuk periuk berminyak, pensterilan UVC, kering sehingga 7 hari.',
+   'Dua mesin pencuci pinggan bersaiz untuk isi rumah yang besar, pada 17 dan 20 tetapan tempat. Kedua-duanya membasuh pada 75°C untuk menanggalkan minyak masakan, mensteril dengan UVC, dan memastikan muatan yang siap kekal kering sehingga tujuh hari di dapur yang lembap.',
    'Mesin basuh pinggan VATTI DWBB7 terbina dalam deretan kabinet kelabu, pintunya terbuka dan raknya bercahaya, di dapur berdinding belakang marmar.'),
   ((SELECT id FROM product_category WHERE slug = 'one-tap-purifier-in-malaysia'), 'ms-MY',
    -- Head rewritten 2026-12-02 for penapis air bawah sinki with the loanword

@@ -57,9 +57,14 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Firecrawl KL; Search Console', '2026-12-02',
    'ROBAM Malaysia (robamliving.com) and Taobao Malaysia sell 嵌入式蒸烤箱; 蒸烤一体机 is the mainland manufacturer term. The page ranks 3.0 for 蒸烤箱, so the title keeps it first.'),
 
-  ('category:dishwasher-in-malaysia', 'ms-MY', 'mesin basuh pinggan', 'dishwasher', 140, 'volume',
-   'Ubersuggest MY ms', '2026-10-03',
-   'dishwasher 5,400/mo in the Malay data is the generic English term, a retailer SERP (see docs/competitor-gap-dishwasher.md). Title carries both.'),
+  -- Re-chosen 2026-12-02. Search Console (1 Oct to 30 Nov): mesin pencuci
+  -- pinggan 3,371 impressions at 8.9 for 1 click, against 115 for mesin basuh
+  -- pinggan at 7.0. Ubersuggest MY ms: pencuci 720, basuh 140. Page one for the
+  -- pencuci term (Ubersuggest MY, 16 Nov) titles the product that way (IKEA,
+  -- Wikipedia, Shopee, Lazada); this page was at 14 under "Mesin Basuh Pinggan".
+  ('category:dishwasher-in-malaysia', 'ms-MY', 'mesin pencuci pinggan', 'mesin basuh pinggan; dishwasher', 720, 'volume',
+   'Ubersuggest MY ms; Search Console', '2026-12-02',
+   'Was mesin basuh pinggan (140) on 2026-10-03; it stays in the meta and the body, where the page holds 7.0 for it. dishwasher 5,400/mo in the Malay data is the generic English term, a retailer SERP (see docs/competitor-gap-dishwasher.md). Title carries pencuci and the loanword.'),
   ('category:dishwasher-in-malaysia', 'zh-MY', '洗碗机', NULL, NULL, 'competitor',
    'Firecrawl KL', '2026-10-03',
    'Malaysian Chinese posts (liveinmalaysia88, leesharing.com) and Facebook groups all write 洗碗机.'),
