@@ -216,7 +216,7 @@ export const en = {
     compareNote:
       "Every figure here is the measured one from the model’s own spec sheet. A dash means it does not publish that measurement, not that it scores zero.",
     allSideBySide: (n: number) => `All ${n} models, side by side`,
-    choosing: (noun: string) => `Choosing a ${noun} in Malaysia`,
+    choosing: (noun: string) => `Choosing ${/^[aeiou]/i.test(noun) ? "an" : "a"} ${noun} in Malaysia`,
     trusted: (name: string) => `${name} trusted by 10,000+ Malaysians`,
     guideBlurb:
       "The long version: how the types differ, which of the numbers actually decide it, and which one suits the kitchen you already have.",

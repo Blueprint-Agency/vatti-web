@@ -72,11 +72,15 @@ INSERT INTO product_category_i18n
    'VATTI 华帝 C861G 煤气炉嵌在大理石台面上，拉丝灰玻璃面板与亮起的触控条，旁边是烤面包机、热水壶和砧板。'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY',
-   'combi-and-steam-oven-in-malaysia', '蒸烤箱',
-   '马来西亚蒸烤箱：强劲、健康又智能的蒸烤烹饪',
-   '蒸烤箱马来西亚 | VATTI 华帝嵌入式蒸烤一体机',
-   'VATTI 华帝蒸烤箱在马来西亚：70L 嵌入式蒸烤一体机，一个腔体就能蒸、烤、空气炸，另有蒸饭与煮粥模式和三档蒸汽，专为常蒸常烤的家庭厨房而设。',
-   '为蒸得和烤得一样多的家庭厨房而设计的嵌入式烤箱。三款全尺寸烤箱都能空气炸，其中两款是蒸烤箱，具备三档蒸汽和蒸饭、煮粥模式；另有一款 25L 嵌入式微波炉。',
+   -- Head rewritten 2026-12-02: 蒸烤箱 stays first in the title (it ranks
+   -- 3.0); 嵌入式 leads the H1 and 空气炸 joins the title. See keyword-map.sql.
+   -- The name feeds the section headings, which cover the O7559 and the M626
+   -- as well, and neither is a 蒸烤箱; the title, H1 and menus keep 蒸烤箱.
+   'combi-and-steam-oven-in-malaysia', '嵌入式烤箱',
+   '马来西亚嵌入式蒸烤箱：蒸、烤、空气炸一机搞定',
+   '蒸烤箱马来西亚 | VATTI 华帝嵌入式蒸烤一体机，可空气炸',
+   'VATTI 华帝嵌入式蒸烤箱在马来西亚：60 cm 标准尺寸，70 至 75L，适用 570 至 600 mm 橱柜开孔。一个腔体蒸、烤、空气炸，三档蒸汽，还能蒸饭煮粥。',
+   '华帝每一款嵌入式烤箱都是 60 cm 标准尺寸，适用宽 570 至 600 mm 的橱柜开孔。其中两款是蒸烤箱，一个腔体就能蒸、烤、空气炸，有三档蒸汽和蒸饭模式，VA06 另有煮粥模式；第三款是 75L 空气炸烤箱，另有一款 25L 嵌入式微波炉。',
    '一台 VATTI 华帝嵌入式蒸烤箱以平视高度嵌在深色胡桃木橱柜中，显示屏亮着，旁边是大理石墙面。'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'zh-MY',
@@ -286,9 +290,9 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    '热风对流让食物外皮酥脆、均匀上色；蒸汽锁住水分，让食物保持嫩滑。蒸烤箱可以单独使用其中一种，也能两者并用：VA06 可以蒸烤、蒸焗，VA05 有两种组合功能。所以同一个腔体，星期天烤全鸡，星期一蒸鱼。',
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 3,
-   '三款全尺寸烤箱与一款微波炉',
-   '三款烤箱容量为 70 公升（VA05 和 VA06）和 75 公升（O7559），一家人的烤肉和配菜可以一次放进去。M626 是 25L 嵌入式微波炉，带烧烤功能，用来翻热和快速烹煮，而不是烘焙。全系列没有小型烤箱，所以请先量好橱柜开孔再挑选，而不是买了才量。',
-   '70-75', 'L'),
+   '嵌入式烤箱尺寸：60 cm，开孔 570 至 600 mm',
+   '三款烤箱都是 60 cm 嵌入式烤箱：[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 宽 595 mm、高 595 mm，[O7559](/vatti-built-in-air-fryer-oven-07559/) 为 598 x 592 mm。每款都适用宽 570 至 600 mm、高 595 至 600 mm 的橱柜开孔，深度两款蒸烤箱至少 563 mm，O7559 至少 560 mm。内腔容量 VA05 和 VA06 为 70 公升，O7559 为 75 公升，一家人的烤肉和配菜可以一次放进去。全系列没有 45 cm 的小型烤箱，所以请先量好开孔再挑选，而不是买了才量；每款产品页面都附有该型号的尺寸图。',
+   '60', 'cm'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 4,
    '已经装进墙里的空气炸锅',
    '三款烤箱都能空气炸，利用烤箱原有的风扇和发热管，少油甚至无油就把食物烤得酥脆。O7559 附带专用空气炸烤架，VA05 有空气炸功能，VA06 则有两种空气炸模式。如果家里爱吃炸物又不想油炸，台面上就能少放一台电器。',
@@ -329,36 +333,47 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    '3', '层玻璃', 'safety');
 
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 1,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 4,
    '什么时候会用到蒸烤箱？',
    '凡是会用烤箱的时候，再加上原本要用蒸炉的时候。它能烘、烤、焗、蒸，涵盖厨房一周里对烤箱的大部分需求，从烤全鸡到蒸鱼、蒸饭都行。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 2,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 5,
    '嵌入式蒸烤箱可以用多久？',
    '保养得当，可用八至十年。按时为蒸汽系统除垢是大家最常忽略的一步，而它正是决定能用八年还是十年的关键。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 3,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 6,
    '蒸烤箱就是蒸箱吗？',
    '它包含了蒸箱。蒸烤箱可以单独或同时使用干热对流与蒸汽，所以专用蒸箱能做的它都能做，还能烘焙。[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 都是蒸烤箱；华帝目前的产品系列没有纯蒸箱。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 4,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 7,
    '蒸烤箱可以当空气炸锅用吗？',
    '一般不行，但这里有两款可以。[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 除了烘焙和蒸汽功能，都有空气炸模式，O7559 也附带专用空气炸烤架。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 5,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 8,
    '嵌入式蒸烤箱的温度范围是多少？',
    '蒸烤箱一般大约从 85°C 到 275°C，低温可以发面，高温可以烤肉。具体数值请查看您所看型号的产品页面。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 6,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 9,
    '蒸烤箱需要怎样保养？',
    '定期清洁、为蒸汽系统除垢，并检查炉门密封条。以马来西亚的水质，每三至六个月除垢一次最合适。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 7,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 10,
    '蒸烤箱需要加水吗？',
    '蒸汽功能需要用水。这些型号自带水箱，不必接驳水管，VA06 的水箱是 1.3 公升，所以加水是使用蒸汽功能的一部分。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 8,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 11,
    '热风烤箱和蒸烤箱有什么不同？',
    '热风烤箱只循环干热空气。蒸烤箱再加上蒸汽，这就是翻热的菜不会变干、烤肉外脆内嫩的原因。我们的[蒸烤箱指南](/buying-guide/what-is-a-combi-oven/)有完整介绍，[烤箱符号与含义](/tips-tricks/oven-symbols-and-meanings/)则解释每个模式图标的作用。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 9,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 12,
    '蒸烤箱煮得比较快吗？',
    '通常是的。蒸汽传热比干空气更有效率，所以蒸烤程序往往比单用热风更快达到同样的效果。'),
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 10,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 13,
    '蒸烤箱需要预热吗？',
-   '需要。凡是成败取决于食物放进去那一刻温度的料理都要预热，也就是大部分烘焙和所有烤肉。自动菜单会把预热纳入程序。我们的[烤箱预热要多久](/tips-tricks/how-long-to-preheat-oven/)指南按温度列出所需时间。');
+   '需要。凡是成败取决于食物放进去那一刻温度的料理都要预热，也就是大部分烘焙和所有烤肉。自动菜单会把预热纳入程序。我们的[烤箱预热要多久](/tips-tricks/how-long-to-preheat-oven/)指南按温度列出所需时间。'),
+  -- 1 to 3 follow the English, added 2026-12-02 (category-content.sql).
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 2,
+   '嵌入式烤箱是什么尺寸？',
+   '马来西亚市面上的嵌入式烤箱大多是 60 cm 宽，华帝的每一款烤箱都是。[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 宽 595 mm、高 595 mm、深 563 mm；[O7559](/vatti-built-in-air-fryer-oven-07559/) 为 598 x 592 mm，深 577 mm。三款都适用宽 570 至 600 mm、高 595 至 600 mm 的橱柜开孔。容量方面，蒸烤箱为 70 公升，O7559 为 75 公升。'),
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 3,
+   '有带微波功能的嵌入式烤箱吗？',
+   '不是同一台电器。华帝三款烤箱都没有微波功能。[M626](/built-in-microwave-m626/) 是另一台 25L 嵌入式微波炉，微波 800 W，烧烤 1,100 W，宽度和烤箱一样是 60 cm：开孔宽 570 至 600 mm、高 380 至 395 mm。'),
+
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 1,
+   '什么是嵌入式烤箱？',
+   '嵌入式烤箱是装进橱柜里的烤箱，不放在台面上，正面与柜门齐平。这样台面空出来，也放得下全尺寸内腔：华帝每一款嵌入式烤箱都是 60 cm 宽，容量 70 至 75 公升。[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 是蒸烤箱，能蒸也能烤；连同 [O7559](/vatti-built-in-air-fryer-oven-07559/)，三款都能空气炸。');
 
 -- ═══════════════════════════════════════════════════════════════════════════
 -- DISHWASHER
@@ -616,7 +631,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    '嵌入式蒸烤箱 VA05', '烘焙、蒸汽与空气炸', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06'), 'zh-MY',
    'Magic 系列蒸烤箱 VA06', '一个 70L 腔体全包办',
-   '一个 70 公升腔体，相当于五台电器：蒸、炖、烤、空气炸、蒸烤，全由彩色触控屏操作，内置 68 道食谱。两个隐藏式蒸发器带来真正的蒸汽，有三档湿度可选，所以烤肉不会变干，烤面包也能充分膨发。机身正面宽 595mm，适用 560mm 开孔。'),
+   '一个 70 公升腔体，相当于五台电器：蒸、炖、烤、空气炸、蒸烤，全由彩色触控屏操作，内置 68 道食谱。两个隐藏式蒸发器带来真正的蒸汽，有三档湿度可选，所以烤肉不会变干，烤面包也能充分膨发。机身正面宽 595mm，适用 570 至 600mm 开孔。'),
   ((SELECT id FROM product WHERE slug = 'built-in-microwave-m626'), 'zh-MY',
    'VATTI 华帝嵌入式微波炉 M626', '翻热，带烧烤功能', NULL),
 

@@ -1097,8 +1097,12 @@ SELECT id, 8, 'How much is it and who installs it?',
 -- (Slide32), which states both the product size and the built-in cut-out.
 
 UPDATE product SET intro_md =
-  'Five appliances in one 70-litre cavity: steam, stew, bake, air-fry and steam-bake, run from a colour touch screen with 68 recipes already in it. Two hidden evaporators give it real steam at three humidity levels, which is what lets it roast without drying and bake bread with oven spring. 595mm across the front, into a 560mm cut-out.'
+  'Five appliances in one 70-litre cavity: steam, stew, bake, air-fry and steam-bake, run from a colour touch screen with 68 recipes already in it. Two hidden evaporators give it real steam at three humidity levels, which is what lets it roast without drying and bake bread with oven spring. 595mm across the front, into a 570 to 600mm opening.'
   WHERE slug = 'vatti-magic-series-combi-oven-va06';
+-- The opening above was "a 560mm cut-out", the manual's figure. The catalogue
+-- drawing's 570 to 600 mm replaced it in the dimension rows and the FAQ on
+-- 2026-09-15 (spec-corrections-catalogue-2026-09.sql) and this sentence was
+-- missed; it contradicted the category page's size guide. Fixed 2026-12-02.
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 1, 'product', 'Width', '595 mm', NULL, 'width', 595, 595 FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06';
@@ -1927,8 +1931,11 @@ SELECT id, 5, 'product', 'Controls', 'Full digital touch screen', '60 minute tim
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size cabinet does the M626 need?',
-  'VATTI publishes no dimension drawing for this model. It is a built-in microwave for a standard 60cm cabinet run; have your dealer confirm the opening and the depth before the joinery is made.'
+  'A 60cm cabinet column. The catalogue drawing gives an opening 570 to 600 mm wide, 380 to 395 mm high and at least 370 mm deep. The microwave itself is 595 x 390 x 350 mm, plus a 20 mm front trim.'
   FROM product WHERE slug = 'built-in-microwave-m626';
+-- Rewritten 2026-12-02. It said VATTI publishes no drawing for the M626, but
+-- catalogue p.22 does, and its figures have been on this page's dimension
+-- table since product-outline-dimensions-2026-09.sql.
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'What does the combi mode do?',
   'It runs the microwave and the 1,100 W grill together, so food heats through from the microwave while the grill browns the surface. A microwave alone reheats; combi is what stops leftovers coming out pale and soft.'

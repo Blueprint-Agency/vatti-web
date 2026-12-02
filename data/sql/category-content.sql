@@ -58,7 +58,9 @@ UPDATE product_facet SET value = 4.5
 -- down ("Single Tap Water Purifier & Instant Hot Water Dispenser"), which the
 -- scrape did capture, so that is what goes in the hero: it is the string the
 -- page already ranks under, and it fits.
-UPDATE product_category SET h1 = 'Powerful, Healthy & Smart Cooking with Combi and Steam Ovens in Malaysia'
+-- The oven H1 no longer carries the live copy either: rewritten for the
+-- generic head term on 2026-12-02, see "the oven page's head" below.
+UPDATE product_category SET h1 = 'Built-in Ovens in Malaysia: Combi, Steam and Air Fry'
   WHERE slug = 'combi-and-steam-oven-in-malaysia';
 UPDATE product_category SET h1 = 'Advanced Dishwashers for Hygienic & Effortless Cleaning in Malaysia'
   WHERE slug = 'dishwasher-in-malaysia';
@@ -118,11 +120,40 @@ UPDATE product_category SET
 -- ovens and steam ovens") described a range that has since lost its steam-only
 -- oven. Both now lead on steam set for local cooking. The intro says "home
 -- kitchen" because three of the top ten results are restaurant combi ovens.
+--
+-- ── the oven page's head ───────────────────────────────────────────────────
+-- Retargeted 2026-12-02 on `built in oven` (720/month, SD 10) and `built in
+-- oven malaysia` (110, plus 140 for "in malaysia"), Ubersuggest MY. Search
+-- Console (sc-domain, 1 Sep to 30 Nov): the page ranks 1.1 for `vatti built in
+-- oven` but 65.3 for `built in oven` and 39.5 for `built in oven malaysia`,
+-- while `combi oven malaysia` holds at 10.0 (75 impressions) and `combi oven`
+-- at 20.6 (172). Page one for `built in oven` (Ubersuggest MY, 27 Nov) is brand
+-- category pages, every one titled "Built-in Oven(s)", under an AI Overview
+-- and People Also Ask; ours was titled "Combi Oven". So the title and H1 now
+-- lead on built-in oven and keep combi and steam beside it, for the term the
+-- page already holds.
+--
+-- What the page one results do not do, and this page now does: say what size
+-- the oven is and what opening it takes. Electrolux, the top result, prints no
+-- dimension at all; only one guide on page one gives a cut-out. `dimensions of
+-- built in oven` (210) and `size of built in oven` (170) are the measured
+-- questions, answered by guide 3 and FAQ 2 from product_dimension, never from
+-- a generic range. FAQ 1 defines the term for People Also Ask and AI answers,
+-- in a self-contained paragraph that names the models. The microwave FAQ (3) is for `built in oven with
+-- microwave` (260) and `built in oven and microwave` (170): VATTI's answer is
+-- a separate built-in microwave, which is what it says.
+--
+-- The Malay and Chinese heads are untouched: they lead on ketuhar kombi and
+-- 蒸烤箱 per keyword-map.sql. Their guide 3 and FAQs 11 and 12 follow the
+-- English in translation-{ms,zh}-categories.sql.
+-- Their heads were then retargeted the same day (Malay on ketuhar terbina
+-- dalam, Chinese widened around 蒸烤箱); see keyword-map.sql.
 UPDATE product_category SET
+  seo_title = 'Built-in Oven Malaysia | VATTI Combi, Steam & Air Fryer Ovens',
   meta_description =
-    'VATTI combi and steam ovens in Malaysia: 70L built-in ovens that steam, bake and air fry in one cavity, with steam rice, porridge and three steam levels.',
+    'VATTI built-in ovens in Malaysia: 60 cm, 70 to 75L, for a 570 to 600 mm cabinet opening. Combi ovens that steam, bake and air fry in one cavity.',
   intro_md =
-    'Built-in ovens for a home kitchen that steams as often as it bakes. Three full-size ovens that air fry, two of them combis with three steam levels and modes for rice and porridge, and a 25L built-in microwave.'
+    'Every VATTI built-in oven is a 60 cm oven for a cabinet opening 570 to 600 mm wide. Two are combi ovens that steam, bake and air fry in one cavity, with three steam levels and a steam-rice mode; the VA06 adds porridge. The third is a 75L air fryer oven, and beside them sits a 25L built-in microwave.'
   WHERE slug = 'combi-and-steam-oven-in-malaysia';
 
 -- ── the model each category leads with ─────────────────────────────────────
@@ -852,9 +883,9 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
    NULL, NULL),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 3,
-   'Three full-size ovens and a microwave',
-   'The three ovens are 70 litres (the VA05 and VA06) and 75 litres (the O7559), room for a family''s roast and its sides together. The M626 is a 25L built-in microwave with a grill, for reheating and quick cooking rather than baking. There is no compact oven in the range, so measure the cabinet opening before choosing rather than after.',
-   '70-75', 'L'),
+   'Built-in oven size: 60 cm, for a 570 to 600 mm opening',
+   'All three ovens are 60 cm built-in ovens: 595 mm wide and 595 mm high for the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/), 598 by 592 mm for the [O7559](/vatti-built-in-air-fryer-oven-07559/). Each takes a cabinet opening 570 to 600 mm wide and 595 to 600 mm high, at least 563 mm deep for the two combis and 560 mm for the O7559. Inside that is 70 litres on the VA05 and VA06 and 75 on the O7559, room for a family''s roast and its sides together. There is no 45 cm compact oven in the range, so measure the opening before choosing rather than after; each product page carries its model''s own drawing.',
+   '60', 'cm'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 4,
    'An air fryer that is already in the wall',
@@ -912,45 +943,60 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
 -- wording stays close. Changed on 2026-10-03: 1 names the dishes, 3 no longer
 -- points at the retired Z4501, 7 gives the VA06's tank size.
 INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 1,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 4,
    'When would you use a combi oven?',
    'Whenever you would use an oven, and in place of a steamer as well. It bakes, roasts, grills and steams, which covers most of what a kitchen asks of an oven in a week, from a roast chicken to steamed fish and rice.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 2,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 5,
    'What is the life expectancy of a built-in combi oven?',
    'Eight to ten years with proper maintenance. Descaling the steam system on schedule is the part people skip, and it is the part that decides whether you get eight or ten.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 3,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 6,
    'Is a combi oven a steam oven?',
    'It contains one. A combi runs dry convection heat and steam, separately or together, so it does everything a dedicated steam oven does and bakes as well. The [VA05](/built-in-combi-oven-va05/) and the [VA06](/vatti-magic-series-combi-oven-va06/) are both combis; VATTI''s current range has no steam-only oven.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 4,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 7,
    'Is a combi oven an air fryer?',
    'Not usually, but two here are. The [VA05](/built-in-combi-oven-va05/) and the [VA06](/vatti-magic-series-combi-oven-va06/) both carry an air-fry mode alongside their baking and steam functions, and the O7559 ships with its own air fry rack.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 5,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 8,
    'What is the temperature range of a built-in combi oven?',
    'Combi ovens typically run from around 85°C to 275°C, which covers gentle proving at the bottom and a hot roast at the top. Check the individual product page for the model you are looking at.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 6,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 9,
    'What maintenance does a combi oven need?',
    'Regular cleaning, descaling of the steam system, and a look at the door seals. Every three to six months is the right interval for the descale in Malaysian water.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 7,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 10,
    'Does a combi oven need water?',
    'Yes, for the steam side. These models carry their own tank rather than needing a plumbed supply, 1.3 litres on the VA06, so filling it is part of using the steam function.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 8,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 11,
    'What is the difference between a convection oven and a combi oven?',
    'A convection oven circulates hot dry air and nothing else. A combi adds steam to that, which is what stops a reheated dish drying out and what makes a roast crisp outside while staying moist inside. Our [combi oven guide](/buying-guide/what-is-a-combi-oven/) goes through it in full, and [oven symbols and meanings](/tips-tricks/oven-symbols-and-meanings/) explains what each mode icon does.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 9,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 12,
    'Do combi ovens cook faster?',
    'Often, yes. Steam transfers heat more efficiently than dry air, so a combi programme can reach the same result in less time than convection alone.'),
 
-  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 10,
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 13,
    'Do you preheat a combi oven?',
-   'Yes, for anything where the result depends on the temperature at the moment food goes in, which is most baking and all roasting. The auto-cooking menus handle the preheat as part of the programme. Our guide to [how long to preheat an oven](/tips-tricks/how-long-to-preheat-oven/) gives the times by temperature.');
+   'Yes, for anything where the result depends on the temperature at the moment food goes in, which is most baking and all roasting. The auto-cooking menus handle the preheat as part of the programme. Our guide to [how long to preheat an oven](/tips-tricks/how-long-to-preheat-oven/) gives the times by temperature.'),
+
+  -- 1 to 3 added 2026-12-02 with the built-in oven head (see above) and put
+  -- first, where a reader from search and an answer engine both look; the
+  -- original ten follow as 4 to 13.
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 2,
+   'What size is a built-in oven?',
+   'Most built-in ovens sold in Malaysia are 60 cm wide, and every VATTI oven is one. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) are 595 mm wide, 595 mm high and 563 mm deep; the [O7559](/vatti-built-in-air-fryer-oven-07559/) is 598 by 592 mm and 577 mm deep. All three take a cabinet opening 570 to 600 mm wide and 595 to 600 mm high. Capacity is 70 litres on the combis and 75 on the O7559.'),
+
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 3,
+   'Is there a built-in oven with a microwave?',
+   'Not in one appliance. None of the three VATTI ovens has a microwave function. The [M626](/built-in-microwave-m626/) is a separate 25L built-in microwave, 800 W with a 1,100 W grill, and the same 60 cm width as the ovens: it takes an opening 570 to 600 mm wide and 380 to 395 mm high.'),
+
+  ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 1,
+   'What is a built-in oven?',
+   'An oven built into the kitchen cabinets rather than standing on the worktop, its front flush with the cabinet doors. That leaves the counter clear and makes room for a full-size cavity: every VATTI built-in oven is 60 cm wide and holds 70 to 75 litres. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) are combi ovens that steam as well as bake; all three, the [O7559](/vatti-built-in-air-fryer-oven-07559/) included, air fry.');
 
 -- ── combi oven: the "Best for" row ─────────────────────────────────────────
 UPDATE product SET best_for = CASE slug

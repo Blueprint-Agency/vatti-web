@@ -138,7 +138,7 @@ Lap ruang ketuhar selepas ia sejuk dan biarkan kering. Kedua-dua ketuhar kombi V
 
 Ketuhar stim menjadikan mengukus sesuatu yang anda tetapkan dan tinggalkan, sesuai untuk dapur Malaysia yang mengukus ikan, telur, pau dan kuih setiap minggu. Jika anda juga membakar atau memanggang, ketuhar kombi melakukan kedua-duanya dalam satu ruang. Bandingkan [ketuhar kombi dan ketuhar stim VATTI](/ms/ketuhar-kombi/), atau cari pengedar di [halaman lokasi kedai](/store-locations/) kami.
 
-[Bandingkan ketuhar kombi VATTI](/ms/ketuhar-kombi/)
+[Bandingkan ketuhar terbina dalam VATTI](/ms/ketuhar-kombi/)
 ', 1320, 7, 'Vatti Malaysia', 9110, '2026-11-05T15:00:00+08:00', '2026-11-05T15:00:00+08:00', 0, 1, 'ms-MY', 'what-is-a-steam-oven',
 'Udang karang di atas pinggan dikukus di atas dulang berlubang ketuhar kombi VATTI, ruang ketuhar yang terbuka dipenuhi wap.');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (125, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

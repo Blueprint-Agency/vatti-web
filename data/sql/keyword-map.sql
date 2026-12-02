@@ -37,12 +37,25 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Firecrawl KL', '2026-10-03',
    'Malaysian sources write 煤气炉 / 煤气灶 / 燃气灶 with 嵌入式 (Fujioh MY on Facebook, ltlglobal.com.my, liveinmalaysia88). 炉头 appears mainly on Taobao. Not 炉头.'),
 
-  ('category:combi-and-steam-oven-in-malaysia', 'ms-MY', 'ketuhar kombi', 'ketuhar stim', NULL, 'competitor',
-   'Ubersuggest MY ms; Firecrawl KL', '2026-10-03',
-   'ketuhar measures 1,300/mo but the series is mostly restaurant names (Ketuhar Kulim, Khaf by Ketuhar). ketuhar stim, oven stim, ketuhar terbina dalam return nothing. Malaysian brand pages write "combi oven" in English; the Malay page uses ketuhar kombi and carries combi oven.'),
-  ('category:combi-and-steam-oven-in-malaysia', 'zh-MY', '蒸烤箱', '蒸烤一体机', NULL, 'competitor',
-   'Firecrawl KL', '2026-10-03',
-   'ROBAM Malaysia (robamliving.com) and Taobao Malaysia sell 嵌入式蒸烤箱; 蒸烤一体机 is the mainland manufacturer term.'),
+  -- Re-chosen 2026-12-02. Search Console (4 Oct to 30 Nov): ketuhar kombi never
+  -- produced an impression; the page showed only for `ketuhar` (418, position
+  -- 9.4, 0 clicks), mostly restaurant intent, which Google moved to the Malay
+  -- steam-oven guide on 6 Nov. Ubersuggest MY ms (2 Dec) measures the loanwords:
+  -- combi oven 1,600, oven steam 880, built in oven 720. Page one for
+  -- `ketuhar terbina dalam` (Firecrawl, 2 Dec) is this page at 1, then sellers
+  -- titling "Ketuhar Terbina Dalam 💬 Built in Oven" and "Ketuhar Stim Serba Guna
+  -- (Combi Oven)". So the page leads with the Malay built-in term, as the
+  -- English edition now does, and carries both loanwords in its title.
+  ('category:combi-and-steam-oven-in-malaysia', 'ms-MY', 'ketuhar terbina dalam', 'built in oven; combi oven', NULL, 'competitor',
+   'Ubersuggest MY ms; Search Console; Firecrawl MY', '2026-12-02',
+   'Was ketuhar kombi (2026-10-03): no impressions in two months. ketuhar terbina dalam still measures nothing on Ubersuggest, but it is what Malay sellers title the category beside "Built in Oven", and the loanwords carry the volume (combi oven 1,600, built in oven 720 in the ms data, which largely mirrors the English). ketuhar alone (1,300) is restaurant names and is not chased.'),
+  -- Kept 2026-12-02, secondaries widened. Search Console (4 Oct to 30 Nov):
+  -- 蒸烤箱 3.0 (109 impressions), 蒸烤一体机 3.0, 蒸烤炸一体机 4.3 (51),
+  -- 嵌入式烤箱 4.7, 烤箱 7.4 (107). Malaysian sellers write 蒸炸烤箱 / 蒸烤炸, so
+  -- 空气炸 joins the title; 嵌入式 leads the H1 to match the English head.
+  ('category:combi-and-steam-oven-in-malaysia', 'zh-MY', '蒸烤箱', '嵌入式烤箱; 蒸烤一体机; 蒸烤炸一体机', NULL, 'competitor',
+   'Firecrawl KL; Search Console', '2026-12-02',
+   'ROBAM Malaysia (robamliving.com) and Taobao Malaysia sell 嵌入式蒸烤箱; 蒸烤一体机 is the mainland manufacturer term. The page ranks 3.0 for 蒸烤箱, so the title keeps it first.'),
 
   ('category:dishwasher-in-malaysia', 'ms-MY', 'mesin basuh pinggan', 'dishwasher', 140, 'volume',
    'Ubersuggest MY ms', '2026-10-03',

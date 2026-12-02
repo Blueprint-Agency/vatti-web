@@ -34,7 +34,7 @@ export const ms: Dict = {
     categories: {
       "kitchen-hood-in-malaysia": "Hood Dapur",
       "cooker-hob-in-malaysia": "Dapur Gas",
-      "combi-and-steam-oven-in-malaysia": "Ketuhar Kombi",
+      "combi-and-steam-oven-in-malaysia": "Ketuhar Terbina Dalam",
       "dishwasher-in-malaysia": "Mesin Basuh Pinggan",
       "one-tap-purifier-in-malaysia": "Penapis Air One Tap",
     },
@@ -52,7 +52,7 @@ export const ms: Dict = {
     categories: {
       "kitchen-hood-in-malaysia": "Hood Dapur",
       "cooker-hob-in-malaysia": "Dapur Gas",
-      "combi-and-steam-oven-in-malaysia": "Ketuhar Kombi & Wap",
+      "combi-and-steam-oven-in-malaysia": "Ketuhar Terbina Dalam",
       "dishwasher-in-malaysia": "Mesin Basuh Pinggan",
       "one-tap-purifier-in-malaysia": "Penapis Air One Tap",
     },
@@ -473,7 +473,7 @@ export const ms: Dict = {
     links: {
       "kitchen-hood-in-malaysia": "Hood Dapur",
       "cooker-hob-in-malaysia": "Dapur Gas",
-      "combi-and-steam-oven-in-malaysia": "Ketuhar Kombi & Wap",
+      "combi-and-steam-oven-in-malaysia": "Ketuhar Terbina Dalam",
       "dishwasher-in-malaysia": "Mesin Basuh Pinggan",
       "one-tap-purifier-in-malaysia": "Penapis Air One Tap",
       "store-locations": "Lokasi Kedai",
