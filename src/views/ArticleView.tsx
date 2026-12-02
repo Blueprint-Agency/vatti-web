@@ -27,7 +27,7 @@ import { categoryNames } from "@/lib/queries/category";
 import { getProductCards, productNames } from "@/lib/queries/product";
 import { getRecipes, type Recipe } from "@/lib/queries/recipe";
 import { archiveHref, homeHref } from "@/lib/routes";
-import { formatDate } from "@/lib/site";
+import { formatDate, shownDate } from "@/lib/site";
 
 /**
  * An article page, in any edition. The route files are thin: English at
@@ -103,10 +103,7 @@ export function ArticlePage({
   const more = getMoreFromSection(article.section, article.id, article.lang);
   const d = dict(locale);
   const t = labels(d, getSectionName(article.section, locale));
-  const updatedAt =
-    article.modified_at && article.modified_at.slice(0, 10) > article.published_at.slice(0, 10)
-      ? article.modified_at
-      : null;
+  const shown = shownDate(article.published_at, article.modified_at);
   const sectionHref = archiveHref(locale, article.section);
   const href = articleHref(article.lang, article.path);
   const editions = editionsOf(article);
@@ -185,22 +182,14 @@ export function ArticlePage({
           </h1>
 
           <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-paper-muted">
-            {/* The updated date when there is one, so the date a reader sees is
-                the one the Article JSON-LD gives as dateModified. Both columns
-                carry a +08:00 offset, so the first ten characters compare as
-                Malaysian calendar dates. */}
-            {updatedAt ? (
-              <span>
-                {t.updated}{" "}
-                <time className="readout" dateTime={updatedAt.slice(0, 10)}>
-                  {formatDate(updatedAt, article.lang)}
-                </time>
-              </span>
-            ) : (
-              <time className="readout" dateTime={article.published_at.slice(0, 10)}>
-                {formatDate(article.published_at, article.lang)}
+            {/* The updated date when there is one (shownDate), so the date a
+                reader sees is the dateModified the Article JSON-LD gives. */}
+            <span>
+              {shown.updated && <>{t.updated} </>}
+              <time className="readout" dateTime={shown.iso.slice(0, 10)}>
+                {formatDate(shown.iso, article.lang)}
               </time>
-            )}
+            </span>
             {article.reading_minutes && (
               <>
                 <span aria-hidden="true">·</span>
@@ -292,7 +281,7 @@ export function ArticlePage({
               <ul className="mt-8 grid gap-5 [grid-template-columns:repeat(auto-fit,minmax(240px,1fr))]">
                 {more.map((m) => (
                   <li key={m.path}>
-                    <MoreCard article={m} lang={article.lang} />
+                    <MoreCard article={m} lang={article.lang} updated={t.updated} />
                   </li>
                 ))}
               </ul>
@@ -685,7 +674,16 @@ function RecipeCard({
   );
 }
 
-function MoreCard({ article, lang }: { article: ArticleCard; lang: string }) {
+function MoreCard({
+  article,
+  lang,
+  updated,
+}: {
+  article: ArticleCard;
+  lang: string;
+  updated: string;
+}) {
+  const shown = shownDate(article.published_at, article.modified_at);
   return (
     <Link
       href={article.href}
@@ -707,8 +705,11 @@ function MoreCard({ article, lang }: { article: ArticleCard; lang: string }) {
       <p className="font-medium leading-snug transition-colors group-hover:text-teal">
         {article.title}
       </p>
-      <p className="readout mt-auto text-xs text-paper-muted">
-        {formatDate(article.published_at, lang)}
+      <p className="mt-auto text-xs text-paper-muted">
+        {shown.updated && <>{updated} </>}
+        <time className="readout" dateTime={shown.iso.slice(0, 10)}>
+          {formatDate(shown.iso, lang)}
+        </time>
       </p>
     </Link>
   );

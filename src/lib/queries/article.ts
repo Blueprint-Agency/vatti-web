@@ -38,6 +38,8 @@ export type ArticleCard = {
   title: string;
   meta_description: string | null;
   published_at: string;
+  /** Selected by the related-articles query only, for the card's date. */
+  modified_at?: string | null;
   reading_minutes: number | null;
   url: string | null;
   alt: string | null;
@@ -307,7 +309,7 @@ export function articleCallouts(): Record<string, CalloutArticle> {
  */
 export function getMoreFromSection(section: string, excludeId: number, lang: string): ArticleCard[] {
   return cards(
-    `SELECT a.path, a.lang, a.title, a.meta_description, a.published_at, a.reading_minutes,
+    `SELECT a.path, a.lang, a.title, a.meta_description, a.published_at, a.modified_at, a.reading_minutes,
             i.url, coalesce(a.featured_image_alt, i.alt) AS alt
        FROM article a
        LEFT JOIN image i ON i.id = a.featured_image_id

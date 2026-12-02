@@ -49,3 +49,18 @@ export function formatDate(iso: string, locale = "en-MY"): string {
     timeZone: "Asia/Kuala_Lumpur",
   });
 }
+
+/**
+ * The date an article shows: its update when that falls on a later day than
+ * its publication, else its publication. Both columns carry a +08:00 offset,
+ * so the first ten characters compare as Malaysian calendar dates. Matches
+ * the dateModified the Article JSON-LD gives.
+ */
+export function shownDate(
+  publishedAt: string,
+  modifiedAt: string | null | undefined
+): { iso: string; updated: boolean } {
+  return modifiedAt && modifiedAt.slice(0, 10) > publishedAt.slice(0, 10)
+    ? { iso: modifiedAt, updated: true }
+    : { iso: publishedAt, updated: false };
+}
