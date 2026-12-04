@@ -218,3 +218,17 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
   ('article:microwave-vs-oven', 'zh-MY', '微波炉和烤箱的区别', '微波炉可以烤蛋糕吗', 90, 'volume',
    'Ubersuggest MY zh', '2026-12-05',
    'SD 54. Pulled 2 Dec, confirmed 5 Dec. Page one is an AI Overview, a Taiwanese guide in Traditional characters and two Baidu Zhidao answers: no Malaysian page. The secondary is a FAQ question, not a measured term.');
+
+-- N17, hood and hob: how to match a cooker hood to your hob (content schedule,
+-- December). English target, recorded in the article header too (see
+-- piece-n17-hood-and-hob.sql): `hood and hob` 1,900 (SD 11) and `kitchen hood
+-- and hob` 1,300 (SD 10), Ubersuggest MY en, 2 Dec. The page owns the pairing
+-- intent; `kitchen hood`, `cooker hood`, `hood dapur`, `dapur gas`, 抽油烟机 and
+-- 煤气炉 alone stay with the category pages, N3 and N5.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:hood-and-hob', 'ms-MY', 'hood dan hob', 'hood and hob; set hood dan hob', NULL, 'competitor',
+   'Ubersuggest MY ms', '2026-12-05',
+   'hood dan hob and set hood dan hob return no figure; the loanword hood and hob measures 2,900 in the Malay data (SD 10), so the title carries it in brackets. Page one for hood dan hob (cached 2026-12-04) is a Facebook video on choosing a hood, a dealer tag page titled Cooker Hood and Hob Set and an Instagram post (Masih keliru nak pilih hood dapur?): Malay sellers say hood and hob, not a Malay compound.'),
+  ('article:hood-and-hob', 'zh-MY', '烟灶搭配', '烟灶套装; 烟灶联动', NULL, 'competitor',
+   'Web search (Firecrawl out of credits); Ubersuggest MY zh', '2026-12-05',
+   'Ubersuggest MY zh holds no SERP or figure for 烟灶搭配, 烟机灶具搭配 or 烟灶套装. Ranking Chinese pages are buying guides (烟机灶具选购攻略) and marketplace listings titled 烟灶套装 / 烟灶套餐 that list 烟灶联动 as a feature; the Malaysian result is a brand bundle page. 搭配 names the matching question, 套装 the product, and the site already uses 烟灶联动 for Smart Auto Link.');
