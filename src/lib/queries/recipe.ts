@@ -18,6 +18,9 @@ export type Recipe = {
   appliance_md: string | null;
   /** Comma-separated terms for the Recipe node's `keywords`. */
   keywords: string | null;
+  /** The card's own picture (recipe.hero_image_id), for its Recipe node; NULL
+   *  falls back to the article's cover. */
+  hero_url: string | null;
   ingredients: string[];
   steps: string[];
 };
@@ -30,10 +33,11 @@ export type Recipe = {
  */
 export function getRecipes(articleId: number): Recipe[] {
   const rows = all<Omit<Recipe, "ingredients" | "steps">>(
-    `SELECT id, name, description, prep_minutes, cook_minutes, total_minutes,
-            yield_qty, yield_label, cuisine, meal_category, calories, notes,
-            appliance_md, keywords
-       FROM recipe WHERE article_id = ? ORDER BY position`,
+    `SELECT r.id, r.name, r.description, r.prep_minutes, r.cook_minutes, r.total_minutes,
+            r.yield_qty, r.yield_label, r.cuisine, r.meal_category, r.calories, r.notes,
+            r.appliance_md, r.keywords, i.url AS hero_url
+       FROM recipe r LEFT JOIN image i ON i.id = r.hero_image_id
+      WHERE r.article_id = ? ORDER BY r.position`,
     articleId
   );
   if (rows.length === 0) return [];

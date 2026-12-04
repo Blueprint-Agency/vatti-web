@@ -453,7 +453,9 @@ function recipeSchema(recipe: Recipe, article: Article, href: string) {
     description: recipe.description ?? undefined,
     url: `${SITE}${href}`,
     inLanguage: article.lang,
-    image: article.hero_url ? [article.hero_url] : undefined,
+    // The card's own picture when it has one (a jam card shows the jam), else
+    // the article's cover.
+    image: (recipe.hero_url ?? article.hero_url) ? [recipe.hero_url ?? article.hero_url] : undefined,
     datePublished: article.published_at,
     dateModified: article.modified_at ?? article.published_at,
     mainEntityOfPage: `${SITE}${href}`,
@@ -547,7 +549,10 @@ const IMAGE_LINE = /^!\[[^\]]*\]\([^)\s]+\)$/;
 type RecipeLabels = Dict["article"]["recipe"];
 
 function RecipeSummary({ recipes, labels }: { recipes: Recipe[]; labels: RecipeLabels }) {
-  const facts = recipes.flatMap((r) =>
+  // The main recipe only. With two cards (fillets and bites, tarts and jam) the
+  // strip printed both sets of figures unlabelled, so a reader could not tell
+  // which was which; each card still shows its own figures.
+  const facts = recipes.slice(0, 1).flatMap((r) =>
     [
       r.prep_minutes && { label: labels.prep, value: String(r.prep_minutes), unit: labels.min },
       r.cook_minutes && { label: labels.cook, value: String(r.cook_minutes), unit: labels.min },
