@@ -232,3 +232,14 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
   ('article:hood-and-hob', 'zh-MY', '烟灶搭配', '烟灶套装; 烟灶联动', NULL, 'competitor',
    'Web search (Firecrawl out of credits); Ubersuggest MY zh', '2026-12-05',
    'Ubersuggest MY zh holds no SERP or figure for 烟灶搭配, 烟机灶具搭配 or 烟灶套装. Ranking Chinese pages are buying guides (烟机灶具选购攻略) and marketplace listings titled 烟灶套装 / 烟灶套餐 that list 烟灶联动 as a feature; the Malaysian result is a brand bundle page. 搭配 names the matching question, 套装 the product, and the site already uses 烟灶联动 for Smart Auto Link.');
+
+-- N18, pineapple tarts (content schedule, December; Malay is the lead
+-- edition). English target (`pineapple tart recipe`, 590, SD 22) recorded in
+-- the article header, see piece-n18-pineapple-tarts.sql.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:pineapple-tart-recipe', 'ms-MY', 'resepi tart nenas', 'resepi tart nenas sukatan cawan', 2900, 'volume',
+   'Ubersuggest MY ms', '2026-12-05',
+   'SD 20; 18,100 in March 2026, the month before Raya. resepi tart nenas sukatan cawan 480 (SD 26, 2,900 in March), so every gram figure carries its cup measure. tart nenas gulung 390 (SD 26, 1,300 in March) and resepi tart nenas gulung 110, so the rolled shape gets its own section and card step; resepi jem nenas 110 is the second card. Page one is one 2011 blog recipe and videos. Slug and title spell it resepi, as searched; the section folder is resipi.'),
+  ('article:pineapple-tart-recipe', 'zh-MY', '黄梨饼', '黄梨饼做法', 880, 'volume',
+   'Ubersuggest MY zh', '2026-12-05',
+   'SD 60; 3,600 in January 2026. 黄梨饼做法 110 (590 in January). The schedule''s 黄梨挞 measures 20 and 黄梨塔 40, and Google''s results page for 黄梨挞 opens on a knowledge panel titled 黄梨饼, so the page leads with 黄梨饼 and carries 黄梨挞 in the recipe keywords. 凤梨酥 (880) is the Taiwanese pineapple cake, a different bake, and is not targeted.');
