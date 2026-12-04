@@ -207,3 +207,14 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
   ('article:chinese-steamed-egg-recipe', 'zh-MY', '蒸蛋', '蒸水蛋', 1300, 'volume',
    'Ubersuggest MY zh; Firecrawl KL', '2026-12-02',
    'SD 42; 蒸水蛋 720 (SD 47), 蒸蛋做法 260, 鸡蛋羹 260, 水蒸蛋 320. The first Chinese recipe term on the schedule that measures. Title leads with 蒸蛋做法, h1 with 蒸水蛋, the name Malaysian Chinese cooks use (SanTaste, Daigasikfaan).');
+
+-- N16, microwave vs oven (content schedule, December). English target
+-- (`microwave vs oven`, 720, SD 25) recorded in the article header, see
+-- piece-n16-microwave-vs-oven.sql.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:microwave-vs-oven', 'ms-MY', 'perbezaan microwave dan oven', 'beza oven dan microwave', 260, 'volume',
+   'Ubersuggest MY ms', '2026-12-05',
+   'SD 14; beza oven dan microwave 260 (SD 16), beza microwave dan oven 210. Pulled 2 Dec, confirmed 5 Dec. Malaysians type the loanwords, so title and slug say microwave and oven, with ketuhar gelombang mikro once in the body. Page one is an AI Overview, a Facebook post, TikTok videos and Indonesian brand blogs that say perbedaan: no Malaysian Malay guide.'),
+  ('article:microwave-vs-oven', 'zh-MY', '微波炉和烤箱的区别', '微波炉可以烤蛋糕吗', 90, 'volume',
+   'Ubersuggest MY zh', '2026-12-05',
+   'SD 54. Pulled 2 Dec, confirmed 5 Dec. Page one is an AI Overview, a Taiwanese guide in Traditional characters and two Baidu Zhidao answers: no Malaysian page. The secondary is a FAQ question, not a measured term.');
