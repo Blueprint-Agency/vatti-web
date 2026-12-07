@@ -336,3 +336,14 @@ product shot. There is no image record left in that file.
 
 Match the surrounding code. No new dependency for something a few lines of SQL or stdlib can do.
 Prefer deleting a template over adding a config flag to it.
+
+<!-- BEGIN:seo-playbook -->
+## SEO, AEO and GEO rules
+
+Before writing, refreshing or restructuring a page, or adding a page type, read
+`docs/seo-playbook.md` (the agency playbook, v1.0.0) and `docs/seo-playbook.local.md` (this client's
+facts, overrides and open gaps). Precedence: the law and the client's written instructions, then
+the local file and this repo's own rule docs, then the playbook. `docs/seo-playbook.md` is installed
+from seo-client-tracker (`npm run playbook:install`) and replaced on every install: change it
+there, not here.
+<!-- END:seo-playbook -->
