@@ -75,7 +75,7 @@ Every VATTI cooker hood is 895 to 898 mm wide, so the question is only how much 
 | [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) | Induction and ceramic | 750 mm | 2,000 / 2,300 W induction | Hood 146 mm wider |
 | [ER3601T](/ceramic-cooker-hob-er3601t/) | Ceramic, 3 zones | 580 mm | 1,000 to 2,200 W per zone | Hood 316 mm wider |
 
-Widths are from each model''s published drawing. For hoods from other ranges and how to measure, see our guide to [what hood size you need](/tips-tricks/what-hood-size-do-i-need/).
+Widths are from each model''s published drawing. For hoods from other ranges and how to measure, see our guide to [what hood size you need](/tips-tricks/how-to-measure-suction-power/).
 
 ## 2. Match the hood''s pull to the hob''s power
 

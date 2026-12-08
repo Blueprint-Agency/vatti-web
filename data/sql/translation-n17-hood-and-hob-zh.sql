@@ -56,7 +56,7 @@ VALUES (161, 'hood-and-hob', 'buying-guide/hood-and-hob', 'buying-guide',
 | [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) | 电磁炉加电陶炉 | 750 mm | 电磁炉区 2,000 / 2,300 W | 抽油烟机宽 146 mm |
 | [ER3601T](/ceramic-cooker-hob-er3601t/) | 电陶炉，3 炉区 | 580 mm | 每区 1,000 至 2,200 W | 抽油烟机宽 316 mm |
 
-宽度取自每款型号的官方尺寸图。其他系列的抽油烟机尺寸和测量方法，请看我们的[抽油烟机尺寸指南](/tips-tricks/what-hood-size-do-i-need/)（英文）。
+宽度取自每款型号的官方尺寸图。其他系列的抽油烟机尺寸和测量方法，请看我们的[抽油烟机尺寸指南](/tips-tricks/how-to-measure-suction-power/)（英文）。
 
 ## 2. 再配吸力和火力
 

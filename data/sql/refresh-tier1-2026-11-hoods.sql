@@ -139,7 +139,7 @@ Filter condition decides most of the result. A saturated charcoal filter stops a
 
 - **Noise:** You will run it for every meal, so compare decibel ratings.
 
-- **Width:** The hood should be at least as wide as the hob. See [what hood size you need](/tips-tricks/what-hood-size-do-i-need/).
+- **Width:** The hood should be at least as wide as the hob. See [what hood size you need](/tips-tricks/how-to-measure-suction-power/).
 
 - **Both modes:** If you might renovate later, a hood that runs ducted or recirculating keeps the option open.
 
@@ -227,7 +227,7 @@ A **ductless hood** draws air through the same grease stage, then through a char
 
 Stir-frying at high heat produces more smoke and oil mist in five minutes than an oven does in an hour. A hood should turn the kitchen''s air over 10 to 15 times an hour, and a wok pushes that well up. Our guide on [how to measure suction power](/tips-tricks/how-to-measure-suction-power/) works through the sum for your kitchen.
 
-A ducted hood can meet it, and the figure to compare is not only airflow but air pressure: the push a hood keeps once the air has to climb a riser and turn corners. The [VATTI kitchen hoods](/kitchen-hood-in-malaysia/) run from 420 Pa up to 1,700 Pa. At the top, the [VATTI Stellar V960](/vatti-stellar-series-cooker-hood-v960/) moves 3,690 m³/h at 1,700 Pa, for long ducts and high-rise units, and the [VATTI Magic V919](/vatti-magic-series-cooker-hood-v919/) gives 3,050 m³/h at 1,300 Pa for high-heat cooking every day. Our guide to [what hood size you need](/tips-tricks/what-hood-size-do-i-need/) explains how to match width and airflow to the hob.
+A ducted hood can meet it, and the figure to compare is not only airflow but air pressure: the push a hood keeps once the air has to climb a riser and turn corners. The [VATTI kitchen hoods](/kitchen-hood-in-malaysia/) run from 420 Pa up to 1,700 Pa. At the top, the [VATTI Stellar V960](/vatti-stellar-series-cooker-hood-v960/) moves 3,690 m³/h at 1,700 Pa, for long ducts and high-rise units, and the [VATTI Magic V919](/vatti-magic-series-cooker-hood-v919/) gives 3,050 m³/h at 1,300 Pa for high-heat cooking every day. Our guide to [what hood size you need](/tips-tricks/how-to-measure-suction-power/) explains how to match width and airflow to the hob.
 
 [![VATTI V960 cooker hood](https://cdn.vattimalaysia.com/2026/08/vatti-stellar-series-cooker-hood-v960-front.webp)](/vatti-stellar-series-cooker-hood-v960/)
 [![VATTI V919 cooker hood](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-cooker-hood-v919-front.webp)](/vatti-magic-series-cooker-hood-v919/)

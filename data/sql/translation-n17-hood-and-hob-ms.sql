@@ -56,7 +56,7 @@ Setiap cooker hood VATTI selebar 895 hingga 898 mm, jadi soalannya cuma berapa b
 | [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) | Induksi dan seramik | 750 mm | 2,000 / 2,300 W induksi | Hood 146 mm lebih lebar |
 | [ER3601T](/ceramic-cooker-hob-er3601t/) | Seramik, 3 zon | 580 mm | 1,000 hingga 2,200 W setiap zon | Hood 316 mm lebih lebar |
 
-Lebar diambil daripada lukisan rasmi setiap model. Untuk hood daripada rangkaian lain dan cara mengukur, lihat panduan kami tentang [saiz hood yang anda perlukan](/tips-tricks/what-hood-size-do-i-need/) (dalam bahasa Inggeris).
+Lebar diambil daripada lukisan rasmi setiap model. Untuk hood daripada rangkaian lain dan cara mengukur, lihat panduan kami tentang [saiz hood yang anda perlukan](/tips-tricks/how-to-measure-suction-power/) (dalam bahasa Inggeris).
 
 ## 2. Padankan kuasa sedutan hood dengan kuasa hob
 

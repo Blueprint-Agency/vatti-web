@@ -448,7 +448,7 @@ A **ductless hood** draws air through the same grease stage, then through a char
 
 Stir-frying at high heat produces more smoke and oil mist in five minutes than an oven does in an hour. A typical kitchen needs its air turned over about ten times an hour, which is roughly 650 to 800 m³/h of extraction, and a wok pushes that requirement up.
 
-A ducted hood can meet it, and the figure to compare is not only airflow but static pressure: the push a hood keeps once the air has to climb a riser and turn corners. The [VATTI kitchen hoods](/kitchen-hood-in-malaysia/) are ducted extractors running from 420 Pa up to 1,700 Pa, which is what a high-rise duct run needs. Our sizing guide on [what hood size you need](/tips-tricks/what-hood-size-do-i-need/) explains how to match width and airflow to the hob.
+A ducted hood can meet it, and the figure to compare is not only airflow but static pressure: the push a hood keeps once the air has to climb a riser and turn corners. The [VATTI kitchen hoods](/kitchen-hood-in-malaysia/) are ducted extractors running from 420 Pa up to 1,700 Pa, which is what a high-rise duct run needs. Our sizing guide on [what hood size you need](/tips-tricks/how-to-measure-suction-power/) explains how to match width and airflow to the hob.
 
 A ductless hood has no such number to win on. It can catch the grease and part of the smell, but the hot, wet air is still in the room, and charcoal saturates quickly under daily frying.
 
