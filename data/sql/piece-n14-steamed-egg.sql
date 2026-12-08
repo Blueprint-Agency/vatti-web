@@ -29,10 +29,8 @@
 -- Ids 150 to 152 (articles) and 40 to 42 (recipes) sit clear of N15, written
 -- in parallel.
 --
--- Image: none yet. The client has no photo of the dish; one food-only picture
--- is to be generated and uploaded, then the commented block at the foot of
--- this file switched on. Until then the article and its card render without a
--- cover, and the Recipe node has no `image`.
+-- Image: one food-only picture (the client has no photo of the dish),
+-- generated and switched on 2026-12-02; the rows are at the foot of this file.
 
 INSERT INTO article (id, slug, path, section, title, h1, meta_description, body_md, word_count, reading_minutes, author, featured_image_id, published_at, modified_at, schema_disabled, is_published, lang, translation_key)
 VALUES (150, 'chinese-steamed-egg-recipe', 'recipe/chinese-steamed-egg-recipe', 'recipe',
