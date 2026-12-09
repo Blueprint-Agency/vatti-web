@@ -59,6 +59,24 @@
       "phone": "011-1668 3380",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Alat+Dapur+Puncak+Alam%2C+17+Jalan+Eco+Perindustrian+5%2F5B%2C+Alam+Perdana%2C+42300+Puncak+Alam%2C+Selangor",
       "image": "2026/11/Alat-Dapur-Puncak-Alam.jpeg"
+    },
+    {
+      "slug": "hemos-puchong",
+      "name": "HEMOS Puchong",
+      "regionSlug": "klang-valley-malaysia",
+      "address": "No. 69, Jalan TPK 2/8, Taman Perindustrian Kinrara, Seksyen 2, 47180 Puchong, Selangor",
+      "phone": "012-630 1533",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=HEMOS%2C+69+Jalan+TPK+2%2F8%2C+Taman+Perindustrian+Kinrara%2C+47180+Puchong%2C+Selangor",
+      "image": "2026/12/HEMOS-Puchong.jpeg"
+    },
+    {
+      "slug": "mlife-kitchen-bath-warehouse-melaka",
+      "name": "MLIFE KITCHEN & BATH WAREHOUSE",
+      "regionSlug": "southern-region-malaysia",
+      "address": "13, Jalan Industri TMP 7, Taman Perindustrian Tanjung Minyak Perdana, 75260 Melaka",
+      "phone": "011-5585 9689",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=MLIFE+Kitchen+%26+Bath+Warehouse%2C+13+Jalan+Industri+TMP+7%2C+Taman+Perindustrian+Tanjung+Minyak+Perdana%2C+75260+Melaka",
+      "image": "2026/12/MLIFE-Kitchen-Bath-Warehouse-Melaka.webp"
     }
   ]
 }

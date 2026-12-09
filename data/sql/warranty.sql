@@ -33,6 +33,11 @@
 --   DARSON XTRA (MUAR), Emart Kompleks Karamunsing, Harmoni Bath & Kitchen,
 --   Home Style Marketing Sdn Bhd, VIVA NUEVA SDN BHD. Each is named as its
 --   store page names it.
+--   HEMOS, 2026-12-09, with its /store/hemos-puchong/ page. The shop trades
+--   as HEMOS; its company is HOMEWORKS KL SDN BHD (1651496-X), which is not
+--   the Johor HOMEWORKS SDN BHD below, so it is its own option.
+--   MLIFE KITCHEN & BATH WAREHOUSE, 2026-12-09, with its
+--   /store/mlife-kitchen-bath-warehouse-melaka/ page.
 --
 -- ONE OPTION PER DEALER, NOT PER BRANCH (client, 2026-11-04). The branch
 -- options were merged that day, 88 to 55:
@@ -92,6 +97,7 @@ INSERT INTO warranty_dealer (name) VALUES
   ('FILKEN'),
   ('Flo Plus Home Sdn Bhd'),
   ('Harmoni Bath & Kitchen'),
+  ('HEMOS'),
   ('HENG FOONG SANITARYWARE TRADING'),
   ('HK HOME ELECTRICAL SDN.BHD.'),
   ('HOME CARE KITCHEN SUPPLY SDN BHD'),
@@ -106,6 +112,7 @@ INSERT INTO warranty_dealer (name) VALUES
   ('LIVING PORTAL (M) SDN BHD'),
   ('LTL Global'),
   ('MANDI B.P. SDN BHD'),
+  ('MLIFE KITCHEN & BATH WAREHOUSE'),
   ('MULTI SKILL KITCHEN DESIGN SDN BHD'),
   ('MUM KITCH'),
   ('Nikko Kitchen & Design'),

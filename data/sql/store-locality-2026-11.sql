@@ -30,6 +30,7 @@ UPDATE store SET locality = 'Jalan Ipoh', state = 'Kuala Lumpur', postcode = '51
 UPDATE store SET locality = 'Bandar Sri Damansara', state = 'Kuala Lumpur', postcode = '52200' WHERE slug = 'klang-valley-eurotan-enterprise-sdn-bhd-2';
 UPDATE store SET locality = 'Puchong', state = 'Selangor', postcode = '47100' WHERE slug = 'filken-puchong';
 UPDATE store SET locality = 'Setapak', state = 'Kuala Lumpur', postcode = '53300' WHERE slug = 'harmoni-bath-kitchen-setapak';
+UPDATE store SET locality = 'Kinrara, Puchong', state = 'Selangor', postcode = '47180' WHERE slug = 'hemos-puchong';
 UPDATE store SET locality = 'Subang Jaya', state = 'Selangor', postcode = '47620' WHERE slug = 'klang-valley-jf-home-appliances-sdn-bhd';
 UPDATE store SET locality = 'Batu Caves', state = 'Selangor', postcode = '68100' WHERE slug = 'klang-valley-jw-sanitary-home-sdn-bhd';
 UPDATE store SET locality = 'SS2, Petaling Jaya', state = 'Selangor', postcode = '47300' WHERE slug = 'kbo-kuche-bath-outlet-ss2';
@@ -61,6 +62,7 @@ UPDATE store SET locality = 'Bandar Jaya Putra, Johor Bahru', state = 'Johor', p
 UPDATE store SET locality = 'Batu Pahat', state = 'Johor', postcode = '83000' WHERE slug = 'southern-region-homeworks-sdn-bhd';
 UPDATE store SET locality = 'Segamat', state = 'Johor', postcode = '85000' WHERE slug = 'southern-region-kah-hoe-enterprise';
 UPDATE store SET locality = 'Semabok, Melaka', state = 'Melaka', postcode = '75050' WHERE slug = 'southern-region-nikko-kitchen-amp-design-melaka';
+UPDATE store SET locality = 'Tanjung Minyak', state = 'Melaka', postcode = '75260' WHERE slug = 'mlife-kitchen-bath-warehouse-melaka';
 UPDATE store SET locality = 'Muar', state = 'Johor', postcode = '84000' WHERE slug = 'southern-region-nikko-kitchen-amp-design-muar';
 UPDATE store SET locality = 'Muar', state = 'Johor', postcode = '84000' WHERE slug = 'py-lighting-sdn-bhd';
 UPDATE store SET locality = 'Johor Jaya, Johor Bahru', state = 'Johor', postcode = '81100' WHERE slug = 'southern-region-tanradio-johor-jaya';
