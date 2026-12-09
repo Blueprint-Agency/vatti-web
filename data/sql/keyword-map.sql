@@ -169,12 +169,12 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
 -- N10, steamed fish (content schedule, November). English target recorded in
 -- the article header, see piece-n10-steamed-fish.sql.
 INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
-  ('article:steamed-fish-recipe', 'ms-MY', 'resepi ikan stim limau', 'resepi ikan stim halia chinese style', 720, 'volume',
-   'Ubersuggest MY ms', '2026-10-07',
-   'SD 17; resepi ikan stim 390 (SD 15) and the halia chinese style term 390. The lime style carries the volume, so it is the first card and the featured image. Slug and title spell it resepi, as searched; the section folder is resipi.'),
-  ('article:steamed-fish-recipe', 'zh-MY', '清蒸鱼', '蒸鱼', NULL, 'competitor',
-   'Firecrawl KL', '2026-11-05',
-   'Nothing measures on Ubersuggest MY zh (蒸鱼, 清蒸鱼, 港式蒸鱼). Malaysian Chinese recipes rank as 清蒸鱼 and 家常蒸鱼 (Lee Kum Kee Malaysia, SanTaste, Double Camel).');
+  ('article:steamed-fish-recipe', 'ms-MY', 'siakap stim limau', 'ikan siakap stim limau', 4400, 'volume',
+   'Ubersuggest MY ms; Search Console sc-domain', '2026-12-09',
+   'SD 26, 8,100 in February; ikan siakap stim limau 1,600 (SD 25), siakap stim halia 590 (SD 25), resepi ikan stim limau 720 (the target until 2026-12-09, at 8.5 in Search Console). Page one titles the dish Ikan Siakap Stim Limau, so the title and both card names say siakap. The lime style carries the volume, so it is the first card and the featured image. Slug unchanged (resepi-ikan-stim-limau); the section folder is resipi.'),
+  ('article:steamed-fish-recipe', 'zh-MY', '清蒸鱼', '蒸鱼时间', 480, 'volume',
+   'Ubersuggest MY zh; Search Console sc-domain', '2026-12-09',
+   'SD 46; 蒸鱼 1,600 (SD 40), 蒸鱼时间 390 (SD 31), 蒸鱼要多久 140, 港蒸鱼 140, 清蒸鱼酱汁 110. Nothing measured on 2026-11-05; by 2026-12-09 all of these do, and the page shows at about 5 for each. 清蒸鱼 stays the title term; the time and the sauce lead the title after it, since a third of the impressions ask how long or which sauce.');
 
 -- N8, moist chocolate steamed cake (content schedule, November; swapped in
 -- 2026-11-05). English target recorded in the article header, see

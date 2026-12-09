@@ -21,6 +21,17 @@
 -- nothing about a VATTI product is invented. 9114 is the Cantonese plate
 -- (featured here and in zh), 9115 the lime plate (featured in ms, and in the
 -- body here).
+--
+-- Refreshed 2026-12-09 (improvement 31), in all three editions, ahead of the
+-- Chinese New Year peak. Search Console (sc-domain, 5 Nov to 7 Dec): the
+-- Chinese edition earned 5,458 impressions at about 5 for 0.6% CTR, a third
+-- of them on how long to steam (蒸鱼时间 250, 蒸鱼要多久 274) or on the sauce
+-- (清蒸鱼酱汁做法 108, 港蒸鱼酱汁做法 107); this edition shows only for
+-- "how long to steam a fish" type queries, at 5 to 10. Added: the answer to
+-- that question in the first paragraph, a steaming time chart by weight, a
+-- section on the two sauces with their ratios, and two FAQs (boiling water
+-- first; the soy dressing). The times are kitchen practice, consistent with
+-- the 10 to 12 minutes the cards already give; no VATTI figure is added.
 
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
   (9114, 'https://cdn.vattimalaysia.com/2026/11/steamed-fish-cantonese.webp', NULL,
@@ -30,36 +41,60 @@ INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
 
 INSERT INTO article (id, slug, path, section, title, h1, meta_description, body_md, word_count, reading_minutes, author, featured_image_id, published_at, modified_at, schema_disabled, is_published, lang, translation_key)
 VALUES (130, 'steamed-fish-recipe', 'recipe/steamed-fish-recipe', 'recipe',
-'Steamed Fish Recipe: Cantonese and Malay Lime Styles',
-'Steamed Fish Recipe, Cantonese and Malay Lime Styles, in a Steam Oven',
-'Two steamed fish recipes for a Malaysian kitchen: Cantonese with soy, ginger and spring onion, and ikan stim limau with lime and chilli. Steam oven and wok methods.',
-'Steamed fish is one of the simplest dishes in a Malaysian kitchen and one of the easiest to get wrong. A few minutes too long and the flesh goes dry and tight; too short and it clings to the bone. This page gives two recipes, Cantonese steamed fish with soy, ginger and spring onion, and Malay ikan stim limau with lime and chilli, and shows how to steam both in a steam oven, with the wok method alongside.
+'Steamed Fish Recipe: Steaming Times, Cantonese and Lime Styles',
+'Steamed Fish Recipe, Cantonese and Malay Lime Styles, with a Steaming Time Chart',
+'How long to steam fish: about 10 to 12 minutes for a 600 to 700 g fish. A steaming time chart by weight, the soy and lime sauces, and two recipes, steam oven or wok.',
+'How long to steam fish: about 10 to 12 minutes for a whole siakap or red snapper of 600 to 700 g on full steam, and 6 to 8 minutes for fillets or a thin pomfret. A few minutes too long and the flesh goes dry and tight; too short and it clings to the bone. This page has a steaming time chart by weight, the two sauces, and two recipes, Cantonese steamed fish with soy, ginger and spring onion, and Malay ikan stim limau with lime and chilli, with the steam oven and wok methods for both.
 
 ### At a glance
 
-- **Fish:** a whole siakap (sea bass), red snapper or pomfret of 600 to 700 g serves 3 to 4.
-- **Time:** about 10 to 12 minutes of steaming for a fish that size.
+- **Fish:** a whole siakap (sea bass) or red snapper of 600 to 700 g serves 3 to 4.
+- **Time:** about 10 to 12 minutes of steaming for a fish that size; the chart below gives other sizes.
 - **Done when:** the flesh at the thickest part, near the head, is white all the way through and lifts off the bone.
 - **Steam oven setting:** the highest steam level.
 
 ## Choosing the fish
 
-Any firm white fish works. **Siakap** (sea bass) is the most common choice in Malaysia and the one most restaurants use. **Red snapper** (ikan merah) and **grouper** (kerapu) are firmer and sweeter; **pomfret** (bawal) is thinner and cooks a couple of minutes faster. Ask the fishmonger to scale and gut it. A fresh fish has clear eyes, red gills and flesh that springs back when pressed.
+Any firm white fish works. **Siakap** (sea bass) is the most common choice in Malaysia. **Red snapper** (ikan merah) and **grouper** (kerapu) are firmer and sweeter; **pomfret** (bawal) is thinner and cooks a couple of minutes faster. Ask the fishmonger to scale and gut it. A fresh fish has clear eyes, red gills and flesh that springs back when pressed.
 
 For a fish over 3 cm thick at its thickest point, cut two or three diagonal slashes on each side down to the bone. The steam reaches the centre faster, and the thick part is done at the same time as the tail.
 
+## How long to steam fish
+
+Go by the weight of the fish and how thick it is at its thickest point. The times below run from the moment the fish goes into a steam oven already full of steam on its highest level, or onto a rack over water at a hard boil.
+
+| Fish | Size | Steaming time |
+|---|---|---|
+| Fillet | about 2 cm thick | 6 to 8 minutes |
+| Pomfret or another thin whole fish | 300 to 400 g | 6 to 8 minutes |
+| Small whole fish | 400 to 600 g | 8 to 10 minutes |
+| Siakap or red snapper | 600 to 700 g | 10 to 12 minutes |
+| Large whole fish | 700 g to 1 kg | 12 to 15 minutes |
+| Thick grouper (kerapu) | over 1 kg | 15 to 18 minutes |
+
+Check at the low end of the range. Push a fork into a slash at the thickest part, near the head: the flesh should be white all the way through and lift off the bone; if it still looks glassy, give it two more minutes. Slash any fish over 3 cm thick, as above, or the tail dries out before the middle is done. These are kitchen times for the dish, not oven settings: VATTI publishes no steam temperature for either oven.
+
+**Fillets.** Lay them skin side down in one layer on a plate, on a few slices of ginger. Cut them to the same thickness so they finish together.
+
+## The two sauces
+
+Both sauces go on after the steaming liquid is poured away, so nothing dilutes them.
+
+- **Cantonese soy dressing:** 3 tbsp light soy sauce, 3 tbsp water, 1 tsp sugar and 1 tsp sesame oil, warmed until the sugar dissolves: one part soy to one part water. For a milder sauce, use 2 tbsp soy and 4 tbsp water; for a deeper one, use chicken stock in place of the water. The hot oil goes over the ginger and spring onion first, then the dressing around the fish, not over the aromatics.
+- **Lime broth for ikan stim limau:** 150 ml chicken stock or water brought to the boil with the garlic, chilli, 2 tbsp fish sauce and 1 tbsp sugar, then the juice of 4 to 5 limes stirred in off the heat. Taste it before you pour: sour first, then salty, then hot.
+
 ## Why steam it in a steam oven
 
-On the hob, a fish steams over boiling water with a lid on. The heat comes from below, the water can boil dry, and condensation drips off the lid onto the fish and dilutes the sauce. In a steam oven, steam fills the whole cavity, so the fish cooks evenly from every side and nothing drips onto it. You can also steam the rice and a vegetable on a second tray at the same time.
+On the hob, a fish steams over boiling water with a lid on. The heat comes from below, the water can boil dry, and condensation drips off the lid onto the fish and dilutes the sauce. In a steam oven, steam fills the whole cavity, so the fish cooks evenly from every side.
 
-Both VATTI combi ovens steam: the [VA05](/built-in-combi-oven-va05/) has low, mid and high steam modes, and the [VA06](/vatti-magic-series-combi-oven-va06/) has three steaming modes and a 1.3 L water tank. Use the highest setting for fish. Our guide to [what a steam oven is](/buying-guide/what-is-a-steam-oven/) explains how it works and what else it cooks.
+Both VATTI combi ovens steam: the [VA05](/built-in-combi-oven-va05/) has low, mid and high steam modes, and the [VA06](/vatti-magic-series-combi-oven-va06/) has three steaming modes, a 1.3 L water tank and, in VATTI''s words, no water dripping. Use the highest setting for fish. Our guide to [what a steam oven is](/buying-guide/what-is-a-steam-oven/) explains how it works and what else it cooks.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 
 ## Cantonese steamed fish
 
-The Cantonese way is about the fish itself: a short steam, the cooking liquid poured away, then fresh ginger and spring onion, hot oil and a light soy dressing. The ingredients and method are in the first recipe card below.
+The Cantonese way is about the fish itself: a short steam, the cooking liquid poured away, then fresh ginger and spring onion, hot oil and a light soy dressing. At Chinese New Year a whole steamed fish stands for abundance, so serve it whole, head and tail on. The ingredients and method are in the first recipe card below.
 
 Three things make the difference:
 
@@ -78,7 +113,13 @@ Add the lime juice off the heat. Boiled lime juice turns bitter, so heat the bro
 ## Steamed fish FAQs
 
 **How long do you steam a fish?**
-About 10 to 12 minutes for a whole fish of 600 to 700 g on full steam, and 6 to 8 minutes for fillets or a thin fish such as pomfret. Check the thickest part near the head: the flesh should be white all the way through and lift off the bone.
+About 10 to 12 minutes for a whole fish of 600 to 700 g on full steam, and 6 to 8 minutes for fillets or a thin fish such as pomfret. Check the thickest part near the head: the flesh should be white all the way through and lift off the bone. The chart above gives other sizes, from 6 minutes for a fillet to 18 for a large grouper.
+
+**Should the water be boiling before the fish goes in?**
+Yes. Put the fish in only when the steam is up: over water at a hard boil in a wok, or in a steam oven preheated on its highest steam level. A fish that goes in before the steam is up cooks slowly and unevenly, and the times in the chart no longer hold.
+
+**How do you make the sauce for steamed fish?**
+For the Cantonese style, mix light soy sauce and water one to one: 3 tbsp of each, with 1 tsp sugar and 1 tsp sesame oil, warmed until the sugar dissolves. Pour off the steaming liquid, sizzle the oil over the ginger and spring onion, then pour the dressing around the fish.
 
 **Can I steam fish without a steamer?**
 Yes. In a wok, stand the plate on a rack above boiling water, cover and steam on high heat. In a steam oven, put the plate on the tray and use the highest steam setting.
@@ -94,17 +135,17 @@ Siakap (sea bass) is the most common. Red snapper and grouper are firmer and swe
 
 ## Final thoughts
 
-Steamed fish rewards a fresh fish, a short steam and a dressing added at the end. In a steam oven it is close to foolproof: the steam is even, nothing drips onto the fish, and the rice can steam on the tray below. See the [VATTI combi and steam ovens](/combi-and-steam-oven-in-malaysia/), or read [what a steam oven is](/buying-guide/what-is-a-steam-oven/) to see what else it cooks.
+Steamed fish rewards a fresh fish, a short steam and a dressing added at the end. In a steam oven it is close to foolproof: the steam fills the whole cavity and cooks the fish evenly. See the [VATTI combi and steam ovens](/combi-and-steam-oven-in-malaysia/), or read [what a steam oven is](/buying-guide/what-is-a-steam-oven/) to see what else it cooks.
 
 [Compare VATTI combi ovens](/combi-and-steam-oven-in-malaysia/)
-', 880, 5, 'Vatti Malaysia', 9114, '2026-11-05T20:00:00+08:00', '2026-11-05T20:00:00+08:00', 0, 1, 'en-MY', 'steamed-fish-recipe');
+', 1300, 6, 'Vatti Malaysia', 9114, '2026-11-05T20:00:00+08:00', '2026-12-09T12:00:00+08:00', 0, 1, 'en-MY', 'steamed-fish-recipe');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (130, (SELECT id FROM blog_category WHERE slug = 'recipe'), 1);
 INSERT INTO article_image (article_id, image_id, position) VALUES (130, 9115, 1);
 
 INSERT INTO recipe (id, article_id, position, name, description, prep_minutes, cook_minutes, total_minutes, yield_qty, yield_label, cuisine, meal_category, calories, notes, hero_image_id) VALUES
   (17, 130, 1, 'Cantonese Steamed Fish',
    'A whole fish steamed until just done, then dressed with fresh ginger, spring onion, sizzling oil and a light soy sauce.',
-   15, 12, 27, '4', '3 to 4 servings', 'Cantonese, Malaysian', 'Main Course', NULL,
+   15, 15, 30, '4', '3 to 4 servings', 'Cantonese, Malaysian', 'Main Course', NULL,
    'No steam oven? Stand the plate on a rack in a wok over rapidly boiling water, cover and steam on high heat for the same time. For pomfret or fillets, steam for 6 to 8 minutes.',
    9114),
   (18, 130, 2, 'Ikan Stim Limau (Steamed Fish with Lime and Chilli)',
