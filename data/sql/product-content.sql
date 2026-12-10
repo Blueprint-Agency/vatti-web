@@ -121,7 +121,11 @@ SELECT id, 2, 'product', 'Height', '1,077 mm', 'with the chimney fitted' FROM pr
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 3, 'product', 'Depth', '354 mm', NULL FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 4, 'product', 'Chimney', '218 mm wide', '324 mm deep' FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
+-- Depth only. The drawing never labels the chimney's width: its "218" spans two
+-- marks at the top of the chimney, not the chimney, which measures about
+-- 420 mm against the drawn 896 mm body. That is a reading, not a published
+-- figure, so no width is given (corrected 2026-12-11; it said 218 mm wide).
+SELECT id, 4, 'product', 'Chimney', '324 mm deep', NULL FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 5, 'product', 'Power', '208 W', '220 to 240 V, 50 Hz' FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 
@@ -144,7 +148,7 @@ SELECT id, 11, 'installation', 'Burner centre from the wall', '280 mm maximum', 
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V929?',
-  '896 mm wide, 354 mm deep and 1,077 mm tall with the chimney on. The chimney itself is 218 mm wide and 324 mm deep, so it reads narrower than the body from the front.'
+  '896 mm wide, 354 mm deep and 1,077 mm tall with the chimney on. The chimney is 324 mm deep and narrower than the body; VATTI''s drawing does not give its width.'
   FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V929 be installed above the hob?',
