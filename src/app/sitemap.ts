@@ -10,6 +10,7 @@ import { productSlugs } from "@/lib/queries/product";
 import { redirectPaths } from "@/lib/queries/redirect";
 import { storeSlugs } from "@/lib/queries/store";
 import { archivePageHref, homeHref } from "@/lib/routes";
+import { VISUALISER_EDITIONS } from "@/views/VisualiserView";
 
 /**
  * Read from the database at build time, exactly like the routes themselves, so
@@ -87,6 +88,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /instruction-manual/<model>/ is deliberately absent: those are noindex
     // QR-code landing pages. See src/lib/manuals.ts.
     entry("/instruction-manual/"),
+    // The kitchen visualiser, one hreflang set across its three editions.
+    ...Object.values(VISUALISER_EDITIONS).map((p) => entry(p!, undefined, VISUALISER_EDITIONS)),
     ...productSlugs().map((slug) => entry(`/${slug}/`)),
     // Every edition of every category, each carrying its hreflang set.
     ...rows<{ id: number }>(`SELECT id FROM product_category ORDER BY sort_order`).flatMap(({ id }) => {

@@ -7,6 +7,8 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { DatabaseSync } from "node:sqlite";
 
+import { CDN } from "./cdn.mjs";
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const file = join(root, ".data/vatti.db");
 if (!existsSync(file)) {
@@ -308,6 +310,8 @@ check("slug collisions across the root namespace", `
       .map((r) => `${prefixOf[r.lang]}category/${r.slug}`),
     // Static routes, which have no table.
     "about-us", "contact-us", "store-locations", "vatti-ewarranty", "vatti-pay", "instruction-manual",
+    // Built in all three editions (src/lib/routes.ts).
+    "kitchen-visualiser", "ms/kitchen-visualiser", "zh/kitchen-visualiser",
   ]);
   const broken = [];
   const rows = [
@@ -345,6 +349,43 @@ check("redirect loops", `
 check("redirect pointing at itself", `
   SELECT from_path FROM redirect WHERE from_path = to_path`);
 
+// The kitchen visualiser (visualiser_* in schema.sql). A render of a model the
+// site no longer sells would offer a hood whose page 301s away; re-run
+// scripts/visualiser-import.mjs after retiring one and its rows go.
+check("visualiser renders of unpublished products", `
+  SELECT s.url FROM visualiser_shot s JOIN product p ON p.slug = s.product_slug
+   WHERE p.is_published = 0`);
+
+// finish names a colourway on that product's own page, and a product with such
+// colourways must say which one each render is, or two renders collide.
+check("visualiser finish not a colourway of its product", `
+  SELECT s.product_slug, s.finish FROM visualiser_shot s JOIN product p ON p.slug = s.product_slug
+   WHERE s.finish IS NOT NULL
+     AND NOT EXISTS (SELECT 1 FROM product_colourway c WHERE c.product_id = p.id AND c.name = s.finish)`);
+check("visualiser render with no finish on a product with colourways", `
+  SELECT s.url FROM visualiser_shot s JOIN product p ON p.slug = s.product_slug
+   WHERE s.finish IS NULL AND EXISTS (SELECT 1 FROM product_colourway c WHERE c.product_id = p.id)`);
+
+// Every kitchen and angle is named in every edition: a missing name would
+// print a slug on a Malay or Chinese page.
+check("visualiser kitchen or angle unnamed in an edition", `
+  SELECT x.kind, x.slug, l.lang FROM
+    (SELECT 'kitchen' AS kind, slug FROM visualiser_kitchen UNION ALL
+     SELECT 'angle', slug FROM visualiser_angle) x
+    CROSS JOIN (SELECT 'en-MY' AS lang UNION ALL SELECT 'ms-MY' UNION ALL SELECT 'zh-MY') l
+   WHERE NOT EXISTS (SELECT 1 FROM visualiser_label v
+                      WHERE v.kind = x.kind AND v.slug = x.slug AND v.lang = l.lang)`);
+
+// A kitchen or angle with no render is a chip that is always disabled.
+check("visualiser kitchen or angle with no render", `
+  SELECT 'kitchen' AS kind, slug FROM visualiser_kitchen
+   WHERE slug NOT IN (SELECT kitchen FROM visualiser_shot)
+  UNION ALL
+  SELECT 'angle', slug FROM visualiser_angle WHERE slug NOT IN (SELECT angle FROM visualiser_shot)`);
+
+check("visualiser render not on the CDN", `
+  SELECT url FROM visualiser_shot WHERE url NOT LIKE '${CDN}/%'`);
+
 // Post-migration guard. Fails once Phase 2 has repointed media at the CDN and
 // any legacy WordPress URL reappears in image.url.
 if (process.env.MEDIA_MIGRATED === "1") {
@@ -363,6 +404,7 @@ if (process.argv.includes("--assets")) {
   const targets = [
     ...db.prepare("SELECT url FROM image").all().map((r) => ({ url: r.url, kind: "image" })),
     ...db.prepare("SELECT DISTINCT url FROM product_download").all().map((r) => ({ url: r.url, kind: "pdf" })),
+    ...db.prepare("SELECT url FROM visualiser_shot").all().map((r) => ({ url: r.url, kind: "render" })),
   ];
   console.log(`\nchecking ${targets.length} assets over the network...`);
   const broken = [];

@@ -35,6 +35,7 @@ export const en = {
     contactUs: "Contact Us",
     logoAlt: "VATTI Malaysia",
     language: "Language",
+    visualiser: "Kitchen Visualiser",
     /** Keyed on the English category slug, which is the category's identity. */
     categories: {
       "kitchen-hood-in-malaysia": "Kitchen Hood",
@@ -45,6 +46,58 @@ export const en = {
     } as Record<string, string>,
   },
 
+
+  /** /kitchen-visualiser/. Kitchen and angle names are data (visualiser_label). */
+  visualiser: {
+    metaTitle: "Kitchen Visualiser | Try VATTI Hoods in a Modern Kitchen",
+    metaDescription: (models: number, kitchens: string[]) =>
+      `See all ${models} VATTI kitchen hoods in ${kitchens.length} kitchens, from ${kitchens[0]} to ${kitchens.at(-1)}. Switch models and finishes, change the view and compare two side by side.`,
+    eyebrow: "Kitchen Visualiser",
+    h1: "See the hood in the kitchen before you choose it",
+    lede: "Every VATTI hood, rendered into the same kitchen. Pick a kitchen and a view, then switch models and compare two side by side.",
+    rangeLink: "Compare every hood's airflow, pressure and noise in the kitchen hood range",
+    kitchen: "Kitchen",
+    view: "View",
+    model: "Hood",
+    finish: "Finish",
+    compare: "Compare",
+    compareWith: "Compare with",
+    compareOff: "Stop comparing",
+    divider: (a: string, b: string) => `Drag to compare the ${a} and the ${b}`,
+    fullscreen: "Full screen",
+    exitFullscreen: "Exit full screen",
+    share: "Share",
+    copied: "Link copied",
+    prev: "Previous hood",
+    next: "Next hood",
+    viewProduct: (code: string) => `See the ${code}`,
+    checkFit: "Check it fits your kitchen",
+    whatsapp: (code: string) => `Ask about the ${code}`,
+    whatsappMessage: (code: string, finish: string | null, kitchen: string, url: string) =>
+      `Hi, I'm interested in the ${code}${finish ? ` (${finish})` : ""}. I was looking at it in the ${kitchen} kitchen on your kitchen visualiser: ${url}`,
+    alt: (name: string, finish: string | null, kitchen: string, angle: string) =>
+      `${name}${finish ? `, ${finish},` : ""} installed in the ${kitchen} kitchen, ${angle.toLowerCase()} view`,
+    fallbackAngle: (code: string, angle: string, shown: string) =>
+      `The ${code} has no ${angle.toLowerCase()} view yet, so this is the ${shown.toLowerCase()} view.`,
+    fallbackKitchen: (code: string, kitchen: string, shown: string) =>
+      `The ${code} is not rendered in ${kitchen} yet, so this is the ${shown} kitchen.`,
+    notRendered: "Not rendered yet",
+    note: "These are AI-generated renders, made to show colour and proportion against the cabinets. Each product page has the model's exact dimensions.",
+    allModels: "Every hood in the visualiser",
+    bestFor: "Best for",
+    sound: {
+      heading: "Hear the noise level",
+      simulated: "Simulated",
+      calibrate: "Set your volume",
+      calibrateHint:
+        "Play this and turn your volume until it sounds as loud as someone talking to you across a table. Everything else plays relative to it.",
+      conversation: "Normal conversation",
+      fridge: "Fridge hum",
+      stop: "Stop",
+      scaleLabel: (items: string) => `Noise scale: ${items}`,
+      note: "One fan-like sound for every hood, played at each model's published noise figure relative to the others, so the gap between two models is true on any device even though the volume is yours. Real hoods differ in tone. Everyday levels are typical figures (CDC). Headphones give the truest result; on an iPhone, turn off silent mode.",
+    },
+  },
   footer: {
     products: "Products",
     company: "Company",

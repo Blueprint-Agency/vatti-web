@@ -24,6 +24,8 @@ const STATIC: Record<string, readonly Locale[]> = {
   "vatti-ewarranty": ["en"],
   "vatti-pay": ["en"],
   "instruction-manual": ["en"],
+  // Built in all three editions from the start (2026-12-10).
+  "kitchen-visualiser": ["en", "ms", "zh"],
 };
 
 export function homeHref(locale: Locale): string {

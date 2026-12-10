@@ -31,6 +31,7 @@ export const zh: Dict = {
     contactUs: "联系我们",
     logoAlt: "VATTI 华帝马来西亚",
     language: "语言",
+    visualiser: "厨房效果图",
     categories: {
       "kitchen-hood-in-malaysia": "抽油烟机",
       "cooker-hob-in-malaysia": "煤气炉",
@@ -40,6 +41,56 @@ export const zh: Dict = {
     },
   },
 
+
+  visualiser: {
+    metaTitle: "抽油烟机效果图：在现代厨房中预览每款 VATTI 华帝油烟机",
+    metaDescription: (models: number, kitchens: string[]) =>
+      `在${kitchens.join("、")}厨房效果图中查看全部 ${models} 款 VATTI 抽油烟机，看清烟机与橱柜颜色是否搭配。切换型号和颜色、改变视角、并排比较两款，再通过 WhatsApp 咨询我们。`,
+    eyebrow: "厨房效果图",
+    h1: "选购之前，先在厨房效果图里看看抽油烟机",
+    lede: "每款 VATTI 抽油烟机都放进同一个厨房里呈现。选择厨房和视角，再切换型号，并排比较两款。",
+    rangeLink: "在抽油烟机系列中比较每款的风量、风压和噪音",
+    kitchen: "厨房",
+    view: "视角",
+    model: "烟机",
+    finish: "颜色",
+    compare: "比较",
+    compareWith: "比较对象",
+    compareOff: "停止比较",
+    divider: (a: string, b: string) => `拖动以比较 ${a} 和 ${b}`,
+    fullscreen: "全屏",
+    exitFullscreen: "退出全屏",
+    share: "分享",
+    copied: "链接已复制",
+    prev: "上一款",
+    next: "下一款",
+    viewProduct: (code: string) => `查看 ${code}`,
+    checkFit: "看看是否适合您的厨房",
+    whatsapp: (code: string) => `咨询 ${code}`,
+    whatsappMessage: (code: string, finish: string | null, kitchen: string, url: string) =>
+      `您好，我对 ${code}${finish ? `（${finish}）` : ""}感兴趣。我在你们的厨房效果图上看了它在${kitchen}厨房里的样子：${url}`,
+    alt: (name: string, finish: string | null, kitchen: string, angle: string) =>
+      `${name}${finish ? `（${finish}）` : ""}，安装在${kitchen}厨房，${angle}视角`,
+    fallbackAngle: (code: string, angle: string, shown: string) =>
+      `${code} 暂无${angle}效果图，现显示${shown}视角。`,
+    fallbackKitchen: (code: string, kitchen: string, shown: string) =>
+      `${code} 暂无${kitchen}厨房效果图，现显示${shown}厨房。`,
+    notRendered: "暂未提供",
+    note: "以上为 AI 生成的效果图，用于呈现烟机与橱柜的颜色和比例搭配。每款型号的准确尺寸请见产品页面。",
+    allModels: "效果图中的全部烟机",
+    bestFor: "适合",
+    sound: {
+      heading: "试听噪音大小",
+      simulated: "模拟",
+      calibrate: "先调好音量",
+      calibrateHint: "播放这段声音，把音量调到像有人隔着桌子和您说话那么大。其他声音都以它为基准播放。",
+      conversation: "正常交谈",
+      fridge: "冰箱运转声",
+      stop: "停止",
+      scaleLabel: (items: string) => `噪音刻度：${items}`,
+      note: "每款烟机都使用同一种风机声，并按各型号公布的噪音值相对播放。音量由您的设备决定，但两款型号之间的差距在任何设备上都是准确的。实际烟机的音色各有不同。日常声音为常见参考值（CDC）。戴耳机效果最准确；iPhone 请关闭静音模式。",
+    },
+  },
   footer: {
     products: "产品",
     company: "公司",

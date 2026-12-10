@@ -44,6 +44,7 @@ import {
   type Video,
 } from "@/lib/queries/product";
 import { Inline, Markdown } from "@/lib/markdown";
+import { visualiserPreview } from "@/lib/queries/visualiser";
 import { whatsappLink } from "@/lib/site";
 import { warrantyFor } from "@/lib/warranty-terms";
 
@@ -271,6 +272,7 @@ function ProductView({ product }: { product: Product }) {
   const faqs = getProductFaqs(product.id);
   const related = getRelated(product.id);
   const colourways = getColourways(product.id);
+  const preview = visualiserPreview(product.slug);
   const shown = gallery.length ? gallery : all;
   // A swatch whose shot is not in the gallery has nothing to switch to, so it
   // is left off rather than rendered as a button that does nothing.
@@ -441,6 +443,32 @@ function ProductView({ product }: { product: Product }) {
                       ))}
                     </ul>
                   </div>
+                )}
+
+                {/* The kitchen visualiser, opened on this model. Only for models
+                    with renders, so the link never lands on a different hood. */}
+                {preview && (
+                  <Link
+                    href={`/kitchen-visualiser/?m=${preview.model}`}
+                    className="group mt-8 flex items-center gap-4 rounded-sm border border-line p-2 pr-4 transition-colors hover:border-teal"
+                  >
+                    <Image
+                      src={preview.url}
+                      alt=""
+                      width={preview.width}
+                      height={preview.height}
+                      sizes="128px"
+                      className="w-32 shrink-0 rounded-[2px]"
+                    />
+                    <span className="text-sm">
+                      <span className="block font-semibold text-ink group-hover:text-teal">
+                        See the {product.model_code} in a kitchen
+                      </span>
+                      <span className="mt-1 block text-ink-muted">
+                        Switch cabinet colours and views in the kitchen visualiser
+                      </span>
+                    </span>
+                  </Link>
                 )}
 
                 {/* Desktop CTA; mobile gets the sticky bar instead. Deliberately

@@ -11,9 +11,11 @@ import type { Editions } from "@/lib/alternates";
 export type { Editions };
 
 /**
- * Primary menu, item for item: Home · Products ▾ · Store Locations ·
- * About VATTI · Blog ▾ · eWarranty · Contact Us · Catalog. Visitors arriving
- * from search on a deep page navigate by this menu.
+ * Primary menu, item for item: Home · Products ▾ · Kitchen Visualiser ·
+ * Store Locations · About VATTI · Blog ▾ · eWarranty · Contact Us · Catalog.
+ * Visitors arriving from search on a deep page navigate by this menu. The
+ * visualiser is the one item WordPress never had (owner's call, 2026-12-10):
+ * beside Products, because choosing a hood is what it is for.
  *
  * The water purifier label is shortened from WordPress's "Single Tap Water
  * Filter / One Tap Water Purifier" (a keyword string, not a menu item) to
@@ -249,6 +251,7 @@ export function SiteHeader({
     href: archiveHref(locale, section),
     label: sectionLabel(locale, section),
   }));
+  const VISUALISER = { href: staticHref(locale, "kitchen-visualiser"), label: nav.visualiser };
   const STORE_LOCATIONS = { href: staticHref(locale, "store-locations"), label: nav.storeLocations };
   const ABOUT_VATTI = { href: staticHref(locale, "about-us"), label: nav.aboutVatti };
   const EWARRANTY = { href: staticHref(locale, "vatti-ewarranty"), label: nav.ewarranty };
@@ -280,6 +283,11 @@ export function SiteHeader({
               </Link>
             </li>
             <Dropdown label={nav.products} items={CATEGORIES} />
+            <li>
+              <Link href={VISUALISER.href} className={ITEM}>
+                {VISUALISER.label}
+              </Link>
+            </li>
             <li>
               <Link href={STORE_LOCATIONS.href} className={ITEM}>
                 {STORE_LOCATIONS.label}
@@ -335,6 +343,11 @@ export function SiteHeader({
               </li>
               <ProductCards label={nav.products} items={CATEGORIES} images={menuImages} />
               <li className="pt-3">
+                <Link href={VISUALISER.href} className="block py-1.5 text-ink">
+                  {VISUALISER.label}
+                </Link>
+              </li>
+              <li>
                 <Link href={STORE_LOCATIONS.href} className="block py-1.5 text-ink">
                   {STORE_LOCATIONS.label}
                 </Link>

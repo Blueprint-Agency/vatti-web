@@ -243,3 +243,18 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
   ('article:pineapple-tart-recipe', 'zh-MY', '黄梨饼', '黄梨饼做法', 880, 'volume',
    'Ubersuggest MY zh', '2026-12-05',
    'SD 60; 3,600 in January 2026. 黄梨饼做法 110 (590 in January). The schedule''s 黄梨挞 measures 20 and 黄梨塔 40, and Google''s results page for 黄梨挞 opens on a knowledge panel titled 黄梨饼, so the page leads with 黄梨饼 and carries 黄梨挞 in the recipe keywords. 凤梨酥 (880) is the Taiwanese pineapple cake, a different bake, and is not targeted.');
+
+-- The kitchen visualiser (/kitchen-visualiser/, 2026-12-10). A tool, not a
+-- guide: nobody in Malaysia searches for "kitchen visualiser" in any language
+-- (Ubersuggest MY returns no figure in en or ms), so each edition targets the
+-- term a renovator types when they want to SEE a kitchen, which is what the
+-- page shows. English carries no row (the table is ms/zh by design); its title
+-- leads with the tool's name and carries "modern kitchen" (en: kitchen design
+-- 1,600/mo, modern kitchen design 480/mo, MY, same day).
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('page:kitchen-visualiser', 'ms-MY', 'design dapur moden', 'hood dapur', 390, 'volume',
+   'Ubersuggest MY ms', '2026-12-10',
+   'design dapur 320, design dapur moden simple 170, design dapur kecil 170. Searchers want pictures of a finished kitchen; the page is two of them with every hood swapped in. hood dapur (720) is the category pillar''s term and is carried, not led with, so the two pages do not compete.'),
+  ('page:kitchen-visualiser', 'zh-MY', '抽油烟机效果图', '厨房效果图', NULL, 'competitor',
+   'Firecrawl KL', '2026-12-10',
+   'Ubersuggest MY zh returns nothing for 厨房效果图 or 厨房设计. The results page for 厨房效果图 马来西亚 抽油烟机 is renovation galleries titled 厨房抽油烟机装修效果图 (3d66, jia.com, shejiben): 效果图 is the word Chinese renovators use for exactly these renders.');

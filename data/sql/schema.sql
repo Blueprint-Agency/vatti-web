@@ -532,7 +532,7 @@ CREATE TABLE product_spec_i18n (
 -- (most Chinese terms in Malaysia), use the term ranking competitors use.
 -- Every translated title, H1, meta description and Malay slug follows its row.
 CREATE TABLE keyword_map (
-  page      TEXT NOT NULL,   -- 'home' | 'category:<en slug>' | 'article:<translation_key>'
+  page      TEXT NOT NULL,   -- 'home' | 'category:<en slug>' | 'article:<translation_key>' | 'page:<en path segment>'
   lang      TEXT NOT NULL CHECK (lang IN ('ms-MY','zh-MY')),
   keyword   TEXT NOT NULL,
   secondary TEXT,            -- carried in the copy, not led with
@@ -767,3 +767,56 @@ CREATE TABLE redirect (
   to_path   TEXT NOT NULL,
   code      INTEGER NOT NULL DEFAULT 301
 );
+
+-- The kitchen visualiser (/kitchen-visualiser/): the same rendered kitchen with
+-- only the appliance swapped, so a visitor can judge a model against cabinet
+-- colour and layout before choosing it.
+--
+-- Three axes, all data. A new kitchen concept or camera angle is rows here and
+-- in data/sql/visualiser-kitchens.sql; a new batch of renders is a re-run of
+-- scripts/visualiser-import.mjs, which regenerates visualiser-shots.sql. No
+-- component names a kitchen, an angle or a model.
+--
+-- Not every product has every kitchen at every angle (the Warm Beige kitchen
+-- has no side view yet, the V931 has no side render). The page offers only the
+-- combinations that exist, so a missing render is a disabled button, never a
+-- hole in the picture.
+CREATE TABLE visualiser_kitchen (
+  slug     TEXT PRIMARY KEY,          -- 'modern-grey'; in the shareable ?k= link
+  position INTEGER NOT NULL UNIQUE,
+  -- The chip beside the name: lower and upper cabinet colour, sampled from the
+  -- front render. Equal for a one-colour kitchen.
+  swatch_lower TEXT NOT NULL,
+  swatch_upper TEXT NOT NULL
+);
+
+CREATE TABLE visualiser_angle (
+  slug     TEXT PRIMARY KEY,          -- 'front', 'side'; in the ?v= link
+  position INTEGER NOT NULL UNIQUE
+);
+
+-- Names per edition. A kitchen or angle missing a row in an edition fails
+-- db:check rather than falling back to English inside a Malay page.
+CREATE TABLE visualiser_label (
+  kind TEXT NOT NULL CHECK (kind IN ('kitchen', 'angle')),
+  slug TEXT NOT NULL,
+  lang TEXT NOT NULL CHECK (lang IN ('en-MY', 'ms-MY', 'zh-MY')),
+  name TEXT NOT NULL,
+  PRIMARY KEY (kind, slug, lang)
+);
+
+-- One render. `finish` names a product_colourway row for models whose finishes
+-- share one page (V997); it is NULL for models whose colours are separate
+-- products (V917 Carbon Black / Batik White, joined by variant_group), because
+-- there the product slug already says which colour it is.
+CREATE TABLE visualiser_shot (
+  product_slug TEXT NOT NULL REFERENCES product(slug),
+  finish       TEXT,
+  kitchen      TEXT NOT NULL REFERENCES visualiser_kitchen(slug),
+  angle        TEXT NOT NULL REFERENCES visualiser_angle(slug),
+  url          TEXT NOT NULL UNIQUE,
+  width        INTEGER NOT NULL,
+  height       INTEGER NOT NULL
+);
+CREATE UNIQUE INDEX visualiser_shot_identity
+  ON visualiser_shot (product_slug, coalesce(finish, ''), kitchen, angle);
