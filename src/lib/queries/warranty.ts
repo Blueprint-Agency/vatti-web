@@ -20,7 +20,7 @@ export function warrantyDealers(): string[] {
 
 /**
  * Appliance types with their model codes, for the two chained selects on the
- * form. One query and a group in JS: eight types over 41 models is not worth a
+ * form. One query and a group in JS: eight types over 45 models is not worth a
  * round trip each, and the form needs every list up front anyway — the model
  * select has to repopulate the moment the type changes, with no request.
  */

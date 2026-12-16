@@ -150,6 +150,9 @@ INSERT INTO warranty_product_type (id, name, sort_order) VALUES
 -- Model codes, in the source select's order. V917 ships in two colourways with
 -- byte-identical specs (CLAUDE.md § Gotchas); they stay two options here
 -- because a warranty claim has to name the unit that is actually in the kitchen.
+-- Same for the two DWID3s. V959, VH-IC9-LA and DWID3 joined the site after the
+-- extraction and were added here on 2026-12-16; db:check now fails when a
+-- published product has no option. Retired models stay, for past buyers.
 INSERT INTO warranty_model (type_id, code, sort_order) VALUES
   (1, 'V931', 1),
   (1, 'V935', 2),
@@ -168,6 +171,7 @@ INSERT INTO warranty_model (type_id, code, sort_order) VALUES
   (1, 'V938', 15),
   (1, 'V917 (White)', 16),
   (1, 'V917 (Carbon Grey)', 17),
+  (1, 'V959', 18),
 
   (2, 'C836G', 1),
   (2, 'C835G', 2),
@@ -181,6 +185,7 @@ INSERT INTO warranty_model (type_id, code, sort_order) VALUES
   (2, 'M822G', 10),
   (2, 'ER5902T', 11),
   (2, 'ER3601T', 12),
+  (2, 'VH-IC9-LA', 13),
 
   (3, 'O755P', 1),
   (3, 'O7549', 2),
@@ -197,5 +202,7 @@ INSERT INTO warranty_model (type_id, code, sort_order) VALUES
   (6, 'M626', 1),
 
   (7, 'DWBB7', 1),
+  (7, 'DWID3 (AG Grey)', 2),
+  (7, 'DWID3 (White)', 3),
 
   (8, 'WDHG01 + V818WD', 1);

@@ -207,6 +207,19 @@ check("warranty product types with no models", `
    LEFT JOIN warranty_model m ON m.type_id = t.id
    WHERE m.id IS NULL`);
 
+// Every product on sale must be choosable on the eWarranty form: model is a
+// required field, so its buyer otherwise cannot register. Three models went
+// missing this way by 2026-12. An option is the model code alone or the code
+// followed by a colour or companion unit: "V917 (White)", "WDHG01 + V818WD".
+// The reverse is not checked: retired models stay on the form for past buyers.
+check("published products missing from the eWarranty model list", `
+  SELECT p.slug, p.model_code FROM product p
+   WHERE p.is_published = 1
+     AND NOT EXISTS (
+       SELECT 1 FROM warranty_model m
+        WHERE m.code = p.model_code
+           OR substr(m.code, 1, length(p.model_code) + 1) = p.model_code || ' ')`);
+
 // Two dealers whose names differ only by case or trailing punctuation read as
 // duplicates in a 79-option select, and the UNIQUE on name does not catch it.
 check("near-duplicate warranty dealers", `
