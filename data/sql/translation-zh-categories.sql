@@ -573,7 +573,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
 -- ═══════════════════════════════════════════════════════════════════════════
 -- One row per published product (36). Series names and model codes stay as the
 -- English name spells them; the appliance noun is the category name. Colours:
--- V917 Carbon Black 碳黑色, Batik White Batik 白色 (Batik is the Malaysian
+-- V917 Carbon Grey 碳灰色, Batik White Batik 白色 (Batik is the Malaysian
 -- textile, left in Latin); DWID3 AG Grey AG 灰色. intro_md only on the five
 -- signature models; NULL falls back to English on the rest (schema.sql).
 INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
@@ -606,7 +606,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
   ((SELECT id FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960'), 'zh-MY',
    'VATTI 华帝 Stellar 系列抽油烟机 V960', '长风管与高楼单位', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-cooker-hood-v917-carbon-grey'), 'zh-MY',
-   'VATTI 华帝抽油烟机 V917（碳黑色）', '吸力均衡，机身纤薄', NULL),
+   'VATTI 华帝抽油烟机 V917（碳灰色）', '吸力均衡，机身纤薄', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-cooker-hood-v917-white'), 'zh-MY',
    'VATTI 华帝抽油烟机 V917（Batik 白色）', '吸力均衡，白色机身', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-cooker-hood-v959'), 'zh-MY',

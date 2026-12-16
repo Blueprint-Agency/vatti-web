@@ -382,10 +382,10 @@ export function getCategoryProducts(categoryId: number, locale: Locale = "en"): 
     return {
       ...r,
       // The card stands for every colour in its group, so it drops the one
-      // colour its front member's name ends with: "V917 (Carbon Black)" ->
+      // colour its front member's name ends with: "V917 (Carbon Grey)" ->
       // "V917". The product page keeps the full name and offers the swatches.
       // Full-width brackets too, for the Chinese names.
-      // Same for the compare dropdown, which would otherwise say "V917 - Carbon Black".
+      // Same for the compare dropdown, which would otherwise say "V917 - Carbon Grey".
       name: variant_group ? r.name.replace(/\s*[(（][^()（）]*[)）]\s*$/, "") : r.name,
       colour_variant: variant_group ? null : r.colour_variant,
       href: localProductPath(locale, r.slug),

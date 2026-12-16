@@ -88,11 +88,11 @@ WHERE slug = 'vatti-cooker-hob-vh-ic9-la';
 -- claims (suction, noise, hand sensor, oil filtration) are unchanged and still
 -- come from the V917's own spec rows.
 --
--- Note the colour names: v917-white is "Batik White" and v917-carbon-grey is
--- "Carbon Black", both renamed by v917-batik-fix-2026-08.sql. The slugs are
--- legacy URLs and stay wrong on purpose.
+-- Note the colour names: v917-white is "Batik White" (renamed by
+-- v917-batik-fix-2026-08.sql; its slug is a legacy URL and stays) and
+-- v917-carbon-grey is "Carbon Grey" (see v917-colors-2026-08.sql).
 UPDATE product SET
-  meta_description = 'VATTI Cooker Hood V917 in Carbon Black: powerful suction, low noise, hand sensor control and advanced oil filtration in a dark brushed finish.'
+  meta_description = 'VATTI Cooker Hood V917 in Carbon Grey: powerful suction, low noise, hand sensor control and advanced oil filtration in a dark brushed finish.'
 WHERE slug = 'vatti-cooker-hood-v917-carbon-grey';
 
 UPDATE product SET

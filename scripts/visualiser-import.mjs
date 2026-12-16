@@ -51,6 +51,12 @@ const FOLDERS = {
   "Front Full Walnut": { kitchen: "dark-walnut", angle: "front", noise: ["front", "full", "walnut"] },
 };
 
+// "<code> <colour in the file name>" -> the product's colour_variant, where the
+// delivery calls a finish something else. The render's key keeps the file's word.
+const COLOUR_ALIAS = {
+  "v917 carbon black": "carbon grey",
+};
+
 const src = process.argv[2];
 if (!src || !existsSync(src)) {
   console.error('usage: node scripts/visualiser-import.mjs "<delivery folder>"');
@@ -80,7 +86,8 @@ function resolve(code, colour) {
   const models = products.filter((p) => p.code === code);
   if (!models.length) return { skip: `no published product ${code.toUpperCase()}` };
   if (models.length > 1) {
-    const hit = models.find((p) => colour && p.colour === colour);
+    const want = COLOUR_ALIAS[`${code} ${colour}`] ?? colour;
+    const hit = models.find((p) => want && p.colour === want);
     return hit ? { slug: hit.slug, finish: null } : { skip: `colour "${colour}" matches no ${code.toUpperCase()} product` };
   }
   const [p] = models;

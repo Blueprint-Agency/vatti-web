@@ -807,7 +807,7 @@ CREATE TABLE visualiser_label (
 
 -- One render. `finish` names a product_colourway row for models whose finishes
 -- share one page (V997); it is NULL for models whose colours are separate
--- products (V917 Carbon Black / Batik White, joined by variant_group), because
+-- products (V917 Carbon Grey / Batik White, joined by variant_group), because
 -- there the product slug already says which colour it is.
 CREATE TABLE visualiser_shot (
   product_slug TEXT NOT NULL REFERENCES product(slug),

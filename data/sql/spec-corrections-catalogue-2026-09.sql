@@ -325,7 +325,8 @@ UPDATE article SET body_md = replace(body_md,
 WHERE path = 'buying-guide/which-is-better-induction-or-ceramic-cooker' AND lang = 'en-MY';
 
 -- ── the client's rulings on the four conflicts, 2026-09-15 ─────────────────
--- V917 colours: the site's names stand (Carbon Black, Batik White). No change.
+-- V917 colours: the site's names stood (Carbon Black, Batik White). Superseded
+-- 2026-12-16: the dark one is Carbon Grey, see v917-colors-2026-08.sql.
 -- V991, V996, V998, C821G: still sold. No change.
 -- C720S burner category: follow the catalogue, 955G.
 -- VA05 and VA06 cabinet opening: follow the catalogue drawing on page 22,

@@ -33,7 +33,7 @@
 
 -- ═══ COOKER HOODS ═══════════════════════════════════════════════════════════
 
--- V917 (ids 15 and 16, Carbon Black and Batik White — one drawing, two
+-- V917 (ids 15 and 16, Carbon Grey and Batik White — one drawing, two
 -- colourways). Had installation rows only. Catalogue p.20 and p.21.
 UPDATE product_dimension SET position = position + 1000 WHERE product_id IN (15, 16);
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm) VALUES

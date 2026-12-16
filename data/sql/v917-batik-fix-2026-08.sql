@@ -1,6 +1,6 @@
 -- Correction to v917-batik-2026-08.sql: Batik is not a third V917 colourway,
 -- it is the pattern name for the existing "White" product — Batik White.
--- Two colours total: Carbon Black and Batik White.
+-- Two colours total: Carbon Grey and Batik White.
 --
 -- Runs after v917-batik-2026-08.sql (alphabetical: "-fix" > "" at that byte),
 -- so it can delete what that file inserted.

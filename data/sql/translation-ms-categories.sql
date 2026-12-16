@@ -567,7 +567,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    'Hood Dapur Siri Aetheris V929', 'Masakan kuali berat, dapur terbuka',
    'Antara hood paling berkuasa dalam rangkaian dan paling senyap di dapur: 3,125 m³/h melawan tekanan statik 1,300 Pa pada 46.5 dB, angka bunyi terendah dalam rangkaian hood. Kaca menggantikan jaring penapis, jadi minyak mengalir ke dalam cawan dan tidak melekat pada logam. Sensor PM2.5 menentukan bila ia selesai, dan lambaian tangan menghidupkannya. Lebar 896mm, digantung 300mm di atas dapur.'),
   ((SELECT id FROM product WHERE slug = 'vatti-cooker-hood-v917-carbon-grey'), 'ms-MY',
-   'Hood Dapur VATTI V917 (Hitam Karbon)', 'Kuasa seimbang, badan nipis', NULL),
+   'Hood Dapur VATTI V917 (Kelabu Karbon)', 'Kuasa seimbang, badan nipis', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-cooker-hood-v917-white'), 'ms-MY',
    'Hood Dapur VATTI V917 (Putih Batik)', 'Kuasa seimbang, dalam warna putih', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-cooker-hood-v959'), 'ms-MY',

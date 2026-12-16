@@ -18,7 +18,7 @@ export type Shot = { url: string; width: number; height: number };
 export type Finish = {
   /** Stable within the page and in the ?f= share link. */
   id: string;
-  /** 'Carbon Black', 'Dark Black'; null for a model with one finish. */
+  /** 'Carbon Grey', 'Dark Black'; null for a model with one finish. */
   label: string | null;
   productSlug: string;
   /** `${kitchen}/${angle}` -> render. Only combinations that exist. */
