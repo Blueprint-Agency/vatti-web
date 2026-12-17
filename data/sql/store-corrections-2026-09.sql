@@ -49,3 +49,10 @@ DELETE FROM store WHERE slug = 'klang-valley-mum-kitch-bukit-jalil';
 DELETE FROM image WHERE url = 'https://cdn.vattimalaysia.com/2023/11/MUM-KITCH-BJ_KV.webp';
 INSERT INTO redirect (from_path, to_path, code) VALUES
   ('/store/klang-valley-mum-kitch-bukit-jalil/', '/store-locations/', 301);
+
+-- Union Motors & Electrical Supplies, Kuala Terengganu: one new number for
+-- both Jalan Sultan Ismail outlets (56 & 58, and 62), at the client's request,
+-- 2026-12-17. It replaces 09-6261450.
+UPDATE store SET phone = '09-6601045' WHERE slug IN (
+  'east-coast-union-motors-amp-electrical-supplies-sdn-bhd',
+  'east-coast-union-motors-amp-electrical-supplies-sdn-bhd-2');
