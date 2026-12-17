@@ -12,10 +12,10 @@
 -- V917 has two colourway pages (variant_group V917) and the videos are about
 -- the model, so both pages get both: the Malay edit first, then the Chinese.
 --
--- V929 (x6SMFtdNnAY): oEmbed finds it on the Vatti Malaysia channel, but on
--- 2026-11-18 YouTube reported it unplayable to an anonymous viewer, so no date
--- or length could be read. If it still shows "Video unavailable" on the page,
--- its visibility on the channel is the thing to fix, not this row.
+-- V929: u1iasRhHgQk, from the owner on 2026-12-16, replaces x6SMFtdNnAY. That
+-- one was "Video unavailable" to the public on 2026-11-18 and still on
+-- 2026-12-16, so the page was showing a dead player. If the channel makes it
+-- public again it can come back as position 1.
 
 INSERT INTO product_video (product_id, position, video_id, title, summary, published_on, duration_seconds)
 SELECT id, 0, 'rH2BVcEsZDE', 'Vatti V919 Cooker Hood',
@@ -23,10 +23,10 @@ SELECT id, 0, 'rH2BVcEsZDE', 'Vatti V919 Cooker Hood',
   '2024-11-12', 69
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
-INSERT INTO product_video (product_id, position, video_id, title, summary, width, height)
-SELECT id, 0, 'x6SMFtdNnAY', 'VATTI V929 cooker hood',
-  'A short look at the V929, in Chinese.',
-  360, 640
+INSERT INTO product_video (product_id, position, video_id, title, summary, published_on, duration_seconds, width, height)
+SELECT id, 0, 'u1iasRhHgQk', 'VATTI V929 Aetheris Series Cooker Hood',
+  'The slim V929 pulling away cooking fumes: 3,125 m³/h airflow at 1,300 Pa, the matte AG glass, the concealed oil cup and the fifth-generation Turbo Wash auto-clean.',
+  '2026-12-10', 91, 360, 640
   FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 
 INSERT INTO product_video (product_id, position, video_id, title, summary, published_on, duration_seconds, width, height)
