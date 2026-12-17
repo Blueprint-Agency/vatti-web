@@ -23,6 +23,13 @@
 //
 // A file that names no published product (a retired model, a code the site does
 // not carry) is reported and skipped, never guessed. So is an unmatched colour.
+// A file the delivery named wrongly is corrected in MISNAMED, never by renaming
+// the owner's file. A render with a fault in the room (another oven, missing
+// handles) is repaired from a sibling render as listed in
+// data/visualiser-fixes.json (scripts/visualiser-fix.mjs), and its key gets a
+// "-fix" suffix so a repaired picture never reuses a key already served. A
+// folder listed under "align" in the same file is lined up with its master
+// render (scripts/visualiser-align.mjs), and those keys end in "-aligned".
 //
 // Output is WebP at the source's own size: the image optimizer resizes per
 // device, and the fullscreen view on a 27-inch display is the one place every
@@ -37,6 +44,8 @@ import { DatabaseSync } from "node:sqlite";
 import sharp from "sharp";
 
 import { CDN } from "./cdn.mjs";
+import { alignTo } from "./visualiser-align.mjs";
+import { applyFixes, readAligned, readFixes, rgb } from "./visualiser-fix.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const KEY_DIR = "2026/12/kitchen-visualiser";
@@ -49,6 +58,15 @@ const FOLDERS = {
   "Front Full Beige": { kitchen: "warm-beige", angle: "front", noise: ["front", "full", "beige"] },
   "Front Full Brown": { kitchen: "light-oak", angle: "front", noise: ["front", "full", "brown"] },
   "Front Full Walnut": { kitchen: "dark-walnut", angle: "front", noise: ["front", "full", "walnut"] },
+  "Side view Beige": { kitchen: "warm-beige", angle: "side", noise: ["side", "view", "beige"] },
+  "Side view Brown": { kitchen: "light-oak", angle: "side", noise: ["side", "view", "brown"] },
+  "Side view Walnut": { kitchen: "dark-walnut", angle: "side", noise: ["side", "view", "walnut"] },
+};
+
+// "<folder>/<file>" -> the model code the picture actually shows.
+const MISNAMED = {
+  // Named V913, shows a V931; confirmed by the owner, 2026-12-13.
+  "Side view/v913 side.png": "v931",
 };
 
 // "<code> <colour in the file name>" -> the product's colour_variant, where the
@@ -101,6 +119,8 @@ function resolve(code, colour) {
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const sql = (v) => (v === null ? "NULL" : `'${String(v).replace(/'/g, "''")}'`);
 
+const fixes = readFixes();
+const aligned = readAligned();
 const rows = [];
 const skipped = [];
 for (const [folder, where] of Object.entries(FOLDERS)) {
@@ -111,19 +131,32 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
   }
   for (const file of readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)).sort()) {
     const words = file.replace(/\.[^.]+$/, "").toLowerCase().split(/\s+/).filter(Boolean);
-    const code = words.shift();
+    const first = words.shift();
+    const code = MISNAMED[`${folder}/${file}`] ?? first;
     const colour = words.filter((w) => !where.noise.includes(w)).join(" ");
     const r = resolve(code, colour);
     if (r.skip) {
       skipped.push(`${folder}/${file}: ${r.skip}`);
       continue;
     }
-    const name = [where.kitchen, where.angle, code, colour && slugify(colour)].filter(Boolean).join("-");
+    const fixed = Boolean(fixes[`${folder}/${file}`]);
+    const set = aligned[folder];
+    const moved = Boolean(set) && file !== set.master;
+    if (moved && !set.hoods[file]) throw new Error(`${folder}/${file}: no hood box under "align" in data/visualiser-fixes.json`);
+    const name = [where.kitchen, where.angle, code, colour && slugify(colour), fixed && "fix", moved && "aligned"].filter(Boolean).join("-");
     const key = `${KEY_DIR}/${name}.webp`;
     const out = join(root, "old-media", key);
     if (!existsSync(out)) {
       mkdirSync(dirname(out), { recursive: true });
-      await sharp(join(dir, file)).webp({ quality: 82, effort: 5 }).toFile(out);
+      let img = fixed && (await applyFixes(dir, folder, file, fixes, console.log));
+      if (moved) {
+        img = img || (await rgb(join(dir, file)));
+        const { out: data, note } = alignTo(img, await rgb(join(dir, set.master)), set.hoods[file]);
+        console.log(`  ${folder}/${file}: aligned to ${set.master} (${note})`);
+        img = { ...img, data };
+      }
+      const input = img ? sharp(img.data, { raw: { width: img.W, height: img.H, channels: 3 } }) : sharp(join(dir, file));
+      await input.webp({ quality: 82, effort: 5 }).toFile(out);
       console.log(`wrote ${key}`);
     }
     const { width, height } = await sharp(out).metadata();

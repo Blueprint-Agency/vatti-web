@@ -1,0 +1,40 @@
+{
+  "_about": "Repairs to delivered visualiser renders, applied by scripts/visualiser-import.mjs through scripts/visualiser-fix.mjs. Each entry repairs one render from a donor render of the same kitchen and angle. oven: the tall oven column, up to the unit's right edge, comes from the donor. handles: the donor's wall-unit handles are carried over. Review with: node scripts/visualiser-fix.mjs \"<delivery folder>\". align: every render in the folder is moved onto the master render by scripts/visualiser-align.mjs, so the room stays still when the hood changes; hoods gives each hood's box [left, right, bottom] as fractions of the frame, where colours are left alone.",
+  "fixes": [
+    { "folder": "Side view", "file": "v998 side.png", "fix": "oven", "donor": "v913 side.png", "why": "different oven, mounted lower" },
+    { "folder": "Side view Beige", "file": "v998 side beige.png", "fix": "oven", "donor": "v931 side beige.png", "why": "different oven, mounted lower" },
+    { "folder": "Side view Brown", "file": "v998 side brown.png", "fix": "oven", "donor": "v931 side brown.png", "why": "different oven, mounted lower" },
+    { "folder": "Side view Walnut", "file": "v998 walnut.png", "fix": "oven", "donor": "v931 walnut.png", "why": "different oven, mounted lower" },
+    { "folder": "Side view Walnut", "file": "v998 walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles; the Dark Walnut front set has them" },
+    { "folder": "Side view Walnut", "file": "v938 walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" },
+    { "folder": "Side view Walnut", "file": "v960 walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" },
+    { "folder": "Side view Walnut", "file": "v993 walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" },
+    { "folder": "Side view Walnut", "file": "v995 walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" },
+    { "folder": "Side view Walnut", "file": "v997 black walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" },
+    { "folder": "Side view Walnut", "file": "v997 grey walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" },
+    { "folder": "Side view Walnut", "file": "v997 white walnut.png", "fix": "handles", "donor": "v931 walnut.png", "why": "no wall-unit handles" }
+  ],
+  "align": [
+    {
+      "folder": "Front Full",
+      "master": "v993 front.png",
+      "hoods": {
+        "v917 front batik white.png": [0.342, 0.562, 0.508],
+        "v917 front carbon black.png": [0.345, 0.562, 0.497],
+        "v919 front.png": [0.352, 0.556, 0.485],
+        "v929 front.png": [0.351, 0.553, 0.497],
+        "v931 front.png": [0.343, 0.57, 0.373],
+        "v937 front .png": [0.338, 0.571, 0.373],
+        "v938 front.png": [0.346, 0.566, 0.353],
+        "v959 front.png": [0.344, 0.563, 0.497],
+        "v960 front.png": [0.334, 0.58, 0.414],
+        "v995 front.png": [0.346, 0.567, 0.491],
+        "v997 front black.png": [0.355, 0.557, 0.487],
+        "v997 front grey.png": [0.354, 0.558, 0.487],
+        "v997 front white.png": [0.356, 0.552, 0.489],
+        "v998 front.png": [0.35, 0.562, 0.471],
+        "v999 front.png": [0.348, 0.558, 0.497]
+      }
+    }
+  ]
+}
