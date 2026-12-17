@@ -18,8 +18,13 @@
 //            the donor's door colour so they take the target's lighting. A door
 //            whose edge is hidden or whose spot is not plain door stays bare.
 //            (Half the Dark Walnut side set came without handles.)
+//   lettering  one printed word on a hood comes from the donor, which may be
+//            another kitchen's render of the same hood: the target's word is
+//            wiped to the panel behind it and only the donor's light strokes are
+//            added, so the panel keeps its own shade. "box" is the word's place,
+//            [left, right, top, bottom] in px. (The generator misspelt VATTI.)
 //
-// Nothing here touches the hood or the cabinet line above it: an earlier attempt
+// Lettering aside, nothing here touches the hood or the cabinet line above it: an earlier attempt
 // to rebuild the whole room from one render failed there, because the generator
 // draws the cabinets themselves slightly differently each time.
 //
@@ -42,9 +47,11 @@ export function readFixes() {
   return out;
 }
 
-// "<folder>" -> { master, hoods }, for scripts/visualiser-align.mjs.
+// { sets: "<folder>" -> { master }, hoods: "<code> <colour>" -> box }, for
+// scripts/visualiser-align.mjs.
 export function readAligned() {
-  return Object.fromEntries(JSON.parse(readFileSync(FIXES, "utf8")).align.map((a) => [a.folder, a]));
+  const { align, hoods } = JSON.parse(readFileSync(FIXES, "utf8"));
+  return { sets: Object.fromEntries(align.map((a) => [a.folder, a])), hoods };
 }
 
 export async function rgb(file) {
@@ -316,7 +323,23 @@ async function handles(target, donor) {
   return { out, note: `${T.list.length} doors, handles on ${placed.length}: ${placed.join(" ")}` };
 }
 
-const KINDS = { oven, handles };
+async function lettering(target, donor, { box: [l, r, t, b], shift = [0, 0] }) {
+  const { W } = target, out = Buffer.from(target.data);
+  // the plain panel along a row of the box, read just inside its two ends
+  const panel = (img, x, y, dx, dy) => {
+    const end = (x0) => [0, 1, 2].map((c) => [0, 1, 2].reduce((s, i) => s + sample(img, x0 + i + dx, y + dy)[c], 0) / 3);
+    const L = end(l), R = end(r - 2), k = (x - l) / (r - l);
+    return [0, 1, 2].map((c) => L[c] * (1 - k) + R[c] * k);
+  };
+  for (let y = t; y <= b; y++)
+    for (let x = l; x <= r; x++) {
+      const bare = panel(target, x, y, 0, 0), d = sample(donor, x + shift[0], y + shift[1]), behind = panel(donor, x, y, ...shift);
+      for (let c = 0; c < 3; c++) out[(y * W + x) * 3 + c] = Math.min(255, bare[c] + Math.max(0, d[c] - behind[c]) + 0.5);
+    }
+  return { out, note: `${r - l + 1} x ${b - t + 1}px` };
+}
+
+const KINDS = { oven, handles, lettering };
 
 // Apply every fix listed for dir/file; returns { data, W, H } or null when none.
 export async function applyFixes(dir, folder, file, fixes, log = () => {}) {
@@ -326,7 +349,7 @@ export async function applyFixes(dir, folder, file, fixes, log = () => {}) {
   for (const f of list) {
     const donor = await rgb(join(dir, f.donor));
     if (donor.W !== img.W || donor.H !== img.H) throw new Error(`${folder}/${f.donor}: size differs from ${file}`);
-    const { out, note } = await KINDS[f.fix](img, donor);
+    const { out, note } = await KINDS[f.fix](img, donor, f);
     log(`  ${folder}/${file}: ${f.fix} from ${f.donor} (${note})`);
     img = { ...img, data: out };
   }

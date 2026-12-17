@@ -28,8 +28,8 @@
 // handles) is repaired from a sibling render as listed in
 // data/visualiser-fixes.json (scripts/visualiser-fix.mjs), and its key gets a
 // "-fix" suffix so a repaired picture never reuses a key already served. A
-// folder listed under "align" in the same file is lined up with its master
-// render (scripts/visualiser-align.mjs), and those keys end in "-aligned".
+// folder listed under "align" in the same file shows every hood in its master
+// render's room (scripts/visualiser-align.mjs), and those keys end in "-locked".
 //
 // Output is WebP at the source's own size: the image optimizer resizes per
 // device, and the fullscreen view on a 27-inch display is the one place every
@@ -44,7 +44,7 @@ import { DatabaseSync } from "node:sqlite";
 import sharp from "sharp";
 
 import { CDN } from "./cdn.mjs";
-import { alignTo } from "./visualiser-align.mjs";
+import { lockRoom } from "./visualiser-align.mjs";
 import { applyFixes, readAligned, readFixes, rgb } from "./visualiser-fix.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -140,10 +140,12 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
       continue;
     }
     const fixed = Boolean(fixes[`${folder}/${file}`]);
-    const set = aligned[folder];
+    const set = aligned.sets[folder];
+    const model = [code, colour].filter(Boolean).join(" ");
+    const hood = aligned.hoods[model];
     const moved = Boolean(set) && file !== set.master;
-    if (moved && !set.hoods[file]) throw new Error(`${folder}/${file}: no hood box under "align" in data/visualiser-fixes.json`);
-    const name = [where.kitchen, where.angle, code, colour && slugify(colour), fixed && "fix", moved && "aligned"].filter(Boolean).join("-");
+    if (moved && !hood) throw new Error(`${folder}/${file}: no hood box under "hoods" in data/visualiser-fixes.json`);
+    const name = [where.kitchen, where.angle, code, colour && slugify(colour), fixed && "fix", moved && "locked"].filter(Boolean).join("-");
     const key = `${KEY_DIR}/${name}.webp`;
     const out = join(root, "old-media", key);
     if (!existsSync(out)) {
@@ -151,8 +153,10 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
       let img = fixed && (await applyFixes(dir, folder, file, fixes, console.log));
       if (moved) {
         img = img || (await rgb(join(dir, file)));
-        const { out: data, note } = alignTo(img, await rgb(join(dir, set.master)), set.hoods[file]);
-        console.log(`  ${folder}/${file}: aligned to ${set.master} (${note})`);
+        const load = async (f) => rgb(join(dir, f));
+        const wall = set.wall?.for.includes(model) && { donor: await load(set.wall.donor), hood: aligned.hoods[set.wall.model] };
+        const { out: data, note } = lockRoom({ target: img, master: await load(set.master), hood, masterHood: aligned.hoods[set.model], wall });
+        console.log(`  ${folder}/${file}: in the room of ${set.master} (${note})`);
         img = { ...img, data };
       }
       const input = img ? sharp(img.data, { raw: { width: img.W, height: img.H, channels: 3 } }) : sharp(join(dir, file));

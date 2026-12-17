@@ -8,11 +8,20 @@
 //   1. find the same corners in both renders, away from the hood;
 //   2. fit one perspective to them, then a gentle local correction for what is
 //      left (it bends nothing by more than a few pixels);
-//   3. shift the room's colours towards the master's, smoothly, never the hood's.
+//   3. shift the room's colours towards the master's, smoothly, never the hood's;
+//   4. take the whole room from the master, keeping of this render only its hood
+//      and a soft-edged patch of wall around it, which carries the hood's own
+//      light and shadow. Floor, cabinets, grain and plants are then identical.
 //
-// The WHOLE picture moves as one. No hood is cut out and no room is swapped in
-// behind it: that was tried, and it doubled the cabinet line at the join. Only
-// the few border pixels a moved render no longer covers come from the master.
+// Step 4 without 1 to 3 was tried first (2026-12-13) and rejected: the cabinet
+// line doubled beside the hood. Two things prevent that now: the renders are
+// aligned to under a pixel, and the patch starts just above the cabinet line, on
+// plain door, so the line beside and over the hood comes from one picture.
+//
+// The patch also covers where the master's own hood hangs, or that would show
+// behind a smaller one. So a wall drawn differently (marble veins, tile lines)
+// would still show in it: models listed under "wall" get the detail of their wall
+// from a render with a slim hood, keeping their own light and shadow.
 //
 // The hood boxes are data, read off the renders, because a product's own colour
 // must not change: inside its box the colour shift is zero. Box = [left, right,
@@ -20,12 +29,16 @@
 //
 // This suits a view whose renders are the same drawing a few pixels apart (the
 // fronts). The side views are drawn differently from model to model, and no
-// alignment makes two drawings one; alignTo throws rather than publish a bad fit.
+// alignment makes two drawings one; align throws rather than publish a bad fit.
 
 const HOOD_TOP = 0.32;
+const PATCH_TOP = 0.3187; // just above the cabinet line, below any door handle
 const ZONE = [0.32, 0.6, 0.28, 0.53]; // where any hood can be: not used for fitting
 const PATCH = 24, SEARCH = 16; // px
 const MAX_DRIFT = 1; // px, median, after alignment
+const SAME = 0.85; // correlation above which two patches show the same thing
+const UNIQUE = 1.5; // the next-best place, 4px or more away, must fit this much worse
+const MIN_POINTS = 50;
 
 const median = (a) => a.slice().sort((p, q) => p - q)[a.length >> 1];
 const inZone = (x, y, W, H) => x > ZONE[0] * W && x < ZONE[1] * W && y > ZONE[2] * H && y < ZONE[3] * H;
@@ -60,7 +73,10 @@ function corners(g, W, H) {
 }
 
 // Where the master's patch at (x, y) sits in the target, to a fraction of a
-// pixel: [x, y, dx, dy], or null when the best match is at the search limit.
+// pixel: [x, y, dx, dy]. Null when the best match is at the search limit, is not
+// the same thing at all, or is not the only place that fits: wood grain is drawn
+// afresh in every render and slides along a door's edge matching equally badly
+// everywhere, so a "match" there is noise.
 function match(m, t, W, H, [x, y]) {
   const cost = (dx, dy) => {
     const A = [], B = [];
@@ -77,12 +93,24 @@ function match(m, t, W, H, [x, y]) {
     return s / A.length;
   };
   let best = Infinity, bx = 0, by = 0;
+  const costs = [];
   for (let dy = -SEARCH; dy <= SEARCH; dy++)
     for (let dx = -SEARCH; dx <= SEARCH; dx++) {
       const c = cost(dx, dy);
+      costs.push([c, dx, dy]);
       if (c < best) (best = c), (bx = dx), (by = dy);
     }
+  if (costs.some(([c, dx, dy]) => c < UNIQUE * best && Math.hypot(dx - bx, dy - by) >= 4)) return null;
   if (Math.abs(bx) === SEARCH || Math.abs(by) === SEARCH) return null;
+  let vm = 0, vt = 0, mm = 0, mt = 0, n = 0;
+  for (let j = -PATCH; j <= PATCH; j += 3)
+    for (let i = -PATCH; i <= PATCH; i += 3) {
+      const a = m[(y + j) * W + x + i], b = t[(y + j + by) * W + x + i + bx];
+      (mm += a), (mt += b), (vm += a * a), (vt += b * b), n++;
+    }
+  (vm = vm / n - (mm / n) ** 2), (vt = vt / n - (mt / n) ** 2);
+  // best is var(a - b) = vm + vt - 2 cov
+  if ((vm + vt - best) / (2 * Math.sqrt(vm * vt) + 1e-6) < SAME) return null;
   const sub = (a, c) => (a - 2 * best + c > 0 ? (a - c) / (2 * (a - 2 * best + c)) : 0);
   return [x, y, bx + sub(cost(bx - 1, by), cost(bx + 1, by)), by + sub(cost(bx, by - 1), cost(bx, by + 1))];
 }
@@ -132,14 +160,14 @@ function grid(g, w, x, y) {
 // Catmull-Rom weights: a half-pixel move must not soften the lettering on a hood.
 const cubic = (t) => [((-t + 2) * t - 1) * t / 2, ((3 * t - 5) * t * t + 2) / 2, ((-3 * t + 4) * t + 1) * t / 2, ((t - 1) * t * t) / 2];
 
-/**
- * target, master: { data (rgb), W, H }. hood: [left, right, bottom] in the
- * master's frame. Returns { out, note }.
- */
-export function alignTo(target, master, hood) {
+// target and master: { data (rgb), W, H }. Returns { out, note }: the target in
+// the master's frame and light.
+function align(target, master, hood) {
   const { W, H } = master;
   const mg = grey(master), tg = grey(target), pts = corners(mg, W, H);
   const all = pts.map((p) => match(mg, tg, W, H, p)).filter(Boolean);
+
+  if (all.length < MIN_POINTS) throw new Error(`only ${all.length} points in common with the master: a different drawing, not a shifted one`);
 
   // 1. perspective, refitted without the points that disagree (a leaf, a knob)
   let keep = all, at;
@@ -166,13 +194,11 @@ export function alignTo(target, master, hood) {
 
   const out = Buffer.alloc(W * H * 3), src = target.data;
   const clampX = (x) => Math.min(Math.max(x, 0), W - 1), clampY = (y) => Math.min(Math.max(y, 0), H - 1);
-  const uncovered = new Float32Array(W * H); // 1 where the moved render has no pixel
   for (let y = 0; y < H; y++)
     for (let x = 0; x < W; x++) {
       let [a, b] = at(x, y);
       a += grid(gx, gw, x / G, y / G);
       b += grid(gy, gw, x / G, y / G);
-      uncovered[y * W + x] = Math.min(1, Math.max(0, -a, -b, a - W + 1, b - H + 1));
       (a = clampX(a)), (b = clampY(b));
       const x0 = Math.floor(a), y0 = Math.floor(b), wx = cubic(a - x0), wy = cubic(b - y0), o = (y * W + x) * 3;
       for (let c = 0; c < 3; c++) {
@@ -217,11 +243,10 @@ export function alignTo(target, master, hood) {
   for (let y = 0; y < H; y++)
     for (let x = 0; x < W; x++) {
       const away = Math.min(1, Math.hypot(Math.max(hl - x, x - hr, 0), Math.max(ht - y, y - hb, 0)) / 60);
-      const o = (y * W + x) * 3, u = uncovered[y * W + x];
+      const o = (y * W + x) * 3;
       for (let c = 0; c < 3; c++) {
         const d = grid(shift[c], cw, Math.max(0, x / C - 0.5), Math.max(0, y / C - 0.5));
-        const v = out[o + c] + d * away * Math.min(1, out[o + c] / 150);
-        out[o + c] = Math.min(255, Math.max(0, v * (1 - u) + master.data[o + c] * u + 0.5));
+        out[o + c] = Math.min(255, Math.max(0, out[o + c] + d * away * Math.min(1, out[o + c] / 150) + 0.5));
       }
     }
 
@@ -229,5 +254,83 @@ export function alignTo(target, master, hood) {
   const drift = (m) => median(m.map(([, , dx, dy]) => Math.hypot(dx, dy)));
   const before = drift(all), after = drift(pts.map((p) => match(mg, og, W, H, p)).filter(Boolean));
   if (after > MAX_DRIFT) throw new Error(`still ${after.toFixed(1)}px off the master after alignment: a different drawing, not a shifted one`);
-  return { out, note: `drift ${before.toFixed(1)}px -> ${after.toFixed(1)}px` };
+  return { out, note: `${all.length} points, drift ${before.toFixed(1)}px -> ${after.toFixed(1)}px` };
+}
+
+// The wall's detail from a donor render (aligned), under the target's own light:
+// donor + blur(target - donor). Rows above `top` hold the donor's hood. Pixels of
+// the hood itself, found by how far they are from bare wall, are left alone.
+function cleanWall(out, donor, hood, W, H, top) {
+  const R = 14, x0 = Math.round(0.3 * W), x1 = Math.round(0.62 * W), y0 = Math.round(top * H), y1 = Math.round(0.535 * H);
+  const w = x1 - x0, h = y1 - y0, wall = new Uint8Array(w * h);
+  const inHood = (x, y) => x > hood[0] * W && x < hood[1] * W && y < hood[2] * H;
+  const far = (x, y) => {
+    const o = (y * W + x) * 3;
+    return Math.max(...[0, 1, 2].map((c) => Math.abs(out[o + c] - donor[o + c]))) > 30;
+  };
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) wall[y * w + x] = inHood(x + x0, y + y0) && far(x + x0, y + y0) ? 0 : 1;
+  // distance from the hood, up to 8px: the new wall fades in over it
+  const near = (x, y) => {
+    let d = 8;
+    for (let j = -8; j <= 8; j++)
+      for (let i = -8; i <= 8; i++) {
+        const X = x + i, Y = y + j;
+        if (X >= 0 && Y >= 0 && X < w && Y < h && !wall[Y * w + X]) d = Math.min(d, Math.hypot(i, j));
+      }
+    return d;
+  };
+  // box blur of the difference over wall pixels only, twice, by summed tables
+  const blur = (v) => {
+    const s = new Float64Array((w + 1) * (h + 1)), n = new Float64Array((w + 1) * (h + 1));
+    for (let y = 0; y < h; y++)
+      for (let x = 0; x < w; x++) {
+        const i = (y + 1) * (w + 1) + x + 1, k = wall[y * w + x];
+        s[i] = v[y * w + x] * k + s[i - 1] + s[i - w - 1] - s[i - w - 2];
+        n[i] = k + n[i - 1] + n[i - w - 1] - n[i - w - 2];
+      }
+    const r = new Float64Array(w * h);
+    for (let y = 0; y < h; y++)
+      for (let x = 0; x < w; x++) {
+        const a = Math.max(0, x - R), b = Math.min(w, x + R + 1), c = Math.max(0, y - R), d = Math.min(h, y + R + 1);
+        const sum = (t) => t[d * (w + 1) + b] - t[c * (w + 1) + b] - t[d * (w + 1) + a] + t[c * (w + 1) + a];
+        r[y * w + x] = sum(s) / Math.max(1, sum(n));
+      }
+    return r;
+  };
+  const diff = [0, 1, 2].map((c) => {
+    const v = new Float64Array(w * h);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) v[y * w + x] = out[((y + y0) * W + x + x0) * 3 + c] - donor[((y + y0) * W + x + x0) * 3 + c];
+    return blur(blur(v));
+  });
+  for (let y = 0; y < h; y++)
+    for (let x = 0; x < w; x++) {
+      if (!wall[y * w + x]) continue;
+      const k = Math.min(1, y / 24) * (near(x, y) / 8), o = ((y + y0) * W + x + x0) * 3;
+      for (let c = 0; c < 3; c++) {
+        const v = donor[o + c] + diff[c][y * w + x];
+        out[o + c] = Math.min(255, Math.max(0, out[o + c] * (1 - k) + v * k + 0.5));
+      }
+    }
+}
+
+/**
+ * The master's room with the target's hood in it.
+ *
+ * target, master: { data (rgb), W, H }; hood, masterHood: their boxes in the
+ * master's frame. wall, for a model whose wall is drawn differently: { donor,
+ * hood }, a render of the same kitchen with a slim hood. Returns { out, note }.
+ */
+export function lockRoom({ target, master, hood, masterHood, wall }) {
+  const { W, H } = master;
+  const { out, note } = align(target, master, hood);
+  if (wall) cleanWall(out, align(wall.donor, master, wall.hood).out, hood, W, H, wall.hood[2] + 0.022);
+  const L = (Math.min(hood[0], masterHood[0]) - 0.006) * W, R = (Math.max(hood[1], masterHood[1]) + 0.006) * W;
+  const B = (Math.max(hood[2], masterHood[2]) + 0.012) * H, T = PATCH_TOP * H;
+  const in01 = (v) => Math.min(1, Math.max(0, v));
+  for (let y = 0; y < H; y++)
+    for (let x = 0; x < W; x++) {
+      const k = (1 - in01(Math.max(L - x, x - R) / 40)) * (1 - in01((y - B) / 30)) * in01((y - T) / 2), o = (y * W + x) * 3;
+      for (let c = 0; c < 3; c++) out[o + c] = out[o + c] * k + master.data[o + c] * (1 - k) + 0.5;
+    }
+  return { out, note };
 }
