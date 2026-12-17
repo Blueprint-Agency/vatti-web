@@ -1,5 +1,5 @@
 {
-  "_about": "Repairs to delivered visualiser renders, applied by scripts/visualiser-import.mjs through scripts/visualiser-fix.mjs. Each entry repairs one render from a donor render of the same kitchen and angle. oven: the tall oven column, up to the unit's right edge, comes from the donor. handles: the donor's wall-unit handles are carried over. lettering: one misspelt word on a hood comes from the donor. Review with: node scripts/visualiser-fix.mjs \"<delivery folder>\". align: every render in the folder becomes the master render's room with that model's own hood in it (scripts/visualiser-align.mjs), so the kitchen stays still when the hood changes. wall names the models whose wall was drawn differently and the slim-hood render their wall detail comes from. hoods gives each hood's box in the front view, the same in every kitchen: [left, right, bottom] as fractions of the frame.",
+  "_about": "Repairs to delivered visualiser renders, applied by scripts/visualiser-import.mjs through scripts/visualiser-fix.mjs. Each entry repairs one render from a donor render of the same kitchen and angle. oven: the tall oven column, up to the unit's right edge, comes from the donor. handles: the donor's wall-unit handles are carried over. lettering: one misspelt word on a hood comes from the donor. Review with: node scripts/visualiser-fix.mjs \"<delivery folder>\". align: every render in the folder becomes the master render's room with that model's own hood in it (scripts/visualiser-align.mjs), so the kitchen stays still when the hood changes. wall names the models whose wall was drawn differently and the slim-hood render their wall detail comes from. hoods gives each hood's box in the front view, the same in every kitchen: [left, right, bottom] as fractions of the frame. side: a side view's geometry, explained in scripts/visualiser-side.mjs, which uses the boxes in sideHoods. made: models whose picture in this folder was made by hand and is kept only on the CDN; the importer downloads it. The V998's side render is a different drawing in all four kitchens, so its hood was redrawn in the right perspective (Higgsfield, 2026-12-17) with the delivered front panel, display and logo laid over it.",
   "fixes": [
     { "folder": "Side view", "file": "v998 side.png", "fix": "oven", "donor": "v913 side.png", "why": "different oven, mounted lower" },
     { "folder": "Side view Beige", "file": "v998 side beige.png", "fix": "oven", "donor": "v931 side beige.png", "why": "different oven, mounted lower" },
@@ -29,6 +29,22 @@
     {
       "folder": "Front Full Walnut", "master": "v993 walnut front.png", "model": "v993",
       "wall": { "donor": "v938 walnut front.png", "model": "v938", "for": ["v919", "v929", "v995"], "why": "marble veins" }
+    },
+    {
+      "folder": "Side view", "master": "v993 side.png", "model": "v993", "made": ["v998"],
+      "side": { "edge": [[431.7, 181.3], [2565.4, 478.6]], "band": [70, 22], "gap": [86, 48], "reach": 7, "up": 30, "fill": 18, "tone": 10, "down": 0 }
+    },
+    {
+      "folder": "Side view Beige", "master": "v993 side beige.png", "model": "v993", "made": ["v998"],
+      "side": { "edge": [[700, 223.6], [860, 247], [1912, 396], [2010, 408]], "band": [70, 24], "gap": [75, 41], "reach": 34, "up": 30, "fill": 18, "tone": 10, "down": 7 }
+    },
+    {
+      "folder": "Side view Brown", "master": "v993 side brown.png", "model": "v993", "made": ["v998"],
+      "side": { "edge": [[700, 249.5], [860, 269], [1912, 396.5], [2010, 410]], "band": [70, 24], "gap": [54, 39], "reach": 34, "up": 30, "fill": 18, "tone": 10, "down": 8 }
+    },
+    {
+      "folder": "Side view Walnut", "master": "v993 walnut.png", "model": "v993", "made": ["v998"],
+      "side": { "edge": [[700, 249.5], [860, 270.5], [1912, 397], [2010, 411]], "band": [36, 22], "gap": [54, 39], "reach": 34, "up": 25, "fill": 4, "tone": 16, "down": 8 }
     }
   ],
   "hoods": {
@@ -48,5 +64,22 @@
     "v997 white": [0.356, 0.552, 0.489],
     "v998": [0.35, 0.562, 0.471],
     "v999": [0.348, 0.558, 0.497]
+  },
+  "sideHoods": {
+    "v917 batik white": [0.33, 0.711, 0.548],
+    "v917 carbon black": [0.333, 0.711, 0.512],
+    "v919": [0.333, 0.69, 0.485],
+    "v929": [0.351, 0.656, 0.546],
+    "v931": [0.327, 0.716, 0.334],
+    "v937": [0.325, 0.711, 0.345],
+    "v938": [0.318, 0.713, 0.312],
+    "v959": [0.338, 0.664, 0.487],
+    "v960": [0.323, 0.71, 0.373],
+    "v993": [0.315, 0.715, 0.48],
+    "v995": [0.364, 0.689, 0.468],
+    "v997 black": [0.352, 0.726, 0.524],
+    "v997 grey": [0.341, 0.698, 0.516],
+    "v997 white": [0.341, 0.708, 0.519],
+    "v999": [0.341, 0.716, 0.514]
   }
 }

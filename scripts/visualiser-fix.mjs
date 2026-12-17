@@ -47,11 +47,11 @@ export function readFixes() {
   return out;
 }
 
-// { sets: "<folder>" -> { master }, hoods: "<code> <colour>" -> box }, for
-// scripts/visualiser-align.mjs.
+// { sets: "<folder>" -> { master }, hoods, sideHoods: "<code> <colour>" -> box },
+// for scripts/visualiser-align.mjs and scripts/visualiser-side.mjs.
 export function readAligned() {
-  const { align, hoods } = JSON.parse(readFileSync(FIXES, "utf8"));
-  return { sets: Object.fromEntries(align.map((a) => [a.folder, a])), hoods };
+  const { align, hoods, sideHoods } = JSON.parse(readFileSync(FIXES, "utf8"));
+  return { sets: Object.fromEntries(align.map((a) => [a.folder, a])), hoods, sideHoods };
 }
 
 export async function rgb(file) {

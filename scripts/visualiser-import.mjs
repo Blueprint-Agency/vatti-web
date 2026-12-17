@@ -29,7 +29,9 @@
 // data/visualiser-fixes.json (scripts/visualiser-fix.mjs), and its key gets a
 // "-fix" suffix so a repaired picture never reuses a key already served. A
 // folder listed under "align" in the same file shows every hood in its master
-// render's room (scripts/visualiser-align.mjs), and those keys end in "-locked".
+// render's room (scripts/visualiser-align.mjs, and visualiser-side.mjs for the
+// side views), and those keys end in "-locked". A model under "made" there has a
+// picture finished by hand: it is downloaded from the CDN, never rebuilt.
 //
 // Output is WebP at the source's own size: the image optimizer resizes per
 // device, and the fullscreen view on a 27-inch display is the one place every
@@ -45,6 +47,7 @@ import sharp from "sharp";
 
 import { CDN } from "./cdn.mjs";
 import { lockRoom } from "./visualiser-align.mjs";
+import { lockSide } from "./visualiser-side.mjs";
 import { applyFixes, readAligned, readFixes, rgb } from "./visualiser-fix.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -119,6 +122,14 @@ function resolve(code, colour) {
 const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const sql = (v) => (v === null ? "NULL" : `'${String(v).replace(/'/g, "''")}'`);
 
+const half = async (i) => {
+  const { data, info } = await sharp(i.data, { raw: { width: i.W, height: i.H, channels: 3 } })
+    .resize(i.W / 2, i.H / 2)
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  return { data, W: info.width, H: info.height };
+};
+
 const fixes = readFixes();
 const aligned = readAligned();
 const rows = [];
@@ -142,20 +153,30 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
     const fixed = Boolean(fixes[`${folder}/${file}`]);
     const set = aligned.sets[folder];
     const model = [code, colour].filter(Boolean).join(" ");
-    const hood = aligned.hoods[model];
+    const hoods = set?.side ? aligned.sideHoods : aligned.hoods, hood = hoods[model];
+    const made = Boolean(set?.made?.includes(model));
     const moved = Boolean(set) && file !== set.master;
-    if (moved && !hood) throw new Error(`${folder}/${file}: no hood box under "hoods" in data/visualiser-fixes.json`);
+    if (moved && !made && !hood) throw new Error(`${folder}/${file}: no hood box under "${set.side ? "sideHoods" : "hoods"}" in data/visualiser-fixes.json`);
     const name = [where.kitchen, where.angle, code, colour && slugify(colour), fixed && "fix", moved && "locked"].filter(Boolean).join("-");
     const key = `${KEY_DIR}/${name}.webp`;
     const out = join(root, "old-media", key);
-    if (!existsSync(out)) {
+    if (!existsSync(out) && made) {
+      const res = await fetch(`${CDN}/${key}`);
+      if (!res.ok) throw new Error(`${folder}/${file}: made by hand, and ${CDN}/${key} answers ${res.status}`);
+      mkdirSync(dirname(out), { recursive: true });
+      writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+      console.log(`fetched ${key}`);
+    } else if (!existsSync(out)) {
       mkdirSync(dirname(out), { recursive: true });
       let img = fixed && (await applyFixes(dir, folder, file, fixes, console.log));
       if (moved) {
         img = img || (await rgb(join(dir, file)));
-        const load = async (f) => rgb(join(dir, f));
-        const wall = set.wall?.for.includes(model) && { donor: await load(set.wall.donor), hood: aligned.hoods[set.wall.model] };
-        const { out: data, note } = lockRoom({ target: img, master: await load(set.master), hood, masterHood: aligned.hoods[set.model], wall });
+        const load = async (f) => (await applyFixes(dir, folder, f, fixes)) || (await rgb(join(dir, f)));
+        const wall = set.wall?.for.includes(model) && { donor: await load(set.wall.donor), hood: hoods[set.wall.model] };
+        const given = { target: img, master: await load(set.master), hood, masterHood: hoods[set.model] };
+        const { out: data, note } = set.side
+          ? lockSide({ ...given, halfTarget: await half(img), halfMaster: await half(given.master), side: set.side })
+          : lockRoom({ ...given, wall });
         console.log(`  ${folder}/${file}: in the room of ${set.master} (${note})`);
         img = { ...img, data };
       }

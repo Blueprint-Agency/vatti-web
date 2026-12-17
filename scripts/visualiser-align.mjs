@@ -28,29 +28,36 @@
 // bottom] as fractions of the frame; the top is the cabinet line, HOOD_TOP.
 //
 // This suits a view whose renders are the same drawing a few pixels apart (the
-// fronts). The side views are drawn differently from model to model, and no
-// alignment makes two drawings one; align throws rather than publish a bad fit.
+// fronts). The side views need more: scripts/visualiser-side.mjs. No alignment
+// makes two drawings one; align throws rather than publish a bad fit.
 
 const HOOD_TOP = 0.32;
 const PATCH_TOP = 0.3187; // just above the cabinet line, below any door handle
 const ZONE = [0.32, 0.6, 0.28, 0.53]; // where any hood can be: not used for fitting
-const PATCH = 24, SEARCH = 16; // px
-const MAX_DRIFT = 1; // px, median, after alignment
+const PATCH = 24; // px
 const SAME = 0.85; // correlation above which two patches show the same thing
 const UNIQUE = 1.5; // the next-best place, 4px or more away, must fit this much worse
 const MIN_POINTS = 50;
 
-const median = (a) => a.slice().sort((p, q) => p - q)[a.length >> 1];
-const inZone = (x, y, W, H) => x > ZONE[0] * W && x < ZONE[1] * W && y > ZONE[2] * H && y < ZONE[3] * H;
+export const median = (a) => a.slice().sort((p, q) => p - q)[a.length >> 1];
 
-function grey({ data, W, H }) {
+// What differs from view to view: where a hood can be, the line it hangs from,
+// how far to search for a match and the median drift allowed afterwards (px).
+const FRONT = {
+  inZone: (x, y, W, H) => x > ZONE[0] * W && x < ZONE[1] * W && y > ZONE[2] * H && y < ZONE[3] * H,
+  hoodTop: (x, W, H) => HOOD_TOP * H,
+  search: 16,
+  maxDrift: 1,
+};
+
+export function grey({ data, W, H }) {
   const g = new Float32Array(W * H);
   for (let i = 0; i < g.length; i++) g[i] = 0.3 * data[i * 3] + 0.59 * data[i * 3 + 1] + 0.11 * data[i * 3 + 2];
   return g;
 }
 
 // The strongest corner in each 64px cell of the master.
-function corners(g, W, H) {
+function corners(g, W, H, { inZone }) {
   const pts = [];
   for (let cy = 60; cy < H - 60; cy += 64)
     for (let cx = 60; cx < W - 60; cx += 64) {
@@ -76,14 +83,16 @@ function corners(g, W, H) {
 // pixel: [x, y, dx, dy]. Null when the best match is at the search limit, is not
 // the same thing at all, or is not the only place that fits: wood grain is drawn
 // afresh in every render and slides along a door's edge matching equally badly
-// everywhere, so a "match" there is noise.
-function match(m, t, W, H, [x, y]) {
+// everywhere, so a "match" there is noise. `from` is where to start looking.
+function match(m, t, W, H, [x, y], SEARCH, from) {
+  const [ox, oy] = from ? from(x, y).map((v, i) => Math.round(v - [x, y][i])) : [0, 0], M = 50;
+  if (from && (x + ox < M || y + oy < M || x + ox > W - M || y + oy > H - M)) return null;
   const cost = (dx, dy) => {
     const A = [], B = [];
     let ma = 0, mb = 0, s = 0;
     for (let j = -PATCH; j <= PATCH; j += 3)
       for (let i = -PATCH; i <= PATCH; i += 3) {
-        const X = x + i + dx, Y = y + j + dy;
+        const X = x + i + dx + ox, Y = y + j + dy + oy;
         if (X < 0 || Y < 0 || X >= W || Y >= H) return 1e9;
         const a = m[(y + j) * W + x + i], b = t[Y * W + X];
         A.push(a), B.push(b), (ma += a), (mb += b);
@@ -105,14 +114,14 @@ function match(m, t, W, H, [x, y]) {
   let vm = 0, vt = 0, mm = 0, mt = 0, n = 0;
   for (let j = -PATCH; j <= PATCH; j += 3)
     for (let i = -PATCH; i <= PATCH; i += 3) {
-      const a = m[(y + j) * W + x + i], b = t[(y + j + by) * W + x + i + bx];
+      const a = m[(y + j) * W + x + i], b = t[(y + j + by + oy) * W + x + i + bx + ox];
       (mm += a), (mt += b), (vm += a * a), (vt += b * b), n++;
     }
   (vm = vm / n - (mm / n) ** 2), (vt = vt / n - (mt / n) ** 2);
   // best is var(a - b) = vm + vt - 2 cov
   if ((vm + vt - best) / (2 * Math.sqrt(vm * vt) + 1e-6) < SAME) return null;
   const sub = (a, c) => (a - 2 * best + c > 0 ? (a - c) / (2 * (a - 2 * best + c)) : 0);
-  return [x, y, bx + sub(cost(bx - 1, by), cost(bx + 1, by)), by + sub(cost(bx, by - 1), cost(bx, by + 1))];
+  return [x, y, ox + bx + sub(cost(bx - 1, by), cost(bx + 1, by)), oy + by + sub(cost(bx, by - 1), cost(bx, by + 1))];
 }
 
 function solve(A, b) {
@@ -160,16 +169,9 @@ function grid(g, w, x, y) {
 // Catmull-Rom weights: a half-pixel move must not soften the lettering on a hood.
 const cubic = (t) => [((-t + 2) * t - 1) * t / 2, ((3 * t - 5) * t * t + 2) / 2, ((-3 * t + 4) * t + 1) * t / 2, ((t - 1) * t * t) / 2];
 
-// target and master: { data (rgb), W, H }. Returns { out, note }: the target in
-// the master's frame and light.
-function align(target, master, hood) {
-  const { W, H } = master;
-  const mg = grey(master), tg = grey(target), pts = corners(mg, W, H);
-  const all = pts.map((p) => match(mg, tg, W, H, p)).filter(Boolean);
-
-  if (all.length < MIN_POINTS) throw new Error(`only ${all.length} points in common with the master: a different drawing, not a shifted one`);
-
-  // 1. perspective, refitted without the points that disagree (a leaf, a knob)
+// The perspective most of the matches agree on, refitted without the points that
+// disagree (a leaf, a knob).
+function fit(all, W, H) {
   let keep = all, at;
   for (let pass = 0; pass < 6; pass++) {
     at = perspective(keep, W, H);
@@ -177,6 +179,30 @@ function align(target, master, hood) {
     const limit = Math.max(1, 2.5 * median(err));
     keep = all.filter((_, i) => err[i] < limit);
   }
+  return { at, keep };
+}
+
+// A first rough perspective, for a view too far off the master to search at full
+// size: run on renders shrunk by `scale`, it gives align its `from`.
+export function coarse(target, master, view, scale) {
+  const { W, H } = master, mg = grey(master), tg = grey(target);
+  const { at } = fit(corners(mg, W, H, view).map((p) => match(mg, tg, W, H, p, view.search)).filter(Boolean), W, H);
+  return (x, y) => at(x / scale, y / scale).map((v) => v * scale);
+}
+
+// target and master: { data (rgb), W, H }. Returns { out, note }: the target in
+// the master's frame and light. extra(x, y) is a further move, in px, the caller
+// has measured on an earlier pass; the drift was checked on that pass.
+export function align(target, master, hood, { view = FRONT, from, extra } = {}) {
+  const { inZone, hoodTop, search } = view;
+  const { W, H } = master;
+  const mg = grey(master), tg = grey(target), pts = corners(mg, W, H, view);
+  const all = pts.map((p) => match(mg, tg, W, H, p, search, from)).filter(Boolean);
+
+  if (all.length < MIN_POINTS) throw new Error(`only ${all.length} points in common with the master: a different drawing, not a shifted one`);
+
+  // 1. perspective
+  const { at, keep } = fit(all, W, H);
 
   // 2. what the perspective leaves, smoothed over about 110px
   const G = 48, gw = Math.ceil(W / G) + 2, gh = Math.ceil(H / G) + 2;
@@ -199,6 +225,10 @@ function align(target, master, hood) {
       let [a, b] = at(x, y);
       a += grid(gx, gw, x / G, y / G);
       b += grid(gy, gw, x / G, y / G);
+      if (extra) {
+        const [dx, dy] = extra(x, y);
+        (a += dx), (b += dy);
+      }
       (a = clampX(a)), (b = clampY(b));
       const x0 = Math.floor(a), y0 = Math.floor(b), wx = cubic(a - x0), wy = cubic(b - y0), o = (y * W + x) * 3;
       for (let c = 0; c < 3; c++) {
@@ -239,10 +269,10 @@ function align(target, master, hood) {
         }
       for (let c = 0; c < 3; c++) shift[c][j * cw + i] = u[c] / s;
     }
-  const [hl, hr, ht, hb] = [hood[0] * W, hood[1] * W, HOOD_TOP * H, hood[2] * H];
+  const [hl, hr, hb] = [hood[0] * W, hood[1] * W, hood[2] * H];
   for (let y = 0; y < H; y++)
     for (let x = 0; x < W; x++) {
-      const away = Math.min(1, Math.hypot(Math.max(hl - x, x - hr, 0), Math.max(ht - y, y - hb, 0)) / 60);
+      const away = Math.min(1, Math.hypot(Math.max(hl - x, x - hr, 0), Math.max(hoodTop(x, W, H) - y, y - hb, 0)) / 60);
       const o = (y * W + x) * 3;
       for (let c = 0; c < 3; c++) {
         const d = grid(shift[c], cw, Math.max(0, x / C - 0.5), Math.max(0, y / C - 0.5));
@@ -252,8 +282,8 @@ function align(target, master, hood) {
 
   const og = grey({ data: out, W, H });
   const drift = (m) => median(m.map(([, , dx, dy]) => Math.hypot(dx, dy)));
-  const before = drift(all), after = drift(pts.map((p) => match(mg, og, W, H, p)).filter(Boolean));
-  if (after > MAX_DRIFT) throw new Error(`still ${after.toFixed(1)}px off the master after alignment: a different drawing, not a shifted one`);
+  const before = drift(all), after = drift(pts.map((p) => match(mg, og, W, H, p, search)).filter(Boolean));
+  if (!extra && after > view.maxDrift) throw new Error(`still ${after.toFixed(1)}px off the master after alignment: a different drawing, not a shifted one`);
   return { out, note: `${all.length} points, drift ${before.toFixed(1)}px -> ${after.toFixed(1)}px` };
 }
 
