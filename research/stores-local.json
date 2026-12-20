@@ -3,7 +3,8 @@
   "fields": ["slug", "name", "regionSlug", "address", "phone", "directionsUrl", "image"],
   "imageOverridesNote": "Replacement photos for scraped (WordPress) dealers, keyed on the WordPress slug. The value is an R2 bucket key, staged and uploaded the same way as `image` above. The old /wp-content/ photo still 301s to its R2 object, so nothing the old site served breaks.",
   "imageOverrides": {
-    "py-lighting-sdn-bhd": "2026/11/PY-Lighting-Muar.jpeg"
+    "py-lighting-sdn-bhd": "2026/11/PY-Lighting-Muar.jpeg",
+    "east-coast-multi-skill-kitchen-design-sdn-bhd": "2026/12/Multi-Skill-Kitchen-Design-Kuantan.jpeg"
   },
   "stores": [
     {
