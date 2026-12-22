@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { CtaBar } from "@/components/CtaBar";
 import { KitchenVisualiser } from "@/components/KitchenVisualiser";
 import { SiteHeader } from "@/components/SiteHeader";
-import { LOCALES, OG_LOCALE, TAG, prefix, t, type Locale } from "@/i18n";
+import { LOCALES, OG_LOCALE, prefix, t, type Locale } from "@/i18n";
 import { hreflang, type Editions } from "@/lib/alternates";
 import { cdn } from "@/lib/cdn";
 import { SITE_ORIGIN } from "@/lib/deployment";
@@ -64,19 +63,30 @@ export function VisualiserPage({ locale }: { locale: Locale }) {
   return (
     <>
       <SiteHeader locale={locale} editions={VISUALISER_EDITIONS} />
-      <main id="main" className="mx-auto max-w-6xl px-5 pb-24 pt-10 sm:px-8 sm:pt-14">
-        <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-teal">{x.eyebrow}</p>
-        <h1 className="mt-3 max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] sm:text-5xl">
-          {x.h1}
-        </h1>
-        <p className="mt-5 max-w-[68ch] text-lg text-ink-muted">{x.lede}</p>
-        <p className="mt-3 max-w-[68ch] text-ink-muted">
-          <Link href={hoods} className="text-teal underline-offset-4 hover:underline">
-            {x.rangeLink}
-          </Link>
-        </p>
+      {/* Wider than the site's 6xl from xl: the hood rail takes 22rem beside the
+          picture, and the picture should not pay for it. */}
+      <main id="main" className="mx-auto max-w-6xl px-5 pb-24 pt-10 sm:px-8 sm:pt-14 lg:pt-8 xl:max-w-[88rem]">
+        {/* From xl the intro sits beside the heading rather than under it, so
+            the picture, the hood rail and the kitchen row all fit a 1440x900
+            or 1280x800 window without scrolling. */}
+        <div className="xl:flex xl:items-end xl:justify-between xl:gap-12">
+          <div className="shrink-0">
+            <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-teal">{x.eyebrow}</p>
+            <h1 className="mt-3 max-w-3xl text-3xl font-semibold leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-3xl">
+              {x.h1}
+            </h1>
+          </div>
+          <div className="xl:max-w-xl">
+            <p className="mt-4 max-w-[68ch] text-ink-muted sm:mt-5 sm:text-lg lg:mt-3 lg:text-base xl:mt-0 xl:text-[0.9375rem]">{x.lede}</p>
+            <p className="mt-2 max-w-[68ch] text-sm text-ink-muted sm:mt-3 sm:text-base lg:mt-1 xl:text-[0.9375rem]">
+              <Link href={hoods} className="text-teal underline-offset-4 hover:underline">
+                {x.rangeLink}
+              </Link>
+            </p>
+          </div>
+        </div>
 
-        <div className="mt-10">
+        <div className="mt-6">
           <KitchenVisualiser locale={locale} data={data} origin={SITE_ORIGIN} path={visualiserPath(locale)} />
         </div>
 
@@ -102,7 +112,6 @@ export function VisualiserPage({ locale }: { locale: Locale }) {
           </ul>
         </nav>
       </main>
-      <CtaBar label={d.cta.help} lang={locale === "en" ? undefined : TAG[locale]} />
     </>
   );
 }

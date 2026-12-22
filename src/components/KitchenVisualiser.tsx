@@ -8,6 +8,7 @@ import { t, type Locale } from "@/i18n";
 import type { Finish, Model, Shot, VisualiserData } from "@/lib/queries/visualiser";
 import { whatsappLink } from "@/lib/site";
 
+import { CtaBar } from "./CtaBar";
 import { NoiseCheck } from "./NoiseCheck";
 
 /**
@@ -29,7 +30,8 @@ import { NoiseCheck } from "./NoiseCheck";
 
 type State = { kitchen: string; angle: string; model: string; finish: string; compare: string | null };
 
-const SIZES = "(min-width: 1152px) 1088px, 100vw";
+/** The stage beside the rail from lg; full width below. */
+const SIZES = "(min-width: 1408px) 968px, (min-width: 1024px) calc(100vw - 25rem), 100vw";
 
 export function KitchenVisualiser({
   locale,
@@ -175,292 +177,393 @@ export function KitchenVisualiser({
   const [split, setSplit] = useState(50);
   const alt = x.alt(model.name, finish.label, kitchenName(state.kitchen), angleName(state.angle));
   const fitHref = `${model.href}#dimensions`;
+  const whatsappHref = whatsappLink(x.whatsappMessage(model.code, finish.label, kitchenName(state.kitchen), shareUrl));
+  const pick = (m: Model) => go({ model: m.id, finish: m.finishes[0].id });
+
+  const views = angles.map((a) => ({ a, has: Boolean(finish.shots[`${state.kitchen}/${a.slug}`]) }));
 
   return (
     <div>
-      {/* ---- stage ---- */}
-      <div
-        ref={stage}
-        className={`relative overflow-hidden bg-black ${full ? "flex items-center" : "rounded-sm border border-line"}`}
-        onKeyDown={(e) => {
-          if (!full || other) return;
-          if (e.key === "ArrowRight") step(1);
-          if (e.key === "ArrowLeft") step(-1);
-        }}
-        tabIndex={full ? 0 : -1}
-      >
-        <div className="relative aspect-[2688/1520] w-full">
-          {/* isolate: the two crossfade layers order themselves with z-index,
-              which must not lift them over the overlays painted after them. */}
-          <div className="absolute inset-0 isolate">
-            <Crossfade shot={shot} alt={alt} />
-          </div>
-          {other && otherShot && (
-            <>
-              {/* The second hood fills the right of the divider. Same scene,
-                  so clipping one render over the other leaves no seam. */}
-              <div className="absolute inset-0" style={{ clipPath: `inset(0 0 0 ${split}%)` }}>
-                <Image
-                  src={otherShot.url}
-                  alt={x.alt(other.name, null, kitchenName(state.kitchen), angleName(state.angle))}
-                  fill
-                  sizes={SIZES}
-                  className="object-cover"
-                />
-              </div>
-              <div
-                aria-hidden
-                className="pointer-events-none absolute inset-y-0 w-0.5 bg-white shadow-[0_0_0_1px_rgb(0_0_0/0.25)]"
-                style={{ left: `${split}%` }}
-              >
-                <span className="absolute left-1/2 top-1/2 grid size-9 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-sm font-semibold text-black shadow">
-                  ⇆
-                </span>
-              </div>
-              <Tag side="left">{model.code}</Tag>
-              <Tag side="right">{other.code}</Tag>
-              <input
-                type="range"
-                min={0}
-                max={100}
-                step={1}
-                value={split}
-                onChange={(e) => setSplit(Number(e.target.value))}
-                aria-label={x.divider(model.code, other.code)}
-                className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
-              />
-            </>
-          )}
-        </div>
-
-        {!other && (
-          <>
-            <StageButton side="left" label={x.prev} onClick={() => step(-1)}>
-              ‹
-            </StageButton>
-            <StageButton side="right" label={x.next} onClick={() => step(1)}>
-              ›
-            </StageButton>
-          </>
-        )}
-
-        <button
-          type="button"
-          onClick={toggleFull}
-          className="glass absolute bottom-3 right-3 rounded-sm px-3 py-1.5 text-xs font-medium text-ink"
-        >
-          {full ? x.exitFullscreen : x.fullscreen}
-        </button>
-        {full && (
-          <p className="glass absolute bottom-3 left-3 rounded-sm px-3 py-1.5 text-sm text-ink">
-            <span className="font-semibold">{model.code}</span>
-            {finish.label && <span className="text-ink-muted"> · {finish.label}</span>}
-            <span className="text-ink-muted"> · {kitchenName(state.kitchen)}</span>
-          </p>
-        )}
-
-        {/* Intent prefetch: same `sizes`, so the browser picks the same
-            candidate the stage will ask for. */}
-        <div aria-hidden className="pointer-events-none absolute left-0 top-0 h-px w-px overflow-hidden opacity-0">
-          {warm.map((url) => (
-            <Image key={url} src={url} alt="" width={2688} height={1520} sizes={SIZES} loading="eager" />
-          ))}
-        </div>
-      </div>
-
-      <p aria-live="polite" className="min-h-6 pt-2 text-sm text-ink-muted">
-        {notice}
-      </p>
-
-      {/* ---- kitchen, view, compare, share ---- */}
-      <div className="flex flex-wrap items-end gap-x-8 gap-y-5">
-        <Group label={x.kitchen}>
-          {kitchens.map((k) => {
-            const has = Object.keys(finish.shots).some((s) => s.startsWith(`${k.slug}/`));
-            return (
-              <Chip
-                key={k.slug}
-                active={state.kitchen === k.slug}
-                disabled={!has}
-                title={has ? undefined : x.notRendered}
-                onClick={() => go({ kitchen: k.slug })}
-              >
-                <span
-                  aria-hidden
-                  className="size-4 shrink-0 rounded-full border border-line-strong"
-                  style={{ background: `linear-gradient(${k.upper} 50%, ${k.lower} 50%)` }}
-                />
-                {k.name}
-              </Chip>
-            );
-          })}
-        </Group>
-
-        <Group label={x.view}>
-          {angles.map((a) => {
-            const has = Boolean(finish.shots[`${state.kitchen}/${a.slug}`]);
-            return (
-              <Chip
-                key={a.slug}
-                active={state.angle === a.slug}
-                disabled={!has}
-                title={has ? undefined : x.notRendered}
-                onClick={() => go({ angle: a.slug })}
-              >
-                {a.name}
-              </Chip>
-            );
-          })}
-        </Group>
-
-        {model.finishes.length > 1 && (
-          <Group label={x.finish}>
-            {model.finishes.map((f) => (
-              <Chip
-                key={f.id}
-                active={finish.id === f.id}
-                disabled={!f.shots[key]}
-                title={f.shots[key] ? undefined : x.notRendered}
-                onClick={() => go({ finish: f.id })}
-              >
-                {f.label}
-              </Chip>
-            ))}
-          </Group>
-        )}
-
-        <div className="flex flex-wrap items-end gap-3 sm:ml-auto">
-          <label className="flex flex-col gap-2">
-            <span className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-              {x.compareWith}
-            </span>
-            <select
-              value={other?.id ?? ""}
-              onChange={(e) => go({ compare: e.target.value || null })}
-              className="min-h-11 rounded-sm border border-line-strong bg-surface px-3 text-sm text-ink"
-            >
-              <option value="">—</option>
-              {models
-                .filter((m) => m.id !== model.id)
-                .map((m) => (
-                  <option key={m.id} value={m.id} disabled={!firstFinishWith(m, key)}>
-                    {m.code}
-                    {firstFinishWith(m, key) ? "" : ` (${x.notRendered})`}
-                  </option>
-                ))}
-            </select>
-          </label>
-          {other && (
-            <button
-              type="button"
-              onClick={() => go({ compare: null })}
-              className="min-h-11 rounded-sm border border-line-strong px-4 text-sm text-ink hover:bg-raised"
-            >
-              {x.compareOff}
-            </button>
-          )}
-          <button
-            type="button"
-            onClick={share}
-            className="min-h-11 rounded-sm border border-line-strong px-4 text-sm text-ink hover:bg-raised"
+      {/* Two layouts from one DOM. Phone: the hood strip sits directly under
+          the picture, so a thumb never leaves the result to change it. From
+          lg: the hood list is a rail beside the picture and scrolls on its
+          own; the picture never moves. Either way, choosing a hood and seeing
+          it happen share one screen. */}
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-6 xl:grid-cols-[minmax(0,1fr)_22rem]">
+        <div className="min-w-0">
+          {/* ---- stage ---- */}
+          <div
+            ref={stage}
+            className={`relative overflow-hidden bg-black ${full ? "flex items-center" : "-mx-5 sm:mx-0 sm:rounded-sm sm:border sm:border-line"}`}
+            onKeyDown={(e) => {
+              if (!full || other) return;
+              if (e.key === "ArrowRight") step(1);
+              if (e.key === "ArrowLeft") step(-1);
+            }}
+            tabIndex={full ? 0 : -1}
           >
-            {copied ? x.copied : x.share}
-          </button>
-        </div>
-      </div>
-
-      {/* ---- model strip ---- */}
-      {/* min-w-0: a fieldset defaults to min-width: min-content, which lets the
-          scrolling strip widen the whole page on a phone. */}
-      <fieldset className="mt-8 min-w-0">
-        <legend className="mb-3 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-          {x.model}
-        </legend>
-        <ul className="-mx-5 flex snap-x gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:grid sm:grid-cols-[repeat(auto-fill,minmax(7.5rem,1fr))] sm:overflow-visible sm:px-0">
-          {models.map((m) => {
-            const active = m.id === model.id;
-            const compared = m.id === other?.id;
-            return (
-              <li key={m.id} className="w-28 shrink-0 snap-start sm:w-auto">
-                <button
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => go({ model: m.id, finish: m.finishes[0].id })}
-                  onPointerEnter={() => prefetch(m)}
-                  onFocus={() => prefetch(m)}
-                  className={`relative flex w-full flex-col items-center gap-1.5 rounded-sm border p-2 text-center transition-colors ${
-                    active ? "border-teal bg-raised" : "border-line hover:border-line-strong hover:bg-surface"
-                  }`}
-                >
-                  <span className="relative block aspect-[4/3] w-full rounded-[2px] bg-white">
-                    {m.thumb && (
-                      <Image src={m.thumb.url} alt="" fill sizes="120px" className="object-contain p-1" />
-                    )}
-                  </span>
-                  <span className={`text-sm font-semibold ${active ? "text-teal" : "text-ink"}`}>{m.code}</span>
-                  {compared && (
-                    <span className="absolute right-1 top-1 rounded-[2px] bg-ink px-1 text-[0.625rem] font-semibold text-void">
+            <div className="relative aspect-[2688/1520] w-full">
+              {/* isolate: the two crossfade layers order themselves with z-index,
+                  which must not lift them over the overlays painted after them. */}
+              <div className="absolute inset-0 isolate">
+                <Crossfade shot={shot} alt={alt} />
+              </div>
+              {other && otherShot && (
+                <>
+                  {/* The second hood fills the right of the divider. Same scene,
+                      so clipping one render over the other leaves no seam. */}
+                  <div className="absolute inset-0" style={{ clipPath: `inset(0 0 0 ${split}%)` }}>
+                    <Image
+                      src={otherShot.url}
+                      alt={x.alt(other.name, null, kitchenName(state.kitchen), angleName(state.angle))}
+                      fill
+                      sizes={SIZES}
+                      className="object-cover"
+                    />
+                  </div>
+                  <div
+                    aria-hidden
+                    className="pointer-events-none absolute inset-y-0 w-0.5 bg-white shadow-[0_0_0_1px_rgb(0_0_0/0.25)]"
+                    style={{ left: `${split}%` }}
+                  >
+                    <span className="absolute left-1/2 top-1/2 grid size-9 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-sm font-semibold text-black shadow">
                       ⇆
                     </span>
-                  )}
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </fieldset>
+                  </div>
+                  <Tag side="left">{model.code}</Tag>
+                  <Tag side="right">{other.code}</Tag>
+                  <input
+                    type="range"
+                    min={0}
+                    max={100}
+                    step={1}
+                    value={split}
+                    onChange={(e) => setSplit(Number(e.target.value))}
+                    aria-label={x.divider(model.code, other.code)}
+                    className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
+                  />
+                </>
+              )}
+            </div>
 
-      {/* ---- the chosen model ---- */}
-      <div className="mt-10 grid gap-8 border-t border-line pt-8 md:grid-cols-[1fr_auto] md:items-end">
-        <div>
-          <h2 className="text-2xl font-semibold tracking-[-0.025em] sm:text-3xl">{model.name}</h2>
-          {model.bestFor && (
-            <p className="mt-2 text-ink-muted">
-              {x.bestFor}: {model.bestFor}
-            </p>
-          )}
-          {model.facets.length > 0 && (
-            <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-4">
-              {model.facets.map((f) => (
-                <div key={f.facet}>
-                  <dt className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-                    {f.label}
-                  </dt>
-                  <dd className="mt-1 flex items-baseline gap-1.5">
-                    <span className="readout text-2xl font-semibold leading-none text-teal">
-                      {Number.isInteger(f.value) ? f.value.toLocaleString("en-MY") : f.value}
-                    </span>
-                    <span className="readout text-sm text-ink-muted">{f.unit}</span>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          )}
-        </div>
-        <div className="flex flex-wrap gap-3">
-          <Link
-            href={model.href}
-            className="inline-flex min-h-11 items-center rounded-sm border border-line-strong px-5 text-sm font-medium text-ink hover:bg-raised"
-          >
-            {x.viewProduct(model.code)}
-          </Link>
-          {model.fits && (
-            <Link
-              href={fitHref}
-              className="inline-flex min-h-11 items-center rounded-sm border border-line-strong px-5 text-sm font-medium text-ink hover:bg-raised"
+            {!other && (
+              <>
+                <StageButton side="left" label={x.prev} onClick={() => step(-1)}>
+                  ‹
+                </StageButton>
+                <StageButton side="right" label={x.next} onClick={() => step(1)}>
+                  ›
+                </StageButton>
+              </>
+            )}
+
+            {/* The view, on the picture on a phone, where a row of its own
+                would push the hood strip away from the picture. */}
+            {!other && !full && (
+              <div role="group" aria-label={x.view} className="glass absolute right-2 top-2 flex rounded-sm p-0.5 lg:hidden">
+                {views.map(({ a, has }) => (
+                  <button
+                    key={a.slug}
+                    type="button"
+                    aria-pressed={state.angle === a.slug}
+                    disabled={!has}
+                    title={has ? undefined : x.notRendered}
+                    onClick={() => go({ angle: a.slug })}
+                    className={`min-h-9 rounded-[2px] px-3 text-[0.8125rem] text-ink disabled:opacity-40 ${
+                      state.angle === a.slug ? "bg-raised font-semibold" : ""
+                    }`}
+                  >
+                    {a.name}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            <button
+              type="button"
+              onClick={toggleFull}
+              className="glass absolute bottom-3 right-3 rounded-sm px-3 py-1.5 text-xs font-medium text-ink"
             >
-              {x.checkFit}
-            </Link>
-          )}
-          <a
-            href={whatsappLink(x.whatsappMessage(model.code, finish.label, kitchenName(state.kitchen), shareUrl))}
-            target="_blank"
-            rel="noopener"
-            className="inline-flex min-h-11 items-center rounded-sm bg-teal px-5 text-sm font-semibold text-void hover:opacity-90"
-          >
-            {x.whatsapp(model.code)}
-          </a>
+              {full ? x.exitFullscreen : x.fullscreen}
+            </button>
+            {full && (
+              <p className="glass absolute bottom-3 left-3 rounded-sm px-3 py-1.5 text-sm text-ink">
+                <span className="font-semibold">{model.code}</span>
+                {finish.label && <span className="text-ink-muted"> · {finish.label}</span>}
+                <span className="text-ink-muted"> · {kitchenName(state.kitchen)}</span>
+              </p>
+            )}
+
+            {/* Intent prefetch: same `sizes`, so the browser picks the same
+                candidate the stage will ask for. */}
+            <div aria-hidden className="pointer-events-none absolute left-0 top-0 h-px w-px overflow-hidden opacity-0">
+              {warm.map((url) => (
+                <Image key={url} src={url} alt="" width={2688} height={1520} sizes={SIZES} loading="eager" />
+              ))}
+            </div>
+          </div>
+
+          {/* ---- hood strip, phone: straight under the picture ---- */}
+          <fieldset className="-mx-5 min-w-0 border-b border-line bg-surface sm:mx-0 lg:hidden">
+            <legend className="sr-only">{x.model}</legend>
+            {/* min-w-0 on the fieldset: it defaults to min-width: min-content,
+                which lets the scrolling strip widen the whole page. */}
+            <ul className="flex snap-x gap-2 overflow-x-auto px-5 py-2.5 sm:px-3">
+              {models.map((m) => (
+                <li key={m.id} className="w-20 shrink-0 snap-start">
+                  <ModelTile
+                    model={m}
+                    active={m.id === model.id}
+                    compared={m.id === other?.id}
+                    onPick={() => pick(m)}
+                    onWarm={() => prefetch(m)}
+                  />
+                </li>
+              ))}
+            </ul>
+          </fieldset>
+
+          <p aria-live="polite" className="min-h-6 pt-2 text-sm text-ink-muted">
+            {notice}
+          </p>
+
+          {/* ---- the chosen hood, phone ---- */}
+          <div className="lg:hidden">
+            <h2 className="text-xl font-semibold leading-tight tracking-[-0.02em]">{model.name}</h2>
+            {model.facets.length > 0 && (
+              <p className="readout mt-1.5 text-sm text-ink-muted">
+                {model.facets.map((f, i) => (
+                  <span key={f.facet}>
+                    {i > 0 && " · "}
+                    <span className="font-semibold text-teal">{fmt(f.value)}</span> {f.unit}
+                  </span>
+                ))}
+              </p>
+            )}
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Link
+                href={model.href}
+                className="inline-flex min-h-11 items-center rounded-sm border border-line-strong px-4 text-sm font-medium text-ink hover:bg-raised"
+              >
+                {x.viewProduct(model.code)}
+              </Link>
+              {model.fits && (
+                <Link
+                  href={fitHref}
+                  className="inline-flex min-h-11 items-center rounded-sm border border-line-strong px-4 text-sm font-medium text-ink hover:bg-raised"
+                >
+                  {x.checkFit}
+                </Link>
+              )}
+            </div>
+          </div>
+
+          {/* ---- kitchen, view, finish, compare, share ---- */}
+          <div className="mt-6 flex flex-wrap items-end gap-x-6 gap-y-5 lg:mt-0">
+            <Group label={x.kitchen}>
+              {kitchens.map((k) => {
+                const has = Object.keys(finish.shots).some((s) => s.startsWith(`${k.slug}/`));
+                const active = state.kitchen === k.slug;
+                return (
+                  <Chip
+                    key={k.slug}
+                    active={active}
+                    disabled={!has}
+                    title={has ? k.name : x.notRendered}
+                    onClick={() => go({ kitchen: k.slug })}
+                  >
+                    <span
+                      aria-hidden
+                      className="size-4 shrink-0 rounded-full border border-line-strong"
+                      style={{ background: `linear-gradient(${k.upper} 50%, ${k.lower} 50%)` }}
+                    />
+                    {/* Below 1400px only the chosen kitchen is named, so the
+                        whole row fits beside the rail (and on one phone row);
+                        the others keep their name for a reader and a tooltip. */}
+                    <span className={active ? undefined : "sr-only min-[1400px]:not-sr-only"}>{k.name}</span>
+                  </Chip>
+                );
+              })}
+            </Group>
+
+            <div className="hidden lg:block">
+              <Group label={x.view}>
+                {views.map(({ a, has }) => (
+                  <Chip
+                    key={a.slug}
+                    active={state.angle === a.slug}
+                    disabled={!has}
+                    title={has ? undefined : x.notRendered}
+                    onClick={() => go({ angle: a.slug })}
+                  >
+                    {a.name}
+                  </Chip>
+                ))}
+              </Group>
+            </div>
+
+            {model.finishes.length > 1 && (
+              <Group label={x.finish}>
+                {model.finishes.map((f) => (
+                  <Chip
+                    key={f.id}
+                    active={finish.id === f.id}
+                    disabled={!f.shots[key]}
+                    title={f.shots[key] ? undefined : x.notRendered}
+                    onClick={() => go({ finish: f.id })}
+                  >
+                    {f.label}
+                  </Chip>
+                ))}
+              </Group>
+            )}
+
+            <div className="flex flex-wrap items-end gap-3 sm:ml-auto">
+              <label className="flex flex-col gap-2">
+                <span className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
+                  {x.compareWith}
+                </span>
+                <select
+                  value={other?.id ?? ""}
+                  onChange={(e) => go({ compare: e.target.value || null })}
+                  className="min-h-11 rounded-sm border border-line-strong bg-surface px-3 text-sm text-ink"
+                >
+                  <option value="">—</option>
+                  {models
+                    .filter((m) => m.id !== model.id)
+                    .map((m) => (
+                      <option key={m.id} value={m.id} disabled={!firstFinishWith(m, key)}>
+                        {m.code}
+                        {firstFinishWith(m, key) ? "" : ` (${x.notRendered})`}
+                      </option>
+                    ))}
+                </select>
+              </label>
+              {other && (
+                <button
+                  type="button"
+                  onClick={() => go({ compare: null })}
+                  className="min-h-11 rounded-sm border border-line-strong px-4 text-sm text-ink hover:bg-raised"
+                >
+                  {x.compareOff}
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={share}
+                className="min-h-11 rounded-sm border border-line-strong px-4 text-sm text-ink hover:bg-raised"
+              >
+                {copied ? x.copied : x.share}
+              </button>
+            </div>
+          </div>
         </div>
+
+        {/* ---- hood rail, desktop ---- */}
+        {/* The rail takes the left column's height and scrolls inside it: the
+            absolute inner box keeps a 13-row list from stretching the row. */}
+        <aside className="relative hidden lg:block">
+          <div className="absolute inset-0 flex flex-col rounded-sm border border-line bg-surface">
+            <div role="group" aria-label={x.model} className="flex min-h-0 flex-1 flex-col">
+              <p
+                aria-hidden
+                className="flex items-baseline justify-between border-b border-line px-4 pb-2.5 pt-3.5 text-[0.9375rem] font-semibold"
+              >
+                {x.model}
+                <span className="text-xs font-normal text-ink-muted">
+                  {models[0].facets
+                    .filter((f) => RAIL_FACETS.includes(f.facet))
+                    .map((f) => f.label)
+                    .join(" · ")}
+                </span>
+              </p>
+              <ul className="min-h-0 flex-1 [scrollbar-color:var(--color-line-strong)_transparent] [scrollbar-width:thin] space-y-0.5 overflow-y-auto overscroll-contain p-1.5">
+                {models.map((m) => {
+                  const active = m.id === model.id;
+                  return (
+                    <li key={m.id}>
+                      <button
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => pick(m)}
+                        onPointerEnter={() => prefetch(m)}
+                        onFocus={() => prefetch(m)}
+                        className={`relative grid w-full grid-cols-[4rem_1fr_auto] items-center gap-3 rounded-sm border py-1.5 pl-1.5 pr-2.5 text-left transition-colors ${
+                          active ? "border-teal bg-raised" : "border-transparent hover:bg-raised"
+                        }`}
+                      >
+                        <span className="relative block h-11 w-16 rounded-[2px] bg-white">
+                          {m.thumb && (
+                            <Image src={m.thumb.url} alt="" fill sizes="64px" className="object-contain p-[3px]" />
+                          )}
+                        </span>
+                        <span className={`text-[0.9375rem] font-semibold ${active ? "text-teal" : "text-ink"}`}>
+                          {m.code}
+                          {m.id === other?.id && <span className="ml-1.5 text-xs text-ink-muted">⇆</span>}
+                        </span>
+                        <span className="readout text-right text-xs leading-snug text-ink-muted">
+                          {m.facets
+                            .filter((f) => RAIL_FACETS.includes(f.facet))
+                            .map((f) => (
+                              <span key={f.facet} className="block">
+                                {fmt(f.value)} {f.unit}
+                              </span>
+                            ))}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+            <div className="space-y-3 border-t border-line px-4 pb-4 pt-3.5">
+              <div>
+                <h2 className="font-semibold leading-snug">{model.name}</h2>
+                {model.bestFor && (
+                  <p className="mt-1 text-[0.8125rem] text-ink-muted">
+                    {x.bestFor}: {model.bestFor}
+                  </p>
+                )}
+              </div>
+              {model.facets.length > 0 && (
+                <dl className="flex flex-wrap gap-x-6 gap-y-2">
+                  {model.facets.map((f) => (
+                    <div key={f.facet}>
+                      <dt className="text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
+                        {f.label}
+                      </dt>
+                      <dd className="mt-0.5 flex items-baseline gap-1">
+                        <span className="readout text-lg font-semibold leading-none text-teal">{fmt(f.value)}</span>
+                        <span className="readout text-xs text-ink-muted">{f.unit}</span>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              <div className="flex flex-col gap-2 xl:flex-row">
+                <Link
+                  href={model.href}
+                  className="inline-flex min-h-11 flex-1 items-center justify-center rounded-sm border border-line-strong px-3 text-sm font-medium text-ink hover:bg-raised"
+                >
+                  {x.viewProduct(model.code)}
+                </Link>
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex min-h-11 flex-[1.3] items-center justify-center rounded-sm bg-teal px-3 text-sm font-semibold text-void hover:opacity-90"
+                >
+                  {x.whatsapp(model.code)}
+                </a>
+              </div>
+              {model.fits && (
+                <Link href={fitHref} className="block text-sm text-teal underline-offset-4 hover:underline">
+                  {x.checkFit}
+                </Link>
+              )}
+            </div>
+          </div>
+        </aside>
       </div>
 
       {/* Hear the hood: the model on screen, and the compared one beside it. */}
@@ -472,7 +575,55 @@ export function KitchenVisualiser({
             .map((m) => ({ id: m.id, label: m.code, db: m.noise! }))}
         />
       )}
+
+      {/* The phone's sales line names the hood on screen and carries this
+          exact view, rather than the site-wide "Let us help you now". */}
+      <CtaBar href={whatsappHref} label={x.whatsapp(model.code)} />
     </div>
+  );
+}
+
+/** The facets a rail row has room for. */
+const RAIL_FACETS = ["airflow", "noise"];
+
+function fmt(v: number): string {
+  return Number.isInteger(v) ? v.toLocaleString("en-MY") : String(v);
+}
+
+function ModelTile({
+  model: m,
+  active,
+  compared,
+  onPick,
+  onWarm,
+}: {
+  model: Model;
+  active: boolean;
+  compared: boolean;
+  onPick: () => void;
+  onWarm: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={active}
+      onClick={onPick}
+      onPointerEnter={onWarm}
+      onFocus={onWarm}
+      className={`relative flex w-full flex-col items-center gap-1 rounded-sm border p-1 text-center transition-colors ${
+        active ? "border-teal bg-raised" : "border-line hover:border-line-strong"
+      }`}
+    >
+      <span className="relative block aspect-[4/3] w-full rounded-[2px] bg-white">
+        {m.thumb && <Image src={m.thumb.url} alt="" fill sizes="80px" className="object-contain p-0.5" />}
+      </span>
+      <span className={`text-[0.8125rem] font-semibold ${active ? "text-teal" : "text-ink"}`}>{m.code}</span>
+      {compared && (
+        <span className="absolute right-1 top-1 rounded-[2px] bg-ink px-1 text-[0.625rem] font-semibold text-void">
+          ⇆
+        </span>
+      )}
+    </button>
   );
 }
 
