@@ -699,6 +699,18 @@
   }
 }
 
+/* The noise check's playing bars. The base state is full height, so a skipped
+   animation still shows three bars. */
+@keyframes noise-eq {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.35);
+  }
+}
+
 @keyframes partner-marquee {
   to {
     transform: translateX(-50%);

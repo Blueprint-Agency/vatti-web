@@ -48,8 +48,6 @@ export const ms: Dict = {
       `Lihat ${models} hood dapur VATTI dalam ${kitchens.length} design dapur moden, dari ${kitchens[0]} hingga ${kitchens.at(-1)}. Tukar model dan warna, ubah sudut dan bandingkan dua.`,
     eyebrow: "Visualiser Dapur",
     h1: "Lihat hood dalam design dapur moden sebelum anda memilih",
-    lede: "Setiap hood dapur VATTI dipaparkan dalam dapur yang sama. Pilih dapur dan sudut, kemudian tukar model dan bandingkan dua sebelah-menyebelah.",
-    rangeLink: "Bandingkan aliran udara, tekanan dan bunyi setiap model dalam rangkaian hood dapur",
     kitchen: "Dapur",
     view: "Sudut",
     model: "Hood",
@@ -77,19 +75,20 @@ export const ms: Dict = {
       `${code} belum dipaparkan dalam dapur ${kitchen}, jadi ini dapur ${shown}.`,
     notRendered: "Belum tersedia",
     note: "Ini ialah gambar janaan AI, dibuat untuk menunjukkan warna dan perkadaran berbanding kabinet. Setiap halaman produk mempunyai ukuran tepat model itu.",
-    allModels: "Setiap hood dalam visualiser",
     bestFor: "Sesuai untuk",
     sound: {
-      heading: "Dengar tahap bunyi",
+      heading: (codes: string[]) =>
+        codes.length > 1 ? `Sekuat mana ${codes[0]} dan ${codes[1]}?` : `Sekuat mana ${codes[0]}?`,
       simulated: "Simulasi",
-      calibrate: "Tetapkan kelantangan",
-      calibrateHint:
-        "Mainkan ini dan laraskan kelantangan sehingga ia sekuat seseorang bercakap dengan anda di seberang meja. Bunyi lain dimainkan berbanding dengannya.",
+      hint: "Ketik satu bunyi. Bar lebih panjang, bunyi lebih kuat.",
       conversation: "Perbualan biasa",
       fridge: "Dengung peti sejuk",
-      stop: "Henti",
-      scaleLabel: (items: string) => `Skala bunyi: ${items}`,
-      note: "Satu bunyi seperti kipas untuk setiap hood, dimainkan pada angka bunyi yang diterbitkan bagi setiap model berbanding model lain, jadi jurang antara dua model adalah tepat pada mana-mana peranti walaupun kelantangan ditentukan oleh anda. Nada bunyi hood sebenar berbeza. Tahap harian ialah angka biasa (CDC). Fon kepala memberi hasil paling tepat; pada iPhone, matikan mod senyap.",
+      startHere: "Mula di sini: laraskan kelantangan seperti orang bercakap di seberang meja",
+      relative: (f: "twoThirds" | "half" | "third" | "quarter") =>
+        `kira-kira ${{ twoThirds: "dua pertiga", half: "separuh", third: "satu pertiga", quarter: "suku" }[f]} sekuat perbualan`,
+      tip: "Fon kepala paling tepat. Pada iPhone, matikan mod senyap.",
+      how: "Cara ia berfungsi",
+      note: "Setiap hood memainkan bunyi seperti kipas yang sama pada angka bunyi yang diterbitkan, jadi jurang antara dua model adalah tepat pada mana-mana peranti walaupun kelantangan ditentukan oleh anda. Nada bunyi hood sebenar berbeza. Tahap harian ialah angka biasa (CDC).",
     },
   },
   footer: {

@@ -54,8 +54,6 @@ export const en = {
       `See all ${models} VATTI kitchen hoods in ${kitchens.length} kitchens, from ${kitchens[0]} to ${kitchens.at(-1)}. Switch models and finishes, change the view and compare two side by side.`,
     eyebrow: "Kitchen Visualiser",
     h1: "See the hood in the kitchen before you choose it",
-    lede: "Every VATTI hood, rendered into the same kitchen. Pick a kitchen and a view, then switch models and compare two side by side.",
-    rangeLink: "Compare every hood's airflow, pressure and noise in the kitchen hood range",
     kitchen: "Kitchen",
     view: "View",
     model: "Hood",
@@ -83,19 +81,20 @@ export const en = {
       `The ${code} is not rendered in ${kitchen} yet, so this is the ${shown} kitchen.`,
     notRendered: "Not rendered yet",
     note: "These are AI-generated renders, made to show colour and proportion against the cabinets. Each product page has the model's exact dimensions.",
-    allModels: "Every hood in the visualiser",
     bestFor: "Best for",
     sound: {
-      heading: "Hear the noise level",
+      heading: (codes: string[]) =>
+        codes.length > 1 ? `How loud are the ${codes[0]} and ${codes[1]}?` : `How loud is the ${codes[0]}?`,
       simulated: "Simulated",
-      calibrate: "Set your volume",
-      calibrateHint:
-        "Play this and turn your volume until it sounds as loud as someone talking to you across a table. Everything else plays relative to it.",
+      hint: "Tap a sound. Longer bar, louder sound.",
       conversation: "Normal conversation",
       fridge: "Fridge hum",
-      stop: "Stop",
-      scaleLabel: (items: string) => `Noise scale: ${items}`,
-      note: "One fan-like sound for every hood, played at each model's published noise figure relative to the others, so the gap between two models is true on any device even though the volume is yours. Real hoods differ in tone. Everyday levels are typical figures (CDC). Headphones give the truest result; on an iPhone, turn off silent mode.",
+      startHere: "Start here: set your volume to table talk",
+      relative: (f: "twoThirds" | "half" | "third" | "quarter") =>
+        `about ${{ twoThirds: "two-thirds", half: "half", third: "a third", quarter: "a quarter" }[f]} as loud as conversation`,
+      tip: "Headphones sound truest. On an iPhone, turn off silent mode.",
+      how: "How this works",
+      note: "Every hood plays the same fan-like sound at its published noise figure, so the gap between two models is true on any device even though the volume is yours. Real hoods differ in tone. Everyday levels are typical figures (CDC).",
     },
   },
   footer: {
