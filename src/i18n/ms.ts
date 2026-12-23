@@ -44,13 +44,14 @@ export const ms: Dict = {
 
   visualiser: {
     metaTitle: "Design Dapur Moden: Cuba Setiap Hood Dapur VATTI",
-    metaDescription: (models: number, kitchens: string[]) =>
-      `Lihat ${models} hood dapur VATTI dalam ${kitchens.length} design dapur moden, dari ${kitchens[0]} hingga ${kitchens.at(-1)}. Tukar model dan warna, ubah sudut dan bandingkan dua.`,
+    metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
+      `Lihat ${hoods} hood dapur, ${hobs} dapur gas dan ${ovens} ketuhar kombi VATTI dalam ${kitchens.length} design dapur moden, dari ${kitchens[0]} hingga ${kitchens.at(-1)}. Tukar model dan warna, ubah sudut dan bandingkan dua.`,
     eyebrow: "Visualiser Dapur",
     h1: "Lihat hood dalam design dapur moden sebelum anda memilih",
     kitchen: "Dapur",
     view: "Sudut",
-    model: "Hood",
+    product: "Produk",
+    model: { "kitchen-hood-in-malaysia": "Hood", "cooker-hob-in-malaysia": "Dapur Gas", "combi-and-steam-oven-in-malaysia": "Ketuhar" } as Record<string, string>,
     finish: "Warna",
     compare: "Bandingkan",
     compareWith: "Bandingkan dengan",
@@ -60,8 +61,8 @@ export const ms: Dict = {
     exitFullscreen: "Keluar skrin penuh",
     share: "Kongsi",
     copied: "Pautan disalin",
-    prev: "Hood sebelumnya",
-    next: "Hood seterusnya",
+    prev: { "kitchen-hood-in-malaysia": "Hood sebelumnya", "cooker-hob-in-malaysia": "Dapur gas sebelumnya", "combi-and-steam-oven-in-malaysia": "Ketuhar sebelumnya" } as Record<string, string>,
+    next: { "kitchen-hood-in-malaysia": "Hood seterusnya", "cooker-hob-in-malaysia": "Dapur gas seterusnya", "combi-and-steam-oven-in-malaysia": "Ketuhar seterusnya" } as Record<string, string>,
     viewProduct: (code: string) => `Lihat ${code}`,
     checkFit: "Semak sama ada ia muat di dapur anda",
     whatsapp: (code: string) => `Tanya tentang ${code}`,

@@ -32,8 +32,11 @@ export const VISUALISER_EDITIONS: Editions = Object.fromEntries(LOCALES.map((l) 
 export function visualiserMetadata(locale: Locale): Metadata {
   const x = t(locale).visualiser;
   const data = getVisualiser(locale);
+  const count = (category: string) => data.models.filter((m) => m.category === category).length;
   const description = x.metaDescription(
-    data.models.length,
+    count("kitchen-hood-in-malaysia"),
+    count("cooker-hob-in-malaysia"),
+    count("combi-and-steam-oven-in-malaysia"),
     data.kitchens.map((k) => k.name)
   );
   const path = visualiserPath(locale);

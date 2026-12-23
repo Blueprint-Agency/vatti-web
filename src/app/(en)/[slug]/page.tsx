@@ -449,7 +449,7 @@ function ProductView({ product }: { product: Product }) {
                     with renders, so the link never lands on a different hood. */}
                 {preview && (
                   <Link
-                    href={`/kitchen-visualiser/?m=${preview.model}`}
+                    href={`/kitchen-visualiser/?v=${preview.angle}&m=${preview.model}`}
                     className="group mt-8 flex items-center gap-4 rounded-sm border border-line p-2 pr-4 transition-colors hover:border-teal"
                   >
                     <Image

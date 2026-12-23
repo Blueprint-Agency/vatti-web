@@ -396,6 +396,15 @@ check("visualiser kitchen or angle with no render", `
   UNION ALL
   SELECT 'angle', slug FROM visualiser_angle WHERE slug NOT IN (SELECT angle FROM visualiser_shot)`);
 
+// An angle shows one category (visualiser_angle.category): a hob render under
+// the front view would put a hob in the hood list, and the reverse.
+check("visualiser render under another category's angle", `
+  SELECT s.url, a.category FROM visualiser_shot s
+    JOIN product p ON p.slug = s.product_slug
+    JOIN product_category c ON c.id = p.category_id
+    JOIN visualiser_angle a ON a.slug = s.angle
+   WHERE c.slug <> a.category`);
+
 check("visualiser render not on the CDN", `
   SELECT url FROM visualiser_shot WHERE url NOT LIKE '${CDN}/%'`);
 

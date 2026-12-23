@@ -11,6 +11,11 @@ import { getFacets, getFitMetrics, getImages, type Facet } from "@/lib/queries/p
  * by variant_group, the V997's are product_colourway rows on one page. Both
  * become one model with several finishes here, so the page has one way to
  * offer a colour.
+ *
+ * Each angle shows one category (visualiser_angle.category): the front and side
+ * views are hoods in the whole kitchen, the hob view is the counter from above.
+ * A model carries its category, and the page lists only the models of the view
+ * on screen.
  */
 
 export type Shot = { url: string; width: number; height: number };
@@ -29,6 +34,8 @@ export type Model = {
   /** Lower-case model code, 'v929'. The ?m= share link. */
   id: string;
   code: string;
+  /** The English category slug, 'kitchen-hood-in-malaysia'. */
+  category: string;
   name: string;
   bestFor: string | null;
   /** First three facets, labels in the page's language. */
@@ -45,7 +52,7 @@ export type Model = {
 
 export type VisualiserData = {
   kitchens: { slug: string; name: string; lower: string; upper: string }[];
-  angles: { slug: string; name: string }[];
+  angles: { slug: string; name: string; category: string }[];
   models: Model[];
 };
 
@@ -55,6 +62,7 @@ type ShotRow = {
   variant_group: string | null;
   colour_variant: string | null;
   model_code: string;
+  category: string;
   name: string;
   best_for: string | null;
   finish: string | null;
@@ -75,19 +83,20 @@ export function getVisualiser(locale: Locale): VisualiserData {
        FROM visualiser_kitchen x ORDER BY x.position`,
     lang
   );
-  const angles = all<{ slug: string; name: string }>(
-    `SELECT x.slug, ${label("angle")} AS name FROM visualiser_angle x ORDER BY x.position`,
+  const angles = all<{ slug: string; name: string; category: string }>(
+    `SELECT x.slug, ${label("angle")} AS name, x.category FROM visualiser_angle x ORDER BY x.position`,
     lang
   );
 
   // Ordered by the catalogue's own sort, then by finish position, so the model
-  // strip reads in the same order as the hood category grid.
+  // strip reads in the same order as the category grids.
   const rows = all<ShotRow>(
     `SELECT p.id AS product_id, s.product_slug, p.variant_group, p.colour_variant, p.model_code,
-            coalesce(pi.name, p.name) AS name, coalesce(pi.best_for, p.best_for) AS best_for,
+            c2.slug AS category, coalesce(pi.name, p.name) AS name, coalesce(pi.best_for, p.best_for) AS best_for,
             s.finish, s.kitchen, s.angle, s.url, s.width, s.height
        FROM visualiser_shot s
        JOIN product p ON p.slug = s.product_slug AND p.is_published = 1
+       JOIN product_category c2 ON c2.id = p.category_id
        LEFT JOIN product_i18n pi ON pi.product_id = p.id AND pi.lang = ?
        LEFT JOIN product_colourway c ON c.product_id = p.id AND c.name = s.finish
       ORDER BY p.sort_order, coalesce(c.position, 0)`,
@@ -105,6 +114,7 @@ export function getVisualiser(locale: Locale): VisualiserData {
       model = {
         id,
         code: r.model_code,
+        category: r.category,
         // A variant-group product carries its colour in its name; the model
         // does not have one colour, so it does not get one in its name.
         name: r.variant_group ? r.name.replace(/\s*[(（][^)）]*[)）]\s*$/, "") : r.name,
@@ -132,15 +142,15 @@ export function getVisualiser(locale: Locale): VisualiserData {
 }
 
 /**
- * The link from a product page into the visualiser: the model to open on, and
- * its first render (first kitchen, first angle) as the link's picture. Nothing
- * for a product with no renders.
+ * The link from a product page into the visualiser: the model and view to open
+ * on, and its first render (first kitchen, first angle) as the link's picture.
+ * Nothing for a product with no renders.
  */
 export function visualiserPreview(
   productSlug: string
-): { model: string; url: string; width: number; height: number } | undefined {
-  return all<{ model: string; url: string; width: number; height: number }>(
-    `SELECT lower(p.model_code) AS model, s.url, s.width, s.height
+): { model: string; angle: string; url: string; width: number; height: number } | undefined {
+  return all<{ model: string; angle: string; url: string; width: number; height: number }>(
+    `SELECT lower(p.model_code) AS model, s.angle, s.url, s.width, s.height
        FROM visualiser_shot s
        JOIN product p ON p.slug = s.product_slug AND p.is_published = 1
        JOIN visualiser_kitchen k ON k.slug = s.kitchen

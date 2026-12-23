@@ -50,13 +50,16 @@ export const en = {
   /** /kitchen-visualiser/. Kitchen and angle names are data (visualiser_label). */
   visualiser: {
     metaTitle: "Kitchen Visualiser | Try VATTI Hoods in a Modern Kitchen",
-    metaDescription: (models: number, kitchens: string[]) =>
-      `See all ${models} VATTI kitchen hoods in ${kitchens.length} kitchens, from ${kitchens[0]} to ${kitchens.at(-1)}. Switch models and finishes, change the view and compare two side by side.`,
+    metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
+      `See ${hoods} VATTI kitchen hoods, ${hobs} cooker hobs and ${ovens} combi ovens in ${kitchens.length} kitchens, from ${kitchens[0]} to ${kitchens.at(-1)}. Switch models and finishes, change the view and compare two side by side.`,
     eyebrow: "Kitchen Visualiser",
     h1: "See the hood in the kitchen before you choose it",
     kitchen: "Kitchen",
     view: "View",
-    model: "Hood",
+    /** The product picker, which chooses the category the views and model list show. */
+    product: "Product",
+    /** The model list's name, by the category of the view on screen. */
+    model: { "kitchen-hood-in-malaysia": "Hood", "cooker-hob-in-malaysia": "Hob", "combi-and-steam-oven-in-malaysia": "Oven" } as Record<string, string>,
     finish: "Finish",
     compare: "Compare",
     compareWith: "Compare with",
@@ -66,8 +69,8 @@ export const en = {
     exitFullscreen: "Exit full screen",
     share: "Share",
     copied: "Link copied",
-    prev: "Previous hood",
-    next: "Next hood",
+    prev: { "kitchen-hood-in-malaysia": "Previous hood", "cooker-hob-in-malaysia": "Previous hob", "combi-and-steam-oven-in-malaysia": "Previous oven" } as Record<string, string>,
+    next: { "kitchen-hood-in-malaysia": "Next hood", "cooker-hob-in-malaysia": "Next hob", "combi-and-steam-oven-in-malaysia": "Next oven" } as Record<string, string>,
     viewProduct: (code: string) => `See the ${code}`,
     checkFit: "Check it fits your kitchen",
     whatsapp: (code: string) => `Ask about the ${code}`,

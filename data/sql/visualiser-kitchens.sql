@@ -18,9 +18,23 @@ INSERT INTO visualiser_kitchen (slug, position, swatch_lower, swatch_upper) VALU
   ('light-oak',   3, '#c09c7a', '#ebe3db'),
   ('dark-walnut', 4, '#654f41', '#b5a69a');
 
-INSERT INTO visualiser_angle (slug, position) VALUES
-  ('front', 1),
-  ('side',  2);
+-- The hob view (owner, 2026-12-23): a raised three-quarter view looking down
+-- at the counter, no hood or wall units in frame, the drawer fronts below the
+-- counter edge carrying the kitchen's colour. See scripts/visualiser-hob.mjs.
+--
+-- The oven views (owner, 2026-12-23): the tall oven column straight on, from a
+-- step to the right, and straight on with the door down and a roast inside.
+-- The column is the one the front views show: a plinth, one tall door below
+-- the oven, the oven's bottom edge level with the worktop, one tall door above.
+-- The M626 microwave is left out (a 39 cm unit needs another column). See
+-- scripts/visualiser-oven.mjs.
+INSERT INTO visualiser_angle (slug, position, category) VALUES
+  ('front',     1, 'kitchen-hood-in-malaysia'),
+  ('side',      2, 'kitchen-hood-in-malaysia'),
+  ('hob',       3, 'cooker-hob-in-malaysia'),
+  ('oven',      4, 'combi-and-steam-oven-in-malaysia'),
+  ('oven-side', 5, 'combi-and-steam-oven-in-malaysia'),
+  ('oven-open', 6, 'combi-and-steam-oven-in-malaysia');
 
 INSERT INTO visualiser_label (kind, slug, lang, name) VALUES
   ('kitchen', 'modern-grey', 'en-MY', 'Modern Grey'),
@@ -40,4 +54,16 @@ INSERT INTO visualiser_label (kind, slug, lang, name) VALUES
   ('angle',   'front',       'zh-MY', '正面'),
   ('angle',   'side',        'en-MY', 'Side'),
   ('angle',   'side',        'ms-MY', 'Sisi'),
-  ('angle',   'side',        'zh-MY', '侧面');
+  ('angle',   'side',        'zh-MY', '侧面'),
+  ('angle',   'hob',         'en-MY', 'Hob'),
+  ('angle',   'hob',         'ms-MY', 'Dapur Gas'),
+  ('angle',   'hob',         'zh-MY', '灶具'),
+  ('angle',   'oven',        'en-MY', 'Front'),
+  ('angle',   'oven',        'ms-MY', 'Hadapan'),
+  ('angle',   'oven',        'zh-MY', '正面'),
+  ('angle',   'oven-side',   'en-MY', 'Side'),
+  ('angle',   'oven-side',   'ms-MY', 'Sisi'),
+  ('angle',   'oven-side',   'zh-MY', '侧面'),
+  ('angle',   'oven-open',   'en-MY', 'Door open'),
+  ('angle',   'oven-open',   'ms-MY', 'Pintu terbuka'),
+  ('angle',   'oven-open',   'zh-MY', '开门');

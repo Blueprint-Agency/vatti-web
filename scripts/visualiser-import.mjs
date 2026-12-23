@@ -35,7 +35,13 @@
 //
 // Output is WebP at the source's own size: the image optimizer resizes per
 // device, and the fullscreen view on a 27-inch display is the one place every
-// pixel shows. Keys are new under 2026/12/kitchen-visualiser/, per CLAUDE.md
+// pixel shows.
+//
+// The hob view is one folder for all four kitchens: an empty counter, its drawer
+// variants and one render per hob, combined by scripts/visualiser-hob.mjs into
+// every kitchen. Its keys are <kitchen>-hob-<model>.webp. The oven views are one
+// folder too, built the same way by scripts/visualiser-oven.mjs, keyed
+// <kitchen>-<angle>-<model>.webp. Keys are new under 2026/12/kitchen-visualiser/, per CLAUDE.md
 // § Images. Re-encoding is skipped when the output exists; the SQL is always
 // rewritten whole from what the folder holds, like the other importers.
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
@@ -47,6 +53,8 @@ import sharp from "sharp";
 
 import { CDN } from "./cdn.mjs";
 import { lockRoom } from "./visualiser-align.mjs";
+import { hobRooms, patchHob } from "./visualiser-hob.mjs";
+import { ovenOpening, ovenRooms, patchOven } from "./visualiser-oven.mjs";
 import { lockSide } from "./visualiser-side.mjs";
 import { applyFixes, readAligned, readFixes, rgb } from "./visualiser-fix.mjs";
 
@@ -64,6 +72,31 @@ const FOLDERS = {
   "Side view Beige": { kitchen: "warm-beige", angle: "side", noise: ["side", "view", "beige"] },
   "Side view Brown": { kitchen: "light-oak", angle: "side", noise: ["side", "view", "brown"] },
   "Side view Walnut": { kitchen: "dark-walnut", angle: "side", noise: ["side", "view", "walnut"] },
+  // Every kitchen from one folder: `rooms` names each kitchen's empty counter,
+  // the master (the room every hob was rendered into) first.
+  "Hob view": {
+    angle: "hob",
+    noise: ["hob"],
+    rooms: { "modern-grey": "room.png", "warm-beige": "room beige.png", "light-oak": "room brown.png", "dark-walnut": "room walnut.png" },
+  },
+  // Three views from one folder. Each closed view's rooms are "room <word>"
+  // plus the kitchen's word, and have the `master` oven built in; every other
+  // oven is "<code> <word>.png". The open view is "<code> open.png", built on
+  // the front rooms. `box` is where the oven and its door can be, as fractions
+  // of the frame; `doors` is the row of each open door's front edge (its
+  // handle on the VA06), read off the render.
+  "Oven view": {
+    oven: {
+      master: "va06",
+      kitchens: { "modern-grey": "", "warm-beige": " beige", "light-oak": " brown", "dark-walnut": " walnut" },
+      views: {
+        oven: { word: "front", box: { x0: 0.3, x1: 0.7, y0: 0.1, y1: 0.8 } },
+        "oven-side": { word: "side", box: { x0: 0.06, x1: 0.45, y0: 0.12, y1: 0.75 } },
+      },
+      open: { angle: "oven-open", on: "oven" },
+      doors: { "va06 open.png": 1106, "va05 open.png": 1034 },
+    },
+  },
 };
 
 // "<folder>/<file>" -> the model code the picture actually shows.
@@ -96,6 +129,16 @@ const products = db
        FROM product WHERE is_published = 1`
   )
   .all();
+// Published width in mm, which the hob view sizes each hob to.
+const widths = new Map(
+  db
+    .prepare(
+      `SELECT p.slug, d.min_mm FROM product_dimension d JOIN product p ON p.id = d.product_id
+        WHERE d.metric = 'width' AND d.min_mm IS NOT NULL`
+    )
+    .all()
+    .map((r) => [r.slug, r.min_mm])
+);
 const colourways = db
   .prepare(
     `SELECT p.slug, c.name FROM product_colourway c JOIN product p ON p.id = c.product_id
@@ -138,6 +181,14 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
   const dir = join(src, folder);
   if (!existsSync(dir)) {
     console.warn(`(no "${folder}" in this delivery)`);
+    continue;
+  }
+  if (where.rooms) {
+    await importHobView(dir, folder, where);
+    continue;
+  }
+  if (where.oven) {
+    await importOvenViews(dir, folder, where.oven);
     continue;
   }
   for (const file of readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)).sort()) {
@@ -186,6 +237,86 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
     }
     const { width, height } = await sharp(out).metadata();
     rows.push({ ...r, kitchen: where.kitchen, angle: where.angle, url: `${CDN}/${key}`, width, height });
+  }
+}
+
+// One render per hob file, carried into every kitchen in `where.rooms`.
+async function importHobView(dir, folder, where) {
+  const roomFiles = new Set(Object.values(where.rooms));
+  let made; // the rooms, loaded only if some picture needs making
+  for (const file of readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f) && !roomFiles.has(f)).sort()) {
+    const words = file.replace(/\.[^.]+$/, "").toLowerCase().split(/\s+/).filter(Boolean);
+    const code = MISNAMED[`${folder}/${file}`] ?? words.shift();
+    const colour = words.filter((w) => !where.noise.includes(w)).join(" ");
+    const r = resolve(code, colour);
+    if (r.skip) {
+      skipped.push(`${folder}/${file}: ${r.skip}`);
+      continue;
+    }
+    const widthMm = widths.get(r.slug);
+    if (!widthMm) throw new Error(`${folder}/${file}: ${r.slug} has no published width, which the hob view sizes it by`);
+    let hob;
+    for (const kitchen of Object.keys(where.rooms)) {
+      const key = `${KEY_DIR}/${[kitchen, where.angle, code, colour && slugify(colour)].filter(Boolean).join("-")}.webp`;
+      const out = join(root, "old-media", key);
+      if (!existsSync(out)) {
+        made ??= await hobRooms(dir, where.rooms);
+        hob ??= await rgb(join(dir, file));
+        const { data, note } = await patchHob({ master: made.master, hob, target: made.rooms[kitchen], widthMm });
+        mkdirSync(dirname(out), { recursive: true });
+        await sharp(data, { raw: { width: hob.W, height: hob.H, channels: 3 } }).webp({ quality: 82, effort: 5 }).toFile(out);
+        console.log(`wrote ${key} (${note})`);
+      }
+      const { width, height } = await sharp(out).metadata();
+      rows.push({ ...r, kitchen, angle: where.angle, url: `${CDN}/${key}`, width, height });
+    }
+  }
+}
+
+// Every oven in every kitchen at every oven view: see scripts/visualiser-oven.mjs.
+async function importOvenViews(dir, folder, cfg) {
+  const files = readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f) && !f.startsWith("room "));
+  const ofWord = (word) =>
+    files.map((f) => f.match(new RegExp(`^(\\S+) ${word}\\.png$`, "i"))).filter(Boolean).map((m) => ({ file: m[0], code: m[1].toLowerCase() }));
+  const loaded = {}; // view word -> { master, rooms, opening }, loaded only if some picture needs making
+  const load = async (angle) => {
+    const { word, box } = cfg.views[angle];
+    if (loaded[word]) return loaded[word];
+    const { master, rooms } = await ovenRooms(dir, Object.fromEntries(Object.entries(cfg.kitchens).map(([k, w]) => [k, `room ${word}${w}.png`])));
+    const [other] = ofWord(word);
+    if (!other) throw new Error(`${folder}: no oven but the master at the ${word} view, so no way to find its opening`);
+    const opening = await ovenOpening(master, await rgb(join(dir, other.file)), box);
+    return (loaded[word] = { master, rooms, opening, box });
+  };
+  const jobs = [];
+  for (const angle of Object.keys(cfg.views)) {
+    const word = cfg.views[angle].word;
+    jobs.push({ angle, code: cfg.master, file: null, on: angle });
+    for (const o of ofWord(word)) jobs.push({ angle, code: o.code, file: o.file, on: angle });
+  }
+  for (const o of ofWord("open")) jobs.push({ angle: cfg.open.angle, code: o.code, file: o.file, on: cfg.open.on, doorTo: cfg.doors[o.file] });
+  for (const job of jobs) {
+    const r = resolve(job.code, "");
+    if (r.skip) {
+      skipped.push(`${folder}/${job.file ?? `room ${cfg.views[job.on].word}.png`}: ${r.skip}`);
+      continue;
+    }
+    if (job.doorTo === undefined && job.angle === cfg.open.angle) throw new Error(`${folder}/${job.file}: no door edge under "doors" in visualiser-import.mjs`);
+    let product;
+    for (const kitchen of Object.keys(cfg.kitchens)) {
+      const key = `${KEY_DIR}/${kitchen}-${job.angle}-${job.code}.webp`;
+      const out = join(root, "old-media", key);
+      if (!existsSync(out)) {
+        const view = await load(job.on);
+        product ??= job.file ? await rgb(join(dir, job.file)) : view.master;
+        const { data, note } = await patchOven({ ...view, product, target: view.rooms[kitchen], doorTo: job.doorTo ?? null });
+        mkdirSync(dirname(out), { recursive: true });
+        await sharp(data, { raw: { width: view.master.W, height: view.master.H, channels: 3 } }).webp({ quality: 82, effort: 5 }).toFile(out);
+        console.log(`wrote ${key} (${note})`);
+      }
+      const { width, height } = await sharp(out).metadata();
+      rows.push({ ...r, kitchen, angle: job.angle, url: `${CDN}/${key}`, width, height });
+    }
   }
 }
 

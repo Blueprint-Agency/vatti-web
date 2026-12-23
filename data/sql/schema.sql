@@ -790,9 +790,15 @@ CREATE TABLE visualiser_kitchen (
   swatch_upper TEXT NOT NULL
 );
 
+-- An angle shows one kind of appliance: the front and side views are the hood
+-- in the whole kitchen, the hob view looks down at the counter and shows no
+-- hood. So an angle belongs to a category, the visualiser's model list is that
+-- category's models, and db:check fails on a render filed under another
+-- category's angle.
 CREATE TABLE visualiser_angle (
-  slug     TEXT PRIMARY KEY,          -- 'front', 'side'; in the ?v= link
-  position INTEGER NOT NULL UNIQUE
+  slug     TEXT PRIMARY KEY,          -- 'front', 'side', 'hob'; in the ?v= link
+  position INTEGER NOT NULL UNIQUE,
+  category TEXT NOT NULL REFERENCES product_category(slug)
 );
 
 -- Names per edition. A kitchen or angle missing a row in an edition fails

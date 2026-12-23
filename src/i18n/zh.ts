@@ -44,13 +44,14 @@ export const zh: Dict = {
 
   visualiser: {
     metaTitle: "抽油烟机效果图：在现代厨房中预览每款 VATTI 华帝油烟机",
-    metaDescription: (models: number, kitchens: string[]) =>
-      `在${kitchens.join("、")}厨房效果图中查看全部 ${models} 款 VATTI 抽油烟机，看清烟机与橱柜颜色是否搭配。切换型号和颜色、改变视角、并排比较两款，再通过 WhatsApp 咨询我们。`,
+    metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
+      `在${kitchens.join("、")}厨房效果图中查看 ${hoods} 款 VATTI 抽油烟机、${hobs} 款灶具和 ${ovens} 款蒸烤箱，看清烟机、灶具、烤箱与橱柜颜色是否搭配。切换型号和颜色、改变视角、并排比较两款，再通过 WhatsApp 咨询我们。`,
     eyebrow: "厨房效果图",
     h1: "选购之前，先在厨房效果图里看看抽油烟机",
     kitchen: "厨房",
     view: "视角",
-    model: "烟机",
+    product: "产品",
+    model: { "kitchen-hood-in-malaysia": "烟机", "cooker-hob-in-malaysia": "灶具", "combi-and-steam-oven-in-malaysia": "蒸烤箱" } as Record<string, string>,
     finish: "颜色",
     compare: "比较",
     compareWith: "比较对象",
@@ -60,8 +61,8 @@ export const zh: Dict = {
     exitFullscreen: "退出全屏",
     share: "分享",
     copied: "链接已复制",
-    prev: "上一款",
-    next: "下一款",
+    prev: { "kitchen-hood-in-malaysia": "上一款", "cooker-hob-in-malaysia": "上一款", "combi-and-steam-oven-in-malaysia": "上一款" } as Record<string, string>,
+    next: { "kitchen-hood-in-malaysia": "下一款", "cooker-hob-in-malaysia": "下一款", "combi-and-steam-oven-in-malaysia": "下一款" } as Record<string, string>,
     viewProduct: (code: string) => `查看 ${code}`,
     checkFit: "看看是否适合您的厨房",
     whatsapp: (code: string) => `咨询 ${code}`,

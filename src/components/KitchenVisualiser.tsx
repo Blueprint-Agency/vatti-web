@@ -12,10 +12,17 @@ import { CtaBar } from "./CtaBar";
 import { NoiseCheck } from "./NoiseCheck";
 
 /**
- * One kitchen, every hood. The renders are the same scene with only the hood
- * changed, pixel for pixel, which is what makes two things here work: the
- * crossfade reads as the hood changing rather than the page reloading, and the
+ * One kitchen, every hood, from above every hob, and at the oven column every
+ * combi oven. The renders are the same scene with only the appliance changed,
+ * pixel for pixel, which is what makes two things here work: the crossfade
+ * reads as the appliance changing rather than the page reloading, and the
  * compare divider can lay one render over another with no seam.
+ *
+ * Each view shows one category (the front and side views hoods, the hob view
+ * hobs, the three oven views ovens). The product picker chooses the category,
+ * and the views and the model list are that category's. Changing it brings
+ * its list, opened on the model last chosen there; the kitchen stays. Compare
+ * and the arrows stay within the list.
  *
  * Selection lives in the URL (?k=&v=&m=&f=&c=), so a dealer can send the exact
  * view to a customer, the WhatsApp message carries it to the sales team, and a
@@ -57,8 +64,12 @@ export function KitchenVisualiser({
   };
   const [state, setState] = useState<State>(initial);
   const [notice, setNotice] = useState("");
+  /** Category -> the model and finish last on screen there, for coming back. */
+  const last = useRef<Record<string, { model: string; finish: string }>>({});
+  const categoryOf = (angle: string) => angles.find((a) => a.slug === angle)?.category;
 
   const model = models.find((m) => m.id === state.model) ?? models[0];
+  const rail = models.filter((m) => m.category === model.category);
   const finish = model.finishes.find((f) => f.id === state.finish) ?? model.finishes[0];
   const key = `${state.kitchen}/${state.angle}`;
   const shot = finish.shots[key] ?? Object.values(finish.shots)[0];
@@ -76,6 +87,25 @@ export function KitchenVisualiser({
     (next: Partial<State>) => {
       setState((prev) => {
         const s = { ...prev, ...next };
+        // A view of another category brings that category's model: the one
+        // last chosen there, else its first with a render in this kitchen.
+        // (A link naming both a view and a model keeps the model instead, and
+        // the view falls back below.)
+        const want = categoryOf(s.angle);
+        const was = models.find((mm) => mm.id === prev.model);
+        if (next.angle && !next.model && was && want && was.category !== want) {
+          last.current[was.category] = { model: prev.model, finish: prev.finish };
+          const back = last.current[want];
+          const there = models.filter((mm) => mm.category === want);
+          const pickM =
+            there.find((mm) => mm.id === back?.model) ??
+            there.find((mm) => firstFinishWith(mm, `${s.kitchen}/${s.angle}`)) ??
+            there[0];
+          if (pickM) {
+            s.model = pickM.id;
+            s.finish = back?.model === pickM.id ? back.finish : pickM.finishes[0].id;
+          }
+        }
         const m = models.find((mm) => mm.id === s.model) ?? models[0];
         const f = m.finishes.find((ff) => ff.id === s.finish) ?? m.finishes[0];
         s.finish = f.id;
@@ -83,7 +113,9 @@ export function KitchenVisualiser({
         if (!f.shots[`${s.kitchen}/${s.angle}`]) {
           const sameKitchen = angles.find((a) => f.shots[`${s.kitchen}/${a.slug}`]);
           if (sameKitchen) {
-            msg = x.fallbackAngle(m.code, angleName(s.angle), sameKitchen.name);
+            // "No front view yet" is for a hood missing one; a hob never has
+            // one, so a link pairing it with a hood view just moves.
+            if (categoryOf(s.angle) === m.category) msg = x.fallbackAngle(m.code, angleName(s.angle), sameKitchen.name);
             s.angle = sameKitchen.slug;
           } else {
             const [k, a] = Object.keys(f.shots)[0].split("/");
@@ -92,7 +124,7 @@ export function KitchenVisualiser({
             s.angle = a;
           }
         }
-        if (s.compare === s.model) s.compare = null;
+        if (s.compare === s.model || models.find((mm) => mm.id === s.compare)?.category !== m.category) s.compare = null;
         setNotice(msg);
         return s;
       });
@@ -160,8 +192,8 @@ export function KitchenVisualiser({
   }
 
   const step = (dir: 1 | -1) => {
-    const i = models.findIndex((m) => m.id === model.id);
-    const next = models[(i + dir + models.length) % models.length];
+    const i = rail.findIndex((m) => m.id === model.id);
+    const next = rail[(i + dir + rail.length) % rail.length];
     go({ model: next.id, finish: next.finishes[0].id });
   };
 
@@ -180,11 +212,23 @@ export function KitchenVisualiser({
   const whatsappHref = whatsappLink(x.whatsappMessage(model.code, finish.label, kitchenName(state.kitchen), shareUrl));
   const pick = (m: Model) => go({ model: m.id, finish: m.finishes[0].id });
 
-  const views = angles.map((a) => ({ a, has: Boolean(finish.shots[`${state.kitchen}/${a.slug}`]) }));
+  // The product picker chooses a category; the views are that category's own,
+  // each needing this model's render in this kitchen. A category is offered
+  // where any of its models has a render in this kitchen, and opens on its
+  // first view that has one.
+  const views = angles
+    .filter((a) => a.category === model.category)
+    .map((a) => ({ a, has: Boolean(finish.shots[`${state.kitchen}/${a.slug}`]) }));
+  const products = [...new Set(angles.map((a) => a.category))].map((c) => {
+    const there = angles.filter((a) => a.category === c);
+    const open = there.find((a) => models.some((m) => m.category === c && firstFinishWith(m, `${state.kitchen}/${a.slug}`)));
+    return { category: c, angle: open?.slug ?? there[0].slug, has: Boolean(open) };
+  });
+  const listName = x.model[model.category];
 
   return (
     <div>
-      {/* Two layouts from one DOM. Phone: the hood strip sits directly under
+      {/* Two layouts from one DOM. Phone: the model strip sits directly under
           the picture, so a thumb never leaves the result to change it. From
           lg: the hood list is a rail beside the picture and scrolls on its
           own; the picture never moves. Either way, choosing a hood and seeing
@@ -248,18 +292,18 @@ export function KitchenVisualiser({
 
             {!other && (
               <>
-                <StageButton side="left" label={x.prev} onClick={() => step(-1)}>
+                <StageButton side="left" label={x.prev[model.category]} onClick={() => step(-1)}>
                   ‹
                 </StageButton>
-                <StageButton side="right" label={x.next} onClick={() => step(1)}>
+                <StageButton side="right" label={x.next[model.category]} onClick={() => step(1)}>
                   ›
                 </StageButton>
               </>
             )}
 
             {/* The view, on the picture on a phone, where a row of its own
-                would push the hood strip away from the picture. */}
-            {!other && !full && (
+                would push the model strip away from the picture. */}
+            {!other && !full && views.length > 1 && (
               <div role="group" aria-label={x.view} className="glass absolute right-2 top-2 flex rounded-sm p-0.5 lg:hidden">
                 {views.map(({ a, has }) => (
                   <button
@@ -303,13 +347,13 @@ export function KitchenVisualiser({
             </div>
           </div>
 
-          {/* ---- hood strip, phone: straight under the picture ---- */}
+          {/* ---- model strip, phone: straight under the picture ---- */}
           <fieldset className="-mx-5 min-w-0 border-b border-line bg-surface sm:mx-0 lg:hidden">
-            <legend className="sr-only">{x.model}</legend>
+            <legend className="sr-only">{listName}</legend>
             {/* min-w-0 on the fieldset: it defaults to min-width: min-content,
                 which lets the scrolling strip widen the whole page. */}
             <ul className="flex snap-x gap-2 overflow-x-auto px-5 py-2.5 sm:px-3">
-              {models.map((m) => (
+              {rail.map((m) => (
                 <li key={m.id} className="w-20 shrink-0 snap-start">
                   <ModelTile
                     model={m}
@@ -327,7 +371,7 @@ export function KitchenVisualiser({
             {notice}
           </p>
 
-          {/* ---- the chosen hood, phone ---- */}
+          {/* ---- the chosen model, phone ---- */}
           <div className="lg:hidden">
             <h2 className="text-xl font-semibold leading-tight tracking-[-0.02em]">{model.name}</h2>
             {model.facets.length > 0 && (
@@ -335,7 +379,7 @@ export function KitchenVisualiser({
                 {model.facets.map((f, i) => (
                   <span key={f.facet}>
                     {i > 0 && " · "}
-                    <span className="font-semibold text-teal">{fmt(f.value)}</span> {f.unit}
+                    <span className="font-semibold text-teal">{fmt(f.value)}</span> {unitOf(f)}
                   </span>
                 ))}
               </p>
@@ -360,6 +404,20 @@ export function KitchenVisualiser({
 
           {/* ---- kitchen, view, finish, compare, share ---- */}
           <div className="mt-6 flex flex-wrap items-end gap-x-6 gap-y-5 lg:mt-0">
+            <Group label={x.product}>
+              {products.map((p) => (
+                <Chip
+                  key={p.category}
+                  active={model.category === p.category}
+                  disabled={!p.has}
+                  title={p.has ? undefined : x.notRendered}
+                  onClick={() => model.category !== p.category && go({ angle: p.angle })}
+                >
+                  {x.model[p.category]}
+                </Chip>
+              ))}
+            </Group>
+
             <Group label={x.kitchen}>
               {kitchens.map((k) => {
                 const has = Object.keys(finish.shots).some((s) => s.startsWith(`${k.slug}/`));
@@ -386,7 +444,7 @@ export function KitchenVisualiser({
               })}
             </Group>
 
-            <div className="hidden lg:block">
+            <div className={views.length > 1 ? "hidden lg:block" : "hidden"}>
               <Group label={x.view}>
                 {views.map(({ a, has }) => (
                   <Chip
@@ -429,7 +487,7 @@ export function KitchenVisualiser({
                   className="min-h-11 rounded-sm border border-line-strong bg-surface px-3 text-sm text-ink"
                 >
                   <option value="">—</option>
-                  {models
+                  {rail
                     .filter((m) => m.id !== model.id)
                     .map((m) => (
                       <option key={m.id} value={m.id} disabled={!firstFinishWith(m, key)}>
@@ -459,26 +517,26 @@ export function KitchenVisualiser({
           </div>
         </div>
 
-        {/* ---- hood rail, desktop ---- */}
+        {/* ---- model rail, desktop ---- */}
         {/* The rail takes the left column's height and scrolls inside it: the
             absolute inner box keeps a 13-row list from stretching the row. */}
         <aside className="relative hidden lg:block">
           <div className="absolute inset-0 flex flex-col rounded-sm border border-line bg-surface">
-            <div role="group" aria-label={x.model} className="flex min-h-0 flex-1 flex-col">
+            <div role="group" aria-label={listName} className="flex min-h-0 flex-1 flex-col">
               <p
                 aria-hidden
                 className="flex items-baseline justify-between border-b border-line px-4 pb-2.5 pt-3.5 text-[0.9375rem] font-semibold"
               >
-                {x.model}
+                {listName}
                 <span className="text-xs font-normal text-ink-muted">
-                  {models[0].facets
+                  {rail[0].facets
                     .filter((f) => RAIL_FACETS.includes(f.facet))
                     .map((f) => f.label)
                     .join(" · ")}
                 </span>
               </p>
               <ul className="min-h-0 flex-1 [scrollbar-color:var(--color-line-strong)_transparent] [scrollbar-width:thin] space-y-0.5 overflow-y-auto overscroll-contain p-1.5">
-                {models.map((m) => {
+                {rail.map((m) => {
                   const active = m.id === model.id;
                   return (
                     <li key={m.id}>
@@ -506,7 +564,7 @@ export function KitchenVisualiser({
                             .filter((f) => RAIL_FACETS.includes(f.facet))
                             .map((f) => (
                               <span key={f.facet} className="block">
-                                {fmt(f.value)} {f.unit}
+                                {fmt(f.value)} {unitOf(f)}
                               </span>
                             ))}
                         </span>
@@ -583,8 +641,13 @@ export function KitchenVisualiser({
   );
 }
 
-/** The facets a rail row has room for. */
-const RAIL_FACETS = ["airflow", "noise"];
+/** The facets a rail row has room for: a hood's, a hob's or an oven's. */
+const RAIL_FACETS = ["airflow", "noise", "power", "burners", "capacity", "functions"];
+
+/** A count has no unit; where the facet's name is not printed beside it, say what it counts. */
+function unitOf(f: { unit: string; label: string }): string {
+  return f.unit || f.label.toLowerCase();
+}
 
 function fmt(v: number): string {
   return Number.isInteger(v) ? v.toLocaleString("en-MY") : String(v);
