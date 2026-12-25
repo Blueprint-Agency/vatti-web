@@ -53,7 +53,7 @@ export const en = {
     metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
       `See ${hoods} VATTI kitchen hoods, ${hobs} cooker hobs and ${ovens} combi ovens in ${kitchens.length} kitchens, from ${kitchens[0]} to ${kitchens.at(-1)}. Switch models and finishes, change the view and compare two side by side.`,
     eyebrow: "Kitchen Visualiser",
-    h1: "See the hood in the kitchen before you choose it",
+    h1: "See the hood, hob and oven in the kitchen before you choose",
     kitchen: "Kitchen",
     view: "View",
     /** The product picker, which chooses the category the views and model list show. */

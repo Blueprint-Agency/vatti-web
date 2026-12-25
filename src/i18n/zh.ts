@@ -47,7 +47,7 @@ export const zh: Dict = {
     metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
       `在${kitchens.join("、")}厨房效果图中查看 ${hoods} 款 VATTI 抽油烟机、${hobs} 款灶具和 ${ovens} 款蒸烤箱，看清烟机、灶具、烤箱与橱柜颜色是否搭配。切换型号和颜色、改变视角、并排比较两款，再通过 WhatsApp 咨询我们。`,
     eyebrow: "厨房效果图",
-    h1: "选购之前，先在厨房效果图里看看抽油烟机",
+    h1: "选购之前，先在厨房效果图里看看抽油烟机、灶具和蒸烤箱",
     kitchen: "厨房",
     view: "视角",
     product: "产品",
