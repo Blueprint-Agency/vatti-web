@@ -31,8 +31,12 @@ INSERT INTO visualiser_kitchen (slug, position, swatch_lower, swatch_upper) VALU
 -- Their rooms differ from the shared layout of the first four, so the hoods are
 -- not rendered again but carried, pixel for pixel, from the Modern Grey renders
 -- by scripts/visualiser-transplant.mjs; every hood keeps the shape it has
--- elsewhere. The hob and oven views reuse the master counter and oven column,
--- so their rooms are edits of the master's with only the finishes changed.
+-- elsewhere. The hob and oven views are L-shaped too (2026-12-25): their rooms
+-- are edits of the master's that keep its counter and oven column where they
+-- were and turn the run into the L's return, so each hob and oven is laid in as
+-- in the other kitchens. The sage oven rooms are that layout flipped, the oven
+-- column at the run's far end; the oven is carried in unmirrored, so its display
+-- and lettering read the right way (mirrorOven in scripts/visualiser-oven.mjs).
 --
 -- Swatches are sampled from the V929 front render as for the others and lifted
 -- to how they read: the sage's raw pixel (#7e7761) shows as khaki in a chip,

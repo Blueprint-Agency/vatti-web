@@ -1,5 +1,5 @@
 // The kitchen visualiser's oven views: the tall oven column, three cameras,
-// every combi oven, all four kitchens. Called by scripts/visualiser-import.mjs
+// every combi oven, every kitchen. Called by scripts/visualiser-import.mjs
 // for the "Oven view" folder.
 //
 // The delivery folder holds Higgsfield renders (GPT Image 2.6, 2k, 16:9). Each
@@ -14,6 +14,11 @@
 //   Oven view/va05 front.png          the master with only the oven replaced
 //   Oven view/va06 open.png           a front render with only the door opened
 //   Oven view/va05 open.png             (VA05's from its own front render)
+//
+// The L kitchens' rooms ("room front sage.png" and the rest) keep the master's
+// column where it is and change what is around it. A left-L kitchen's column is
+// at the other end of its run, so its rooms are stored flipped and the oven is
+// carried across by mirrorOven, below.
 //
 // The open view has no rooms of its own: it is the straight-on view with the
 // door down, so it is built on the front rooms, and closing and opening the door
@@ -204,5 +209,90 @@ export async function patchOven({ master, product, target, opening, box, doorTo 
     }
   }
   const note = `tone shift ${shift.map((v) => v.toFixed(1)).join("/")}`;
-  return { data: out, note };
+  return { data: out, note, alpha };
+}
+
+/** The room flipped left to right, as an image like `rgb` returns. */
+export function flop(img) {
+  const { W, H, data } = img, out = Buffer.alloc(data.length);
+  for (let y = 0; y < H; y++)
+    for (let x = 0; x < W; x++) {
+      const s = (y * W + x) * 3, d = (y * W + (W - 1 - x)) * 3;
+      out[d] = data[s]; out[d + 1] = data[s + 1]; out[d + 2] = data[s + 2];
+    }
+  return { W, H, data: out };
+}
+
+/** The 3x3 homography (row-major, h33 = 1) taking each of four points to its partner. */
+function homography(from, to) {
+  const A = [], b = [];
+  for (let i = 0; i < 4; i++) {
+    const [x, y] = from[i], [u, v] = to[i];
+    A.push([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.push(u);
+    A.push([0, 0, 0, x, y, 1, -v * x, -v * y]); b.push(v);
+  }
+  for (let c = 0; c < 8; c++) {
+    let p = c;
+    for (let r = c + 1; r < 8; r++) if (Math.abs(A[r][c]) > Math.abs(A[p][c])) p = r;
+    [A[c], A[p]] = [A[p], A[c]]; [b[c], b[p]] = [b[p], b[c]];
+    for (let r = 0; r < 8; r++) {
+      if (r === c) continue;
+      const f = A[r][c] / A[c][c];
+      for (let k = c; k < 8; k++) A[r][k] -= f * A[c][k];
+      b[r] -= f * b[c];
+    }
+  }
+  return [...b.map((v, i) => v / A[i][i]), 1];
+}
+
+/**
+ * A left-L kitchen's oven views are the right-L layout mirrored: its room is a
+ * flipped edit, and `virtual`, the room flipped back, puts the column where the
+ * master has it, so patchOven works on it as on any room. Flipping the result
+ * would mirror the oven's display and lettering, so the patched oven is carried
+ * into `room` instead through the homography that takes the oven front's four
+ * corners to where the flipped room has them, each corner keeping its own: the
+ * front as seen from the mirrored side, reading the right way. In the straight-on
+ * views that is close to a sideways move. `patched` is patchOven's output on
+ * `virtual` and `alpha` its outline. Only the oven (and an open door) is carried
+ * as pixels. An open door's shadow travels as the darkening it made, flipped
+ * like the room was, so it falls on the same surfaces as in `virtual`.
+ */
+export async function mirrorOven({ patched, virtual, room, opening, alpha }) {
+  const { W, H } = room;
+  const m = alpha;
+  const changed = new Float32Array(W * H);
+  for (let i = 0; i < W * H; i++) {
+    const d = Math.abs(patched[i * 3] - virtual.data[i * 3]) + Math.abs(patched[i * 3 + 1] - virtual.data[i * 3 + 1]) + Math.abs(patched[i * 3 + 2] - virtual.data[i * 3 + 2]);
+    changed[i] = m[i] > 0 || d > 2 ? 1 : 0;
+  }
+  const hull = opening.hull;
+  const pick = (f) => hull.reduce((a, p) => (f(p) > f(a) ? p : a));
+  const TL = pick(([x, y]) => -x - y), TR = pick(([x, y]) => x - y), BR = pick(([x, y]) => x + y), BL = pick(([x, y]) => -x + y);
+  const flip = ([x, y]) => [W - 1 - x, y];
+  // room point -> virtual point: the corners' partners, the left and right swapped
+  const h = homography([flip(TR), flip(TL), flip(BL), flip(BR)], [TL, TR, BR, BL]);
+  let x0 = W, x1 = 0, y0 = H, y1 = 0;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (changed[y * W + x]) {
+    const X = W - 1 - x;
+    if (X < x0) x0 = X; if (X > x1) x1 = X; if (y < y0) y0 = y; if (y > y1) y1 = y;
+  }
+  const pad = 40;
+  const out = Buffer.from(room.data);
+  const at = (buf, ch, sx, sy, k) => {
+    const xa = Math.floor(sx), ya = Math.floor(sy), fx = sx - xa, fy = sy - ya;
+    const g = (xx, yy) => buf[(Math.min(H - 1, Math.max(0, yy)) * W + Math.min(W - 1, Math.max(0, xx))) * ch + k];
+    return g(xa, ya) * (1 - fx) * (1 - fy) + g(xa + 1, ya) * fx * (1 - fy) + g(xa, ya + 1) * (1 - fx) * fy + g(xa + 1, ya + 1) * fx * fy;
+  };
+  for (let y = Math.max(0, y0 - pad); y < Math.min(H, y1 + pad); y++)
+    for (let x = Math.max(0, x0 - pad); x < Math.min(W, x1 + pad); x++) {
+      const w = h[6] * x + h[7] * y + 1, sx = (h[0] * x + h[1] * y + h[2]) / w, sy = (h[3] * x + h[4] * y + h[5]) / w;
+      if (sx < 0 || sy < 0 || sx > W - 2 || sy > H - 2) continue;
+      const a = at(m, 1, sx, sy, 0), o = (y * W + x) * 3, f = (y * W + W - 1 - x) * 3;
+      for (let k = 0; k < 3; k++) {
+        const shade = out[o + k] * Math.max(0.5, Math.min(1.25, (patched[f + k] + 4) / (virtual.data[f + k] + 4)));
+        out[o + k] = Math.max(0, Math.min(255, Math.round(shade * (1 - a) + at(patched, 3, sx, sy, k) * a)));
+      }
+    }
+  return out;
 }

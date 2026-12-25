@@ -54,7 +54,7 @@ import sharp from "sharp";
 import { CDN } from "./cdn.mjs";
 import { lockRoom } from "./visualiser-align.mjs";
 import { hobRooms, patchHob } from "./visualiser-hob.mjs";
-import { ovenOpening, ovenRooms, patchOven } from "./visualiser-oven.mjs";
+import { flop, mirrorOven, ovenOpening, ovenRooms, patchOven } from "./visualiser-oven.mjs";
 import { lockSide } from "./visualiser-side.mjs";
 import { applyFixes, readAligned, readFixes, rgb } from "./visualiser-fix.mjs";
 
@@ -88,8 +88,11 @@ const FOLDERS = {
     angle: "hob",
     noise: ["hob"],
     rooms: { "modern-grey": "room.png", "warm-beige": "room beige.png", "light-oak": "room brown.png", "dark-walnut": "room walnut.png" },
-    // The L kitchens change the backsplash as well, so their rooms are used whole.
+    // The L kitchens are their own rooms, with the return run in frame, so their
+    // rooms are used whole. They were rebuilt L-shaped on 2026-12-25 ("-r2"), and
+    // their corners redrawn to the hob's perspective on 2026-12-26 ("-r3").
     whole: { "sage-l-shape": "room sage.png", "cream-l-shape": "room cream.png" },
+    rev: { "sage-l-shape": "r3", "cream-l-shape": "r3" },
   },
   // Three views from one folder. Each closed view's rooms are "room <word>"
   // plus the kitchen's word, and have the `master` oven built in; every other
@@ -107,6 +110,11 @@ const FOLDERS = {
       },
       open: { angle: "oven-open", on: "oven" },
       doors: { "va06 open.png": 1106, "va05 open.png": 1034 },
+      // A left-L kitchen has its oven column at the other end of the run, so its
+      // rooms are the master layout flipped: see mirrorOven.
+      mirror: ["sage-l-shape"],
+      // The L kitchens' oven rooms were rebuilt L-shaped on 2026-12-25.
+      rev: { "sage-l-shape": "r2", "cream-l-shape": "r2" },
     },
   },
 };
@@ -270,7 +278,7 @@ async function importHobView(dir, folder, where) {
     if (!widthMm) throw new Error(`${folder}/${file}: ${r.slug} has no published width, which the hob view sizes it by`);
     let hob;
     for (const kitchen of Object.keys(kitchens)) {
-      const key = `${KEY_DIR}/${[kitchen, where.angle, code, colour && slugify(colour)].filter(Boolean).join("-")}.webp`;
+      const key = `${KEY_DIR}/${[kitchen, where.angle, code, colour && slugify(colour), where.rev?.[kitchen]].filter(Boolean).join("-")}.webp`;
       const out = join(root, "old-media", key);
       if (!existsSync(out)) {
         made ??= await hobRooms(dir, where.rooms, where.whole);
@@ -299,7 +307,11 @@ async function importOvenViews(dir, folder, cfg) {
     const [other] = ofWord(word);
     if (!other) throw new Error(`${folder}: no oven but the master at the ${word} view, so no way to find its opening`);
     const opening = await ovenOpening(master, await rgb(join(dir, other.file)), box);
-    return (loaded[word] = { master, rooms, opening, box });
+    // A mirrored kitchen's room flipped back is the layout every oven was edited
+    // into: the oven is patched there, then carried into the room as it is.
+    const real = {};
+    for (const k of cfg.mirror ?? []) [real[k], rooms[k]] = [rooms[k], flop(rooms[k])];
+    return (loaded[word] = { master, rooms, real, opening, box });
   };
   const jobs = [];
   for (const angle of Object.keys(cfg.views)) {
@@ -317,12 +329,16 @@ async function importOvenViews(dir, folder, cfg) {
     if (job.doorTo === undefined && job.angle === cfg.open.angle) throw new Error(`${folder}/${job.file}: no door edge under "doors" in visualiser-import.mjs`);
     let product;
     for (const kitchen of Object.keys(cfg.kitchens)) {
-      const key = `${KEY_DIR}/${kitchen}-${job.angle}-${job.code}.webp`;
+      const key = `${KEY_DIR}/${[kitchen, job.angle, job.code, cfg.rev?.[kitchen]].filter(Boolean).join("-")}.webp`;
       const out = join(root, "old-media", key);
       if (!existsSync(out)) {
         const view = await load(job.on);
         product ??= job.file ? await rgb(join(dir, job.file)) : view.master;
-        const { data, note } = await patchOven({ ...view, product, target: view.rooms[kitchen], doorTo: job.doorTo ?? null });
+        let { data, note, alpha } = await patchOven({ ...view, product, target: view.rooms[kitchen], doorTo: job.doorTo ?? null });
+        if (view.real[kitchen]) {
+          data = await mirrorOven({ patched: data, virtual: view.rooms[kitchen], room: view.real[kitchen], opening: view.opening, alpha });
+          note += ", mirrored";
+        }
         mkdirSync(dirname(out), { recursive: true });
         await sharp(data, { raw: { width: view.master.W, height: view.master.H, channels: 3 } }).webp({ quality: 82, effort: 5 }).toFile(out);
         console.log(`wrote ${key} (${note})`);
