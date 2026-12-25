@@ -49,7 +49,7 @@ export const en = {
 
   /** /kitchen-visualiser/. Kitchen and angle names are data (visualiser_label). */
   visualiser: {
-    metaTitle: "Kitchen Visualiser | Try VATTI Hoods in a Modern Kitchen",
+    metaTitle: "Kitchen Visualiser | Try VATTI Hoods, Hobs and Ovens",
     metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
       `See ${hoods} VATTI kitchen hoods, ${hobs} cooker hobs and ${ovens} combi ovens in ${kitchens.length} kitchens, from ${kitchens[0]} to ${kitchens.at(-1)}. Switch models and finishes, change the view and compare two side by side.`,
     eyebrow: "Kitchen Visualiser",

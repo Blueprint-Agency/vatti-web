@@ -43,7 +43,7 @@ export const ms: Dict = {
 
 
   visualiser: {
-    metaTitle: "Design Dapur Moden: Cuba Setiap Hood Dapur VATTI",
+    metaTitle: "Design Dapur Moden: Cuba Hood, Dapur Gas & Ketuhar VATTI",
     metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
       `Lihat ${hoods} hood dapur, ${hobs} dapur gas dan ${ovens} ketuhar kombi VATTI dalam ${kitchens.length} design dapur moden, dari ${kitchens[0]} hingga ${kitchens.at(-1)}. Tukar model dan warna, ubah sudut dan bandingkan dua.`,
     eyebrow: "Visualiser Dapur",

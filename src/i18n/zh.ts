@@ -43,7 +43,7 @@ export const zh: Dict = {
 
 
   visualiser: {
-    metaTitle: "抽油烟机效果图：在现代厨房中预览每款 VATTI 华帝油烟机",
+    metaTitle: "抽油烟机效果图：预览 VATTI 华帝油烟机、灶具和蒸烤箱",
     metaDescription: (hoods: number, hobs: number, ovens: number, kitchens: string[]) =>
       `在${kitchens.join("、")}厨房效果图中查看 ${hoods} 款 VATTI 抽油烟机、${hobs} 款灶具和 ${ovens} 款蒸烤箱，看清烟机、灶具、烤箱与橱柜颜色是否搭配。切换型号和颜色、改变视角、并排比较两款，再通过 WhatsApp 咨询我们。`,
     eyebrow: "厨房效果图",
