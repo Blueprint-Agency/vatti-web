@@ -58,12 +58,24 @@ export function joinDrawers(master, variant) {
   return { data: out, W, H };
 }
 
-/** The four rooms: kitchen slug -> picture. `rooms` maps a slug to its file, the master's first. */
-export async function hobRooms(dir, rooms) {
+/**
+ * Every kitchen's room: kitchen slug -> picture. `rooms` maps a slug to its
+ * file, the master's first, and each other file is the master with only the
+ * drawer fronts changed. `whole` maps a slug to a room used as it stands: the
+ * L kitchens, whose backsplash changes too. Those are edits of the master that
+ * keep its counter (within a few levels, its front edge within a few rows), so
+ * a hob carried from the master sits on them the same way.
+ */
+export async function hobRooms(dir, rooms, whole = {}) {
   const [masterSlug, masterFile] = Object.entries(rooms)[0];
   const master = await rgb(`${dir}/${masterFile}`);
   const out = { [masterSlug]: master };
   for (const [slug, file] of Object.entries(rooms).slice(1)) out[slug] = joinDrawers(master, await rgb(`${dir}/${file}`));
+  for (const [slug, file] of Object.entries(whole)) {
+    const img = await rgb(`${dir}/${file}`);
+    if (img.W !== master.W || img.H !== master.H) throw new Error(`${file} is ${img.W}x${img.H}, master ${master.W}x${master.H}`);
+    out[slug] = img;
+  }
   return { master, rooms: out };
 }
 

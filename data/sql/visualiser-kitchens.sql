@@ -16,7 +16,27 @@ INSERT INTO visualiser_kitchen (slug, position, swatch_lower, swatch_upper) VALU
   ('modern-grey', 1, '#3b3c3a', '#e6e2dd'),
   ('warm-beige',  2, '#9a8c82', '#9a8c82'),
   ('light-oak',   3, '#c09c7a', '#ebe3db'),
-  ('dark-walnut', 4, '#654f41', '#b5a69a');
+  ('dark-walnut', 4, '#654f41', '#b5a69a'),
+  ('sage-l-shape',  5, '#7c7f63', '#ece4dc'),
+  ('cream-l-shape', 6, '#ede2d3', '#ebe0d2');
+
+-- The two L-shaped kitchens (owner, 2026-12-24): a 2,400 x 1,800 mm condo L, the
+-- size most Malaysian condominiums are handed over with. Left L in sage (matte
+-- sage lowers and oven column, brass handles, warm white uppers, white stacked
+-- tiles, light oak floor); right L in warm cream (ivory throughout, black
+-- handles, white marble slab, grey stone floor). Japandi was turned down: the
+-- four existing kitchens are brown enough. Both use the same camera, mirrored
+-- room for room, so the right L's oven column sits on the left of the frame.
+--
+-- Their rooms differ from the shared layout of the first four, so the hoods are
+-- not rendered again but carried, pixel for pixel, from the Modern Grey renders
+-- by scripts/visualiser-transplant.mjs; every hood keeps the shape it has
+-- elsewhere. The hob and oven views reuse the master counter and oven column,
+-- so their rooms are edits of the master's with only the finishes changed.
+--
+-- Swatches are sampled from the V929 front render as for the others and lifted
+-- to how they read: the sage's raw pixel (#7e7761) shows as khaki in a chip,
+-- though the door reads green beside the warm white.
 
 -- The hob view (owner, 2026-12-23): a raised three-quarter view looking down
 -- at the counter, no hood or wall units in frame, the drawer fronts below the
@@ -49,6 +69,12 @@ INSERT INTO visualiser_label (kind, slug, lang, name) VALUES
   ('kitchen', 'dark-walnut', 'en-MY', 'Dark Walnut'),
   ('kitchen', 'dark-walnut', 'ms-MY', 'Walnut Gelap'),
   ('kitchen', 'dark-walnut', 'zh-MY', '深胡桃木'),
+  ('kitchen', 'sage-l-shape',  'en-MY', 'Sage L-Shape'),
+  ('kitchen', 'sage-l-shape',  'ms-MY', 'Hijau Sage Bentuk L'),
+  ('kitchen', 'sage-l-shape',  'zh-MY', '鼠尾草绿L型'),
+  ('kitchen', 'cream-l-shape', 'en-MY', 'Cream L-Shape'),
+  ('kitchen', 'cream-l-shape', 'ms-MY', 'Krim Bentuk L'),
+  ('kitchen', 'cream-l-shape', 'zh-MY', '奶油白L型'),
   ('angle',   'front',       'en-MY', 'Front'),
   ('angle',   'front',       'ms-MY', 'Hadapan'),
   ('angle',   'front',       'zh-MY', '正面'),

@@ -72,12 +72,24 @@ const FOLDERS = {
   "Side view Beige": { kitchen: "warm-beige", angle: "side", noise: ["side", "view", "beige"] },
   "Side view Brown": { kitchen: "light-oak", angle: "side", noise: ["side", "view", "brown"] },
   "Side view Walnut": { kitchen: "dark-walnut", angle: "side", noise: ["side", "view", "walnut"] },
+  // The L kitchens (owner, 2026-12-24): their own rooms, every hood carried in
+  // from its Modern Grey render, so the hood is the same pixels as there. The
+  // files arrive finished, made by scripts/visualiser-transplant.mjs from the
+  // jobs in the delivery's "L kitchen source" folder, and are encoded as they are.
+  // `rev` ends every key of a folder whose pictures were redone after upload: the
+  // side views got their end panels and lip back (2026-12-25), so they are "-r2".
+  "Front Full Sage": { kitchen: "sage-l-shape", angle: "front", noise: ["front", "full", "sage"] },
+  "Side view Sage": { kitchen: "sage-l-shape", angle: "side", noise: ["side", "view", "sage"], rev: "r2" },
+  "Front Full Cream": { kitchen: "cream-l-shape", angle: "front", noise: ["front", "full", "cream"] },
+  "Side view Cream": { kitchen: "cream-l-shape", angle: "side", noise: ["side", "view", "cream"], rev: "r2" },
   // Every kitchen from one folder: `rooms` names each kitchen's empty counter,
   // the master (the room every hob was rendered into) first.
   "Hob view": {
     angle: "hob",
     noise: ["hob"],
     rooms: { "modern-grey": "room.png", "warm-beige": "room beige.png", "light-oak": "room brown.png", "dark-walnut": "room walnut.png" },
+    // The L kitchens change the backsplash as well, so their rooms are used whole.
+    whole: { "sage-l-shape": "room sage.png", "cream-l-shape": "room cream.png" },
   },
   // Three views from one folder. Each closed view's rooms are "room <word>"
   // plus the kitchen's word, and have the `master` oven built in; every other
@@ -88,7 +100,7 @@ const FOLDERS = {
   "Oven view": {
     oven: {
       master: "va06",
-      kitchens: { "modern-grey": "", "warm-beige": " beige", "light-oak": " brown", "dark-walnut": " walnut" },
+      kitchens: { "modern-grey": "", "warm-beige": " beige", "light-oak": " brown", "dark-walnut": " walnut", "sage-l-shape": " sage", "cream-l-shape": " cream" },
       views: {
         oven: { word: "front", box: { x0: 0.3, x1: 0.7, y0: 0.1, y1: 0.8 } },
         "oven-side": { word: "side", box: { x0: 0.06, x1: 0.45, y0: 0.12, y1: 0.75 } },
@@ -208,7 +220,7 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
     const made = Boolean(set?.made?.includes(model));
     const moved = Boolean(set) && file !== set.master;
     if (moved && !made && !hood) throw new Error(`${folder}/${file}: no hood box under "${set.side ? "sideHoods" : "hoods"}" in data/visualiser-fixes.json`);
-    const name = [where.kitchen, where.angle, code, colour && slugify(colour), fixed && "fix", moved && "locked"].filter(Boolean).join("-");
+    const name = [where.kitchen, where.angle, code, colour && slugify(colour), fixed && "fix", moved && "locked", where.rev].filter(Boolean).join("-");
     const key = `${KEY_DIR}/${name}.webp`;
     const out = join(root, "old-media", key);
     if (!existsSync(out) && made) {
@@ -242,7 +254,8 @@ for (const [folder, where] of Object.entries(FOLDERS)) {
 
 // One render per hob file, carried into every kitchen in `where.rooms`.
 async function importHobView(dir, folder, where) {
-  const roomFiles = new Set(Object.values(where.rooms));
+  const kitchens = { ...where.rooms, ...where.whole };
+  const roomFiles = new Set(Object.values(kitchens));
   let made; // the rooms, loaded only if some picture needs making
   for (const file of readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f) && !roomFiles.has(f)).sort()) {
     const words = file.replace(/\.[^.]+$/, "").toLowerCase().split(/\s+/).filter(Boolean);
@@ -256,11 +269,11 @@ async function importHobView(dir, folder, where) {
     const widthMm = widths.get(r.slug);
     if (!widthMm) throw new Error(`${folder}/${file}: ${r.slug} has no published width, which the hob view sizes it by`);
     let hob;
-    for (const kitchen of Object.keys(where.rooms)) {
+    for (const kitchen of Object.keys(kitchens)) {
       const key = `${KEY_DIR}/${[kitchen, where.angle, code, colour && slugify(colour)].filter(Boolean).join("-")}.webp`;
       const out = join(root, "old-media", key);
       if (!existsSync(out)) {
-        made ??= await hobRooms(dir, where.rooms);
+        made ??= await hobRooms(dir, where.rooms, where.whole);
         hob ??= await rgb(join(dir, file));
         const { data, note } = await patchHob({ master: made.master, hob, target: made.rooms[kitchen], widthMm });
         mkdirSync(dirname(out), { recursive: true });
