@@ -56,3 +56,22 @@ INSERT INTO redirect (from_path, to_path, code) VALUES
 UPDATE store SET phone = '09-6601045' WHERE slug IN (
   'east-coast-union-motors-amp-electrical-supplies-sdn-bhd',
   'east-coast-union-motors-amp-electrical-supplies-sdn-bhd-2');
+
+-- De Bathlabz, Klang: both branches renamed, and their Google Maps links
+-- replaced, at the client's request, 2026-12-28. The Batu Tiga link opened the
+-- Bukit Tinggi listing, and the Bukit Tinggi link opened a bare street address.
+-- The new links name each branch's own listing by place id. Slugs, and so the
+-- URLs, stay as they were. Both names still start with the eWarranty option
+-- DE BATHLABZ SDN BHD.
+UPDATE store SET
+  name = 'DE BATHLABZ SDN BHD (KLANG - BATU TIGA)',
+  directions_url = 'https://www.google.com/maps/search/?api=1&query=De%20Bathlabz%20Batu%20Tiga&query_place_id=ChIJbxdvk0pTzDERt_Wt-o_1J4Q'
+  WHERE slug = 'klang-valley-de-bathlabz-batu-tiga-sdn-bhd';
+UPDATE store SET
+  name = 'DE BATHLABZ SDN BHD (KLANG - BUKIT TINGGI)',
+  directions_url = 'https://www.google.com/maps/search/?api=1&query=De%20Bathlabz%20Bukit%20Tinggi&query_place_id=ChIJaaYdbS-tzTERlAfMbvuCk7g'
+  WHERE slug = 'klang-valley-de-bathlabz-sdn-bhd';
+UPDATE image SET alt = 'DE BATHLABZ SDN BHD (KLANG - BATU TIGA)'
+  WHERE url = 'https://cdn.vattimalaysia.com/2024/09/DE-BATHLABZ-BATU-TIGA-SDN-BHD.webp';
+UPDATE image SET alt = 'DE BATHLABZ SDN BHD (KLANG - BUKIT TINGGI)'
+  WHERE url = 'https://cdn.vattimalaysia.com/2024/09/DE-BATHLABZ-SDN-BHD.webp';
