@@ -26,6 +26,7 @@ export const ms: Dict = {
     catalog: "Katalog",
     menu: "Menu",
     storeLocations: "Lokasi Kedai",
+    aboutUs: "Tentang Kami",
     aboutVatti: "Tentang VATTI",
     ewarranty: "eWaranti",
     contactUs: "Hubungi Kami",

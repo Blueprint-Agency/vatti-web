@@ -12,7 +12,9 @@ export type { Editions };
 
 /**
  * Primary menu, item for item: Home · Products ▾ · Kitchen Visualiser ·
- * Store Locations · About VATTI · Blog ▾ · eWarranty · Contact Us · Catalog.
+ * Store Locations · About Us ▾ · Blog ▾ · eWarranty. About Us holds About
+ * VATTI, Contact Us and Catalog, which WordPress had as three separate items
+ * (owner's call, 2026-12-28).
  * Visitors arriving from search on a deep page navigate by this menu. The
  * visualiser is the one item WordPress never had (owner's call, 2026-12-10):
  * beside Products, because choosing a hood is what it is for.
@@ -36,9 +38,22 @@ const CATEGORY_SLUGS = [
 
 const BLOG_SECTIONS = ["buying-guide", "tips-tricks", "recipe"];
 
-type Item = { href: string; label: string };
+/** `newTab`: a file rather than a page, so it opens beside the site. */
+type Item = { href: string; label: string; newTab?: boolean };
 
 const ITEM = "whitespace-nowrap text-ink-muted transition-colors hover:text-ink";
+
+function ItemLink({ item, className }: { item: Item; className: string }) {
+  return item.newTab ? (
+    <a href={item.href} target="_blank" rel="noopener" className={className}>
+      {item.label}
+    </a>
+  ) : (
+    <Link href={item.href} className={className}>
+      {item.label}
+    </Link>
+  );
+}
 
 function Chevron() {
   return (
@@ -70,12 +85,10 @@ function Dropdown({ label, items }: { label: string; items: Item[] }) {
       <ul className="invisible absolute left-1/2 top-full z-[var(--z-dropdown)] w-max -translate-x-1/2 rounded-b-sm border border-t-0 border-line bg-surface py-1.5 opacity-0 shadow-lg transition-opacity duration-150 ease-[var(--ease-out-quart)] group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
         {items.map((i) => (
           <li key={i.href}>
-            <Link
-              href={i.href}
+            <ItemLink
+              item={i}
               className="block px-4 py-2 text-sm text-ink-muted transition-colors hover:bg-raised hover:text-ink"
-            >
-              {i.label}
-            </Link>
+            />
           </li>
         ))}
       </ul>
@@ -152,9 +165,7 @@ function Section({ label, items }: { label: string; items: Item[] }) {
       </li>
       {items.map((i) => (
         <li key={i.href}>
-          <Link href={i.href} className="block py-1.5 pl-3 text-ink">
-            {i.label}
-          </Link>
+          <ItemLink item={i} className="block py-1.5 pl-3 text-ink" />
         </li>
       ))}
     </>
@@ -253,9 +264,12 @@ export function SiteHeader({
   }));
   const VISUALISER = { href: staticHref(locale, "kitchen-visualiser"), label: nav.visualiser };
   const STORE_LOCATIONS = { href: staticHref(locale, "store-locations"), label: nav.storeLocations };
-  const ABOUT_VATTI = { href: staticHref(locale, "about-us"), label: nav.aboutVatti };
+  const ABOUT: Item[] = [
+    { href: staticHref(locale, "about-us"), label: nav.aboutVatti },
+    { href: staticHref(locale, "contact-us"), label: nav.contactUs },
+    { href: CATALOGUE, label: nav.catalog, newTab: true },
+  ];
   const EWARRANTY = { href: staticHref(locale, "vatti-ewarranty"), label: nav.ewarranty };
-  const CONTACT_US = { href: staticHref(locale, "contact-us"), label: nav.contactUs };
   const home = homeHref(locale);
 
   return (
@@ -293,26 +307,12 @@ export function SiteHeader({
                 {STORE_LOCATIONS.label}
               </Link>
             </li>
-            <li>
-              <Link href={ABOUT_VATTI.href} className={ITEM}>
-                {ABOUT_VATTI.label}
-              </Link>
-            </li>
+            <Dropdown label={nav.aboutUs} items={ABOUT} />
             <Dropdown label={nav.blog} items={BLOG} />
             <li>
               <Link href={EWARRANTY.href} className={ITEM}>
                 {EWARRANTY.label}
               </Link>
-            </li>
-            <li>
-              <Link href={CONTACT_US.href} className={ITEM}>
-                {CONTACT_US.label}
-              </Link>
-            </li>
-            <li>
-              <a href={CATALOGUE} target="_blank" rel="noopener" className={ITEM}>
-                {nav.catalog}
-              </a>
             </li>
           </ul>
         </nav>
@@ -352,31 +352,12 @@ export function SiteHeader({
                   {STORE_LOCATIONS.label}
                 </Link>
               </li>
-              <li>
-                <Link href={ABOUT_VATTI.href} className="block py-1.5 text-ink">
-                  {ABOUT_VATTI.label}
-                </Link>
-              </li>
+              <Section label={nav.aboutUs} items={ABOUT} />
               <Section label={nav.blog} items={BLOG} />
-              <li>
+              <li className="pt-3">
                 <Link href={EWARRANTY.href} className="block py-1.5 text-ink">
                   {EWARRANTY.label}
                 </Link>
-              </li>
-              <li>
-                <Link href={CONTACT_US.href} className="block py-1.5 text-ink">
-                  {CONTACT_US.label}
-                </Link>
-              </li>
-              <li>
-                <a
-                  href={CATALOGUE}
-                  target="_blank"
-                  rel="noopener"
-                  className="block py-1.5 text-ink"
-                >
-                  {nav.catalog}
-                </a>
               </li>
             </ul>
           </nav>

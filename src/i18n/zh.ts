@@ -26,6 +26,7 @@ export const zh: Dict = {
     catalog: "产品目录",
     menu: "菜单",
     storeLocations: "门市地点",
+    aboutUs: "关于我们",
     aboutVatti: "关于华帝",
     ewarranty: "电子保修",
     contactUs: "联系我们",

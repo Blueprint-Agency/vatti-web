@@ -30,6 +30,7 @@ export const en = {
     catalog: "Catalog",
     menu: "Menu",
     storeLocations: "Store Locations",
+    aboutUs: "About Us",
     aboutVatti: "About VATTI",
     ewarranty: "eWarranty",
     contactUs: "Contact Us",
