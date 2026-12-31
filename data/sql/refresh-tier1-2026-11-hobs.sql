@@ -375,10 +375,14 @@ An infrared burner is good at the things a wok needs and an open burner is good 
 WHERE path = 'buying-guide/is-infrared-gas-stove-good' AND lang = 'en-MY';
 
 -- 4 ------------------------------------------------------------------------
+-- Corrected 2027-01-01: the page said a ceramic hob heats any flat pan, cast
+-- iron included. Section 7 of the ER3601T and ER5902T manuals says to use only
+-- pans suitable for electric cooking and never cast iron or a rough bottom.
+-- modified_at is unchanged: corrected sentences are not a refresh.
 UPDATE article SET
   title = 'Induction vs Ceramic Hob: Which Cooker Is Better?',
   h1 = 'Induction or Ceramic Cooker: Which Is Better?',
-  meta_description = 'Induction is faster, more efficient and cooler to touch. A ceramic cooker heats any flat pan and is silent. Compared on speed, safety, pans and cleaning.',
+  meta_description = 'Induction is faster, more efficient and cooler to touch. A ceramic cooker is silent and needs no magnetic pan. Compared on speed, safety, pans and cleaning.',
   word_count = 1590,
   reading_minutes = 8,
   modified_at = '2026-11-05T22:00:00+08:00',
@@ -387,7 +391,7 @@ UPDATE article SET
 ### Quick answer
 
 - **Better overall:** Induction, for most homes: it boils faster, wastes less energy, responds instantly and keeps the glass cooler.
-- **When ceramic wins:** If you want to keep aluminium, copper, glass or clay pots, because a ceramic cooker heats any flat-based pan.
+- **When ceramic wins:** If you want to keep flat aluminium or copper pans, or glass and clay pots marked for ceramic hobs, because a ceramic cooker does not need a magnetic pan.
 - **Safer:** Induction, because the glass only warms from the pan and most zones switch off when the pan is lifted.
 - **Easier to clean:** Induction, because spills land on cooler glass and do not bake on.
 - **Both in one:** A hob with one induction zone and one ceramic zone lets you use either kind of pan.
@@ -411,7 +415,7 @@ A **ceramic hob** has a radiant coil, a ribbon element that glows red under the 
 | Heat reaching the pan | Most of it, the pan itself is heated | Less, some is lost warming the glass |
 | Response to a setting change | Instant | Slow, with lag both ways |
 | Surface after cooking | Warm, cools in minutes | Hot for 15 to 30 minutes |
-| Cookware | Magnetic base only | Any flat-bottomed pan |
+| Cookware | Magnetic base only | Flat, smooth base, no magnet needed; not cast iron |
 | Noise | Faint hum or fan on high power | Silent |
 | Safety | Pan detection, no red-hot surface | Residual heat indicator, glass stays hot |
 
@@ -433,7 +437,7 @@ Induction only works with a pan whose base a magnet will stick to. That rules ou
 - **Copper:** Copper pans of any kind.
 - **Some stainless steel:** Older pans with a non-magnetic base.
 
-Put a non-magnetic pan on an induction hob and nothing happens: the zone shows an error or simply stays cold. Nothing is damaged. Cast iron, enamelled cast iron, carbon steel and most modern stainless steel all work. A ceramic hob heats any of them, which is its strongest argument.
+Put a non-magnetic pan on an induction hob and nothing happens: the zone shows an error or simply stays cold. Nothing is damaged. Cast iron, enamelled cast iron, carbon steel and most modern stainless steel all work. A ceramic hob does not need a magnetic pan, which is its strongest argument. It has limits too: VATTI''s manuals for the ER3601T and ER5902T ceramic hobs say never to use cast iron or a pan with a rough bottom, because they scratch the hob. Use a glass or clay pot on a ceramic hob only if its maker marks it for one.
 
 ## Safety: is ceramic or induction safer?
 
@@ -457,7 +461,7 @@ Both wipe clean because both are flat glass. The difference is what happens to a
 Most restaurant kitchens run on gas because a flame can be judged by eye, a wok can be tossed over it, and it takes any pan. Induction is spreading in professional kitchens for its speed and for how much cooler it keeps the room, but tradition and the wok still favour gas. If that is your cooking too, read our guide to [induction versus gas in Malaysia](/buying-guide/induction-cooker-vs-gas-stove/).
 
 **Why does my induction hob take so long to boil water?**
-Almost always the pan. A thin, warped or slightly non-magnetic base couples poorly with the coil and the hob throttles back. A small pot on a large zone does the same. Use a flat, heavy, magnetic pan matched to the zone size and induction is the fastest hob there is. Our guide to [induction cooker problems](/buying-guide/induction-cooker-problems/) covers the other causes.
+Almost always the pan. A thin, warped or slightly non-magnetic base couples poorly with the coil and the hob throttles back. A small pot on a large zone does the same. Use a flat, heavy, magnetic pan matched to the zone size and induction is the fastest hob there is. Our guide to [induction cooker problems](/buying-guide/induction-cooker-problems/) answers other common questions.
 
 ## Should I get ceramic or induction?
 
@@ -470,7 +474,7 @@ Choose **induction** if you want:
 
 Choose **ceramic** if you want:
 
-- **Cookware freedom:** To keep your aluminium, copper, glass or clay pots.
+- **Cookware freedom:** To keep your flat aluminium and copper pans, and glass or clay pots marked for ceramic hobs.
 - **Gentle heat:** Slow, steady, silent heat for soups and stews.
 - **Silence:** No hum and no cooling fan.
 
@@ -488,7 +492,7 @@ If wok cooking is the heart of your kitchen, a gas hob still does that job best;
 Not quite. Both use glass-ceramic tops, but "ceramic hob" means the radiant kind with an element under the glass, and an induction hob uses the same glass with a coil instead. Our article on [ceramic versus glass cooktops](/buying-guide/is-a-ceramic-cooktop-same-as-a-glass-cooktop/) untangles the names.
 
 **Can I use my old pans on induction?**
-Hold a fridge magnet to the base. If it sticks firmly, the pan works. If it slides off, it will not heat on induction, though it will on a ceramic zone.
+Hold a fridge magnet to the base. If it sticks firmly, the pan works. If it slides off, it will not heat on induction, though a pan with a flat, smooth base will on a ceramic zone.
 
 **Does an induction hob use a lot of electricity?**
 Less than a ceramic hob for the same cooking, because more of the energy reaches the food. A high-power zone draws a lot while boiling, but for a shorter time.

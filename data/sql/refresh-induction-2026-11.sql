@@ -18,6 +18,12 @@
 -- cut-off and Smart Auto Link (selected hoods); the gas range's 4.5 to 6.0 kW on the main burner
 -- and the C836G's 73%. Cover is the VH-IC9-LA's own front shot (9079).
 -- English only, as before; scoped to en-MY per CLAUDE.md.
+--
+-- Corrected 2027-01-01: the page said the VH-IC9-LA's ceramic zone, and ceramic
+-- hobs in general, take any pan including a claypot. VATTI publishes no cookware
+-- list for the VH-IC9-LA, and section 7 of the ER3601T and ER5902T manuals rules
+-- out cast iron and rough bottoms. modified_at is unchanged: corrected sentences
+-- are not a refresh.
 
 UPDATE article SET
   title = 'Induction Cooker in Malaysia: Induction vs Gas Stove Compared',
@@ -74,7 +80,7 @@ If wok frying is your daily cooking, a gas stove is the better tool. The VATTI g
 
 Induction only works with pans that have iron in the base: cast iron, carbon steel and most stainless steel. Aluminium, copper, glass and clay pots do not work unless they have a steel plate in the base. Hold a fridge magnet to the bottom of the pan; if it sticks, the pan works on induction.
 
-That includes the claypot. A claypot chicken rice or a bak kut teh simmered in clay needs a flame or a ceramic hob, not induction.
+That includes the claypot. A claypot chicken rice or a bak kut teh simmered in clay needs a flame, not induction. On a ceramic hob, use a claypot only if its base is flat and smooth and the pot''s maker marks it for ceramic hobs.
 
 ## Power cuts and gas
 
@@ -85,7 +91,7 @@ An induction cooker needs electricity, so it stops in a power cut. A gas stove k
 Many Malaysian homes do not choose. They keep gas for the wok and add induction for everything else.
 
 - **Wet kitchen and dry kitchen.** Gas in the wet kitchen at the back, where the frying happens, and induction in the open dry kitchen, where there is no flame near the dining table. Our guide to the [wet kitchen and dry kitchen](/buying-guide/wet-kitchen-vs-dry-kitchen/) explains which appliance goes where.
-- **One hob with two kinds of zone.** The [VATTI VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) puts an induction zone, 2,000 W with a 2,300 W boost, beside a ceramic zone of 1,000 W to 2,200 W. The ceramic zone heats any pan, including a claypot, so the hob covers what induction alone cannot. It has a child lock, a residual heat warning, overheat cut-off protection and a cooking timer.
+- **One hob with two kinds of zone.** The [VATTI VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) puts an induction zone, 2,000 W with a 2,300 W boost, beside a ceramic zone of 1,000 W to 2,200 W. A pan on the ceramic zone does not have to be magnetic, so flat, smooth aluminium and copper pans work there. A smooth-based claypot goes on it only if its maker marks it for ceramic hobs. The hob has a child lock, a residual heat warning, overheat cut-off protection and a cooking timer.
 - **Hood and hob together.** The VH-IC9-LA carries Smart Auto Link with selected VATTI cooker hoods, so the hood switches on when the hob does.
 
 ## Induction cooker FAQs
@@ -103,7 +109,7 @@ It has no open flame, and the glass is heated only by the pan, so it is less lik
 It stops working. A gas stove keeps going, which is one reason many homes keep a gas burner as well.
 
 **Induction or ceramic?**
-Both have a flat glass top. Induction heats the pan directly and only works with iron or steel pans; ceramic heats the glass and works with any pan. Our guide to [induction or ceramic cookers](/buying-guide/which-is-better-induction-or-ceramic-cooker/) compares them in full, and [common induction cooker problems](/buying-guide/induction-cooker-problems/) covers what to expect.
+Both have a flat glass top. Induction heats the pan directly and only works with iron or steel pans; ceramic heats the glass, so a flat, smooth pan works even if it is not magnetic. VATTI''s manuals for its ER3601T and ER5902T ceramic hobs rule out cast iron and rough bases. Our guide to [induction or ceramic cookers](/buying-guide/which-is-better-induction-or-ceramic-cooker/) compares them in full, and [common induction cooker problems](/buying-guide/induction-cooker-problems/) covers what to expect.
 
 ## Final thoughts
 
