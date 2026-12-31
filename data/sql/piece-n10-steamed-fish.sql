@@ -12,7 +12,11 @@
 -- Two recipe cards, so two Recipe JSON-LD nodes. Steam-oven method first, the
 -- wok method in each card's notes. The steam oven settings are named the way
 -- VATTI names them (VA05: low, mid and high steam; VA06: three steaming
--- modes); no oven temperature is given, as no spec sheet states one. Cooking
+-- modes). The highest mode's temperatures are from the instruction manuals
+-- (VA05 p.19, VA06 p.21), added 2026-12-31 in all three editions in place of
+-- a wrong line saying VATTI publishes none; the spec sheets don't state them.
+-- Both manuals list steamed fish under the lowest mode (default 60°C, 50 to
+-- 90°C); the recipe stays on the highest, which its times are for. Cooking
 -- times are kitchen practice for a 600 to 700 g fish, not a VATTI figure.
 -- Calories left NULL rather than estimated.
 --
@@ -72,7 +76,7 @@ Go by the weight of the fish and how thick it is at its thickest point. The time
 | Large whole fish | 700 g to 1 kg | 12 to 15 minutes |
 | Thick grouper (kerapu) | over 1 kg | 15 to 18 minutes |
 
-Check at the low end of the range. Push a fork into a slash at the thickest part, near the head: the flesh should be white all the way through and lift off the bone; if it still looks glassy, give it two more minutes. Slash any fish over 3 cm thick, as above, or the tail dries out before the middle is done. These are kitchen times for the dish, not oven settings: VATTI publishes no steam temperature for either oven.
+Check at the low end of the range. Push a fork into a slash at the thickest part, near the head: the flesh should be white all the way through and lift off the bone; if it still looks glassy, give it two more minutes. Slash any fish over 3 cm thick, as above, or the tail dries out before the middle is done. These are kitchen times for the dish, not VATTI figures. The highest steam mode runs at 110°C by default on the VA05 and 120°C on the VA06, and can be set from 101 to 120°C on both.
 
 **Fillets.** Lay them skin side down in one layer on a plate, on a few slices of ginger. Cut them to the same thickness so they finish together.
 

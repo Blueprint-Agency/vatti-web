@@ -21,8 +21,9 @@
 -- models named are the VA05 and VA06 combi ovens. Every VATTI figure is
 -- product_facet or product_spec: 70 L, 12 and 11 functions, three steam or
 -- humidity levels, the VA06's 1.3 L tank, 68 auto menus, steam rice, steam
--- clean and heat dry. No steam temperature is given, since neither sheet
--- states one. No other brand is named; no price, running cost or installation.
+-- clean and heat dry. No steam temperature is given: the spec sheets state
+-- none, but the instruction manuals do (VA05 p.19, VA06 p.21). No other brand is
+-- named; no price, running cost or installation.
 --
 -- Images: the cover (9110) is the VA06 steam shot (2026/08/va06-steam.webp, a
 -- real product photo) with its two text callouts removed and the frame widened

@@ -58,7 +58,7 @@ Ikut berat ikan dan tebalnya di bahagian paling tebal. Masa di bawah dikira dari
 | Ikan besar, seekor | 700 g hingga 1 kg | 12 hingga 15 minit |
 | Kerapu tebal | lebih 1 kg | 15 hingga 18 minit |
 
-Periksa pada masa paling singkat. Cucuk garpu pada torehan di bahagian paling tebal, dekat kepala: isinya patut putih sepenuhnya dan tertanggal dari tulang; jika masih nampak lutsinar, kukus 2 minit lagi. Toreh ikan yang lebih tebal daripada 3 cm seperti di atas, atau ekornya kering sebelum bahagian tengah masak. Ini masa memasak untuk hidangan ini, bukan tetapan ketuhar: VATTI tidak menerbitkan suhu wap untuk kedua-dua ketuhar.
+Periksa pada masa paling singkat. Cucuk garpu pada torehan di bahagian paling tebal, dekat kepala: isinya patut putih sepenuhnya dan tertanggal dari tulang; jika masih nampak lutsinar, kukus 2 minit lagi. Toreh ikan yang lebih tebal daripada 3 cm seperti di atas, atau ekornya kering sebelum bahagian tengah masak. Ini masa memasak untuk hidangan ini, bukan angka daripada VATTI. Suhu lalai mod stim paling tinggi ialah 110°C pada VA05 dan 120°C pada VA06, dan boleh dilaraskan dari 101 hingga 120°C pada kedua-duanya.
 
 **Fillet ikan.** Susun fillet selapis di atas pinggan, bahagian kulit di bawah, di atas beberapa hirisan halia. Potong sama tebal supaya semuanya masak serentak.
 
