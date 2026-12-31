@@ -58,7 +58,7 @@ Ikan ialah masakan yang paling banyak meyakinkan orang tentang masakan stim. Wap
 
 ### Telur kukus
 
-Telur kukus yang licin bergantung pada haba yang lembut dan stabil, dan tiada air menitis ke permukaannya. Tahap wap yang lebih rendah dan ruang yang tertutup memberi kedua-duanya, dan itulah cara mendapat permukaan licin seperti kaca, bukan berlubang-lubang. [Resepi telur kukus](/ms/resipi/resepi-telur-kukus/) kami memberi nisbah air dan tetapannya.
+Telur kukus yang licin bergantung pada haba yang lembut dan stabil, dan tiada air menitis ke permukaannya. Program telur kukus dan ruang yang tertutup memberi kedua-duanya, dan itulah cara mendapat permukaan licin seperti kaca, bukan berlubang-lubang. [Resepi telur kukus](/ms/resipi/resepi-telur-kukus/) kami memberi nisbah air dan programnya.
 
 ### Pau, dim sum dan kuih
 
