@@ -244,6 +244,20 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh', '2026-12-05',
    'SD 60; 3,600 in January 2026. 黄梨饼做法 110 (590 in January). The schedule''s 黄梨挞 measures 20 and 黄梨塔 40, and Google''s results page for 黄梨挞 opens on a knowledge panel titled 黄梨饼, so the page leads with 黄梨饼 and carries 黄梨挞 in the recipe keywords. 凤梨酥 (880) is the Taiwanese pineapple cake, a different bake, and is not targeted.');
 
+-- N20, induction cookware (content schedule, January 2027). English target,
+-- recorded in the article header too (see piece-n20-induction-cookware.sql):
+-- `induction cookware` 720 (SD 22), Ubersuggest MY en, 2026-12-31; induction pot
+-- 260 (SD 16), induction cookware compatible 260 (SD 18), induction cookware
+-- wok 260 (SD 20). Ceramic vs induction, induction vs gas and induction cooker
+-- problems belong to the three existing guides, which this one links to.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:induction-cookware', 'ms-MY', 'periuk untuk induction cooker', 'kuali untuk induction cooker; periuk induction', NULL, 'competitor',
+   'Ubersuggest MY ms (autocomplete); Firecrawl KL', '2026-12-31',
+   'Unmeasured: periuk untuk induction cooker, periuk induction, kuali induction and kuali induction cooker return no figure. The Malay data measures the English loanwords instead: induction cookware 720 (SD 20), pan for induction cooker 720 (SD 17), pots for induction cooker 320 (SD 23). Autocomplete and every ranking Malay video put periuk or kuali before the English induction cooker, so the page does too. dapur induction (260, SD 17) wants the hob and stays with the hob category page. Page one is TikTok, Facebook, YouTube Shorts and marketplaces, with no full Malay guide.'),
+  ('article:induction-cookware', 'zh-MY', '电磁炉可以用什么锅', '电磁炉适用锅具; 电磁炉锅具', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2026-12-31',
+   'Unmeasured: Ubersuggest MY zh returns no figure for 电磁炉, 电磁炉锅具, 电磁炉适用锅 or the question itself. It is the first autocomplete question for Malaysia, followed by 电磁炉适用锅具, 电磁炉锅标志, 电磁炉锅子大小 and 电磁炉可以用瓦煲吗, and Malaysian and mainland results answer it in those words. The title leads with the question.');
+
 -- The kitchen visualiser (/kitchen-visualiser/, 2026-12-10). A tool, not a
 -- guide: nobody in Malaysia searches for "kitchen visualiser" in any language
 -- (Ubersuggest MY returns no figure in en or ms), so each edition targets the
