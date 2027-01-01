@@ -1834,7 +1834,7 @@ SELECT id, 5, 'product', 'Safety', 'Residual heat warning', 'and overheat cut-of
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size cut-out does the ER3601T need?',
-  'VATTI publishes no dimension drawing or specification panel for this model, so there is no figure on this page to work from. Any [authorised dealer](/store-locations/) has the instruction manual and will measure the opening with you before ordering.'
+  '560 mm wide and 490 mm deep. The hob itself is 580 mm wide and 510 mm deep, so the glass covers the edge of the cut-out. Any [authorised dealer](/store-locations/) will measure the opening with you before ordering.'
   FROM product WHERE slug = 'ceramic-cooker-hob-er3601t';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Is a ceramic hob the same as induction?',
@@ -1872,7 +1872,7 @@ SELECT id, 5, 'product', 'Safety', 'Residual heat warning', 'and overheat cut-of
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size cut-out does the ER5902T need?',
-  'VATTI publishes no dimension drawing for this model. It is a five-zone hob and therefore considerably wider than a two-burner one, so have your dealer measure the opening before ordering.'
+  '880 mm wide and 495 mm deep. The hob itself is 900 mm wide and 510 mm deep, so the glass covers the edge of the cut-out. Have your [dealer](/store-locations/) measure the opening before ordering.'
   FROM product WHERE slug = 'ceramic-cooker-hob-er5902t';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Five zones on a domestic hob: is that useful?',
