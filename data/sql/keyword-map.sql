@@ -219,6 +219,18 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh', '2026-12-05',
    'SD 54. Pulled 2 Dec, confirmed 5 Dec. Page one is an AI Overview, a Taiwanese guide in Traditional characters and two Baidu Zhidao answers: no Malaysian page. The secondary is a FAQ question, not a measured term.');
 
+-- Improvement 36, air fryer, convection oven and air fryer oven (January 2027).
+-- English target, recorded in refresh-air-fryer-oven-2027-01.sql too: `air fryer
+-- vs convection oven` 20, kept because the page ranks for it, with `air fryer
+-- oven` 590 (SD 12) as the added section. Ubersuggest MY en, 2027-01-01.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:air-fryer-vs-convection-oven', 'ms-MY', 'beza air fryer dan oven', 'air fryer oven; perbezaan air fryer dan oven', 30, 'volume',
+   'Ubersuggest MY ms', '2027-01-01',
+   'SD 32, 50 in February; perbezaan air fryer dan oven 10. The first Malay autocomplete term. air fryer oven is 590 (SD 12) in the Malay data, a shopping term, and has its own section. Page one is Facebook groups, TikTok and a retailer blog in English.'),
+  ('article:air-fryer-vs-convection-oven', 'zh-MY', '空气炸锅和烤箱的区别', '空气炸烤箱; 空气炸锅和空气炸烤箱的区别', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured. The first Malaysian autocomplete term for the comparison, and how every ranking Chinese page puts it. 空气炸锅 alone returns no figure either.');
+
 -- Improvement 33, convection or conventional oven (January 2027). English target,
 -- recorded in refresh-convection-oven-2027-01.sql too: `convection oven and
 -- conventional oven` 1,900 (SD 22), Ubersuggest MY en, 2027-01-01.
