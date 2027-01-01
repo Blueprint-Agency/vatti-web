@@ -922,7 +922,7 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 6,
    'What a steam oven asks of you',
-   'The steam side runs from a water tank, 1.3 litres on the VA06, so filling it is part of using it, and the steam system wants descaling on the schedule the manual gives, more often where the water is hard. In return the VA05 and VA06 clean themselves: a steam-clean cycle loosens what is on the walls, and a heat-dry cycle leaves the cavity dry rather than wet.',
+   'The steam side runs from a water tank, 1.3 litres on the VA06, so filling it, and emptying it after every use, is part of using it. The VA05 and VA06 manuals give no descaling schedule, so if you see white scale, [message us](https://wa.me/60123366082). Both also help with the cleaning: wipe up any spills first, then a steam-clean cycle loosens what is on the walls, and a heat-dry cycle leaves the cavity dry rather than wet.',
    NULL, NULL);
 
 -- ── combi oven: why VATTI ──────────────────────────────────────────────────
@@ -953,7 +953,7 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 5,
    'Steam-cleans, then dries itself',
-   'Two auto-clean functions on the VA05 and VA06: steam to loosen what is on the walls, then heat to dry the cavity so it is not left wet. The O7559 has an enamel cavity that wipes clean, and the M626 has an auto-clean function of its own.',
+   'Two auto-clean functions on the VA05 and VA06: steam to loosen what is on the walls, then heat to dry the cavity so it is not left wet. The O7559 has an enamel cavity that wipes clean, and the M626 wipes clean with a damp cloth: its clean function runs only the lamp, fan and turntable.',
    NULL, NULL, 'clean'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 6,
@@ -972,7 +972,7 @@ INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 5,
    'What is the life expectancy of a built-in combi oven?',
-   'Eight to ten years with proper maintenance. Descaling the steam system on schedule is the part people skip, and it is the part that decides whether you get eight or ten.'),
+   'Eight to ten years with proper maintenance. On the steam side, that means emptying the water tank after every use and wiping the cavity dry.'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 6,
    'Is a combi oven a steam oven?',
@@ -988,7 +988,7 @@ INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 9,
    'What maintenance does a combi oven need?',
-   'Regular cleaning, descaling of the steam system, and a look at the door seals. Every three to six months is the right interval for the descale in Malaysian water.'),
+   'Regular cleaning, emptying the water tank after every use, and a look at the door seals. The VA05 and VA06 manuals give no descaling schedule, so if you see white scale, [message us](https://wa.me/60123366082).'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 10,
    'Does a combi oven need water?',

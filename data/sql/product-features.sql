@@ -1600,9 +1600,9 @@ SELECT id, 14, 'split', '68 recipes, already in it',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 15, 'split', 'Auto-clean',
-  'High temperature softens the oil on the cavity walls so it wipes off, instead of being scraped off cold. The picture is the same cavity before and after.',
+  'Steam softens the oil on the cavity walls so it wipes off, instead of being scraped off cold. Wipe up any spills before you start it. The picture is the same cavity before and after.',
   'https://cdn.vattimalaysia.com/2026/08/va06-auto-clean.webp',
-  'The VA06 cavity mid-clean, one half hot and one half clean', 1040, 533
+  'The VA06 cavity in two halves: steam loosening the grease on one side, oil stains on the other', 1040, 533
   FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06';
 
 -- vatti-flexi-hob-c836g -----------------------------------------------------
@@ -1820,17 +1820,17 @@ SELECT id, 6, 'split', 'A probe, for doneness',
   FROM product WHERE slug = 'built-in-combi-oven-va05';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 7, 'split', 'An enamel cavity',
-  'Anti-corrosion and wear-resistant, and smooth enough that what splashes onto it comes off with a cloth rather than a scraper.',
+SELECT id, 7, 'split', 'A stainless steel cavity',
+  'Once it has cooled, oil that splashes onto it comes off with a wet cloth and a neutral detergent rather than a scraper.',
   'https://cdn.vattimalaysia.com/2026/08/va05-enamel.webp',
   'The open VA05 cavity, lit', 790, 796
   FROM product WHERE slug = 'built-in-combi-oven-va05';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 8, 'split', 'It descales and dries itself',
-  'Two maintenance modes, both one key: intelligent descaling runs steam through the system to clear the scale a steam oven accumulates, and intelligent drying takes the water out afterwards so nothing is left standing inside.',
+SELECT id, 8, 'split', 'Steam self-clean, then drying',
+  'Two maintenance functions. Wipe up any spills first, then steam self-clean loosens what is left on the cavity walls so it wipes off, and drying dries the cavity afterwards.',
   'https://cdn.vattimalaysia.com/2026/08/va05-descale.webp',
-  'The VA05 descaling and drying cycles, each labelled', 743, 1377
+  'The VA05 cavity with steam in it, above, and drying, below', 743, 1377
   FROM product WHERE slug = 'built-in-combi-oven-va05';
 
 -- vatti-3-burner-gas-hob-c830g ----------------------------------------------

@@ -479,7 +479,7 @@ Non-stick foil is different. It has a coating on one side, usually the dull side
 
 ## Why you should not line the oven floor with foil
 
-Foil on the floor of the oven blocks heat and airflow, so food cooks unevenly, and at high temperatures it can fuse to the enamel and leave a mark that will not come off. To catch drips, put a baking tray on the lowest shelf instead. An enamel cavity, such as the one in the [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/), wipes clean, which is a better answer to spills than foil. The O7559 has a 75 L capacity, 9 baking functions and its own air fry rack, so you can air fry at full oven size without lining anything. Our guide to [how to clean baking sheets](/tips-tricks/clean-baking-sheets/) covers trays that have already taken a beating.
+Foil on the floor of the oven blocks heat and airflow, so food cooks unevenly, and at high temperatures it can fuse to the enamel and leave a mark that will not come off. To catch drips, put a baking tray on the shelf below the food instead. An enamel cavity, such as the one in the [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/), wipes clean, which is a better answer to spills than foil. The O7559 has a 75 L capacity, 9 baking functions and its own air fry rack, so you can air fry at full oven size without lining anything. Our guide to [how to clean baking sheets](/tips-tricks/clean-baking-sheets/) covers trays that have already taken a beating.
 
 [![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
@@ -499,7 +499,7 @@ For anything that sticks, yes. Baking paper does not react with acidic food and 
 
 ## Final thoughts
 
-To unstick food from aluminium foil, rest it, peel the foil away slowly and use a little water or the fridge for stubborn spots. To stop it happening, oil the foil or put baking paper between the food and the foil. And keep foil off the oven floor; a tray on the bottom shelf does that job better. To see our ovens, start with the [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/).
+To unstick food from aluminium foil, rest it, peel the foil away slowly and use a little water or the fridge for stubborn spots. To stop it happening, oil the foil or put baking paper between the food and the foil. And keep foil off the oven floor; a tray on the shelf below the food does that job better. To see our ovens, start with the [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/).
 
 [Ask us about VATTI ovens on WhatsApp](https://wa.me/60123366082)',
   word_count = 1160,

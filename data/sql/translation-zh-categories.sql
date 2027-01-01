@@ -306,7 +306,7 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    '9-12', '种功能'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 6,
    '蒸烤箱需要您做什么',
-   '蒸汽部分由水箱供水，VA06 的水箱是 1.3 公升，加水是使用的一部分；蒸汽系统也要按说明书的周期除垢，水质较硬的地方要更勤。作为回报，VA05 和 VA06 会自己清洁：蒸汽清洁程序先软化腔壁上的污垢，再以加热烘干程序让腔体保持干爽，不会湿漉漉。',
+   '蒸汽部分由水箱供水，VA06 的水箱是 1.3 公升，加水和每次用完倒空，都是使用的一部分。VA05 和 VA06 的说明书没有列出除垢周期，如果看到白色水垢，请[联系我们](https://wa.me/60123366082)。两款也都有清洁功能：先擦掉溢出的食物和汤汁，再用蒸汽清洁程序软化腔壁上的污垢，最后以加热烘干程序让腔体保持干爽，不会湿漉漉。',
    NULL, NULL);
 
 INSERT INTO category_reason (category_id, lang, position, title, body_md, figure, figure_unit, icon) VALUES
@@ -328,7 +328,7 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    '68', '道菜单', 'smart'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 5,
    '蒸汽清洁，再自行烘干',
-   'VA05 和 VA06 有两种自动清洁功能：先以蒸汽软化腔壁上的污垢，再加热把腔体烘干，不会留下湿气。O7559 采用易擦拭的搪瓷内腔，M626 也有自己的自动清洁功能。',
+   'VA05 和 VA06 有两种自动清洁功能：先以蒸汽软化腔壁上的污垢，再加热把腔体烘干，不会留下湿气。O7559 采用易擦拭的搪瓷内腔，M626 用湿布擦拭即可，它的清洁功能只会亮灯，并让风扇和转盘转动。',
    NULL, NULL, 'clean'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 6,
    '站在旁边也安心的炉门',
@@ -341,7 +341,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
    '凡是会用烤箱的时候，再加上原本要用蒸炉的时候。它能烘、烤、焗、蒸，涵盖厨房一周里对烤箱的大部分需求，从烤全鸡到蒸鱼、蒸饭都行。'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 5,
    '嵌入式蒸烤箱可以用多久？',
-   '保养得当，可用八至十年。按时为蒸汽系统除垢是大家最常忽略的一步，而它正是决定能用八年还是十年的关键。'),
+   '保养得当，可用八至十年。蒸汽部分的保养，就是每次用完倒空水箱，并把腔体擦干。'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 6,
    '蒸烤箱就是蒸箱吗？',
    '它包含了蒸箱。蒸烤箱可以单独或同时使用干热对流与蒸汽，所以专用蒸箱能做的它都能做，还能烘焙。[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 都是蒸烤箱；华帝目前的产品系列没有纯蒸箱。'),
@@ -353,7 +353,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
    '蒸烤箱一般大约从 85°C 到 275°C，低温可以发面，高温可以烤肉。具体数值请查看您所看型号的产品页面。'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 9,
    '蒸烤箱需要怎样保养？',
-   '定期清洁、为蒸汽系统除垢，并检查炉门密封条。以马来西亚的水质，每三至六个月除垢一次最合适。'),
+   '定期清洁、每次用完倒空水箱，并检查炉门密封条。VA05 和 VA06 的说明书没有列出除垢周期，如果看到白色水垢，请[联系我们](https://wa.me/60123366082)。'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'zh-MY', 10,
    '蒸烤箱需要加水吗？',
    '蒸汽功能需要用水。这些型号自带水箱，不必接驳水管，VA06 的水箱是 1.3 公升，所以加水是使用蒸汽功能的一部分。'),

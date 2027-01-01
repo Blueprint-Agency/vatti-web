@@ -1149,7 +1149,7 @@ SELECT id, 4, 'Do I have to learn it before I can use it?',
   FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 5, 'How is the VA06 cleaned?',
-  'An auto-clean cycle takes the cavity hot enough to soften the oil on the walls, and it wipes off after. There is no separate pyrolytic burn and nothing to take out.'
+  'Wipe up any spills first, then run the steam cleaning function: steam softens the oil on the walls, and it wipes off after. A separate function dries the cavity. There is no pyrolytic burn.'
   FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 6, 'How does it compare with the VA05?',
@@ -1271,7 +1271,7 @@ SELECT id, 7, 'How much is the C822G and where can I buy it?',
 -- the VA06 drawing states for the same 595mm body, flagged as such.
 
 UPDATE product SET intro_md =
-  'Seventy litres of steam and bake in one 60cm cavity, with twelve functions: double steam outlets covering the food from every side, four heating elements and a 4D fan behind them, and top and bottom temperatures you can set apart. A food probe stops it when the meat is done, and it descales and dries itself afterwards.'
+  'Seventy litres of steam and bake in one 60cm cavity, with twelve functions: double steam outlets covering the food from every side, four heating elements and a 4D fan behind them, and top and bottom temperatures you can set apart. A food probe stops it when the meat is done, and it has steam self-clean and drying functions for afterwards.'
   WHERE slug = 'built-in-combi-oven-va05';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -1301,7 +1301,7 @@ SELECT id, 3, 'What is independent top and bottom control for?',
   FROM product WHERE slug = 'built-in-combi-oven-va05';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Does a steam oven need descaling?',
-  'Any steam oven does, and this one does it itself: one key runs steam through the system to clear the scale, and a second mode dries the water out afterwards so nothing sits inside between uses.'
+  'The VA05 manual gives no descaling steps or schedule, and it rules out cleaners that contain acid. Empty the water tank after every use, and if you see white scale, [message us](https://wa.me/60123366082) before you put anything in the tank.'
   FROM product WHERE slug = 'built-in-combi-oven-va05';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 5, 'How does the VA05 compare with the VA06?',

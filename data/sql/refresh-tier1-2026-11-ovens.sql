@@ -731,7 +731,7 @@ All five keep the hard-to-reach parts clean automatically, and all five list oil
 
 ## Auto clean in ovens and microwaves
 
-Ovens use auto clean too, in a different way. A pyrolytic oven heats its empty cavity very high to burn grease to ash. A steam clean uses moisture to soften baked-on grime so it wipes off. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens both list two auto clean functions, steam clean and heat dry, so the cavity is cleaned and then dried rather than left damp. The [VATTI M626 built-in microwave](/built-in-microwave-m626/) lists an auto clean function in its 25 litre stainless steel cavity.
+Ovens use auto clean too, in a different way. A pyrolytic oven heats its empty cavity very high to burn grease to ash. A steam clean uses moisture to soften baked-on grime so it wipes off. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens both list two auto clean functions, steam clean and heat dry, so the cavity is cleaned and then dried rather than left damp. The [VATTI M626 built-in microwave](/built-in-microwave-m626/) works differently: its clean function runs only the lamp, fan and turntable for 15 minutes, so you wipe its 25 litre stainless steel cavity with a damp cloth.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)

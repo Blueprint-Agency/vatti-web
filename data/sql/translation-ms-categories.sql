@@ -279,7 +279,7 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    '9-12', 'fungsi'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 6,
    'Apa yang ketuhar stim perlukan daripada anda',
-   'Bahagian stim menggunakan tangki air, 1.3 liter pada VA06, jadi mengisinya ialah sebahagian daripada penggunaan, dan sistem stim perlu dinyahkerak mengikut jadual dalam manual, lebih kerap di kawasan air liat. Sebagai balasan, VA05 dan VA06 membersihkan diri sendiri: kitaran pembersihan stim melonggarkan kotoran pada dinding, dan kitaran pengeringan haba memastikan ruang kering, bukan basah.',
+   'Bahagian stim menggunakan tangki air, 1.3 liter pada VA06, jadi mengisinya, dan mengosongkannya selepas setiap kali guna, ialah sebahagian daripada penggunaan. Manual VA05 dan VA06 tidak memberi jadual menyahkerak, jadi jika nampak kerak putih, [mesej kami](https://wa.me/60123366082). Kedua-duanya juga membantu kerja pembersihan: lap tumpahan dahulu, kemudian kitaran pembersihan stim melonggarkan kotoran pada dinding, dan kitaran pengeringan haba memastikan ruang kering, bukan basah.',
    NULL, NULL);
 
 INSERT INTO category_reason (category_id, lang, position, title, body_md, figure, figure_unit, icon) VALUES
@@ -301,7 +301,7 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    '68', 'menu', 'smart'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 5,
    'Bersih dengan stim, kemudian kering sendiri',
-   'Dua fungsi pembersihan automatik pada VA05 dan VA06: stim untuk melonggarkan kotoran pada dinding, kemudian haba untuk mengeringkan ruang supaya tidak dibiarkan basah. O7559 mempunyai ruang enamel yang mudah dilap, dan M626 mempunyai fungsi pembersihan automatiknya sendiri.',
+   'Dua fungsi pembersihan automatik pada VA05 dan VA06: stim untuk melonggarkan kotoran pada dinding, kemudian haba untuk mengeringkan ruang supaya tidak dibiarkan basah. O7559 mempunyai ruang enamel yang mudah dilap, dan M626 cukup dilap dengan kain lembap: fungsi pembersihannya hanya menghidupkan lampu, kipas dan piring putar.',
    NULL, NULL, 'clean'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 6,
    'Pintu yang selamat untuk berdiri di sebelahnya',
@@ -314,7 +314,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
    'Setiap kali anda menggunakan ketuhar, dan sebagai ganti pengukus juga. Ia membakar, memanggang, menggril dan mengukus, yang meliputi kebanyakan kerja ketuhar dalam seminggu, dari ayam panggang hingga ikan dan nasi kukus.'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 5,
    'Berapa lama jangka hayat ketuhar kombi terbina dalam?',
-   'Lapan hingga sepuluh tahun dengan penjagaan yang betul. Menyahkerak sistem stim mengikut jadual ialah bahagian yang sering dilupakan, dan bahagian itulah yang menentukan sama ada anda mendapat lapan atau sepuluh tahun.'),
+   'Lapan hingga sepuluh tahun dengan penjagaan yang betul. Bagi bahagian stim, ini bermaksud mengosongkan tangki air selepas setiap kali guna dan mengelap ruangnya sehingga kering.'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 6,
    'Adakah ketuhar kombi sama dengan ketuhar stim?',
    'Ia mengandungi satu. Ketuhar kombi menggunakan haba perolakan kering dan stim, secara berasingan atau bersama, jadi ia melakukan semua yang dilakukan ketuhar stim khusus dan boleh membakar juga. [VA05](/built-in-combi-oven-va05/) dan [VA06](/vatti-magic-series-combi-oven-va06/) kedua-duanya ketuhar kombi; rangkaian VATTI sekarang tiada ketuhar stim sahaja.'),
@@ -326,7 +326,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
    'Ketuhar kombi biasanya beroperasi dari sekitar 85°C hingga 275°C, meliputi proses menaikkan doh secara perlahan di hujung bawah dan panggang panas di hujung atas. Semak halaman produk untuk model yang anda lihat.'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 9,
    'Apakah penjagaan yang diperlukan oleh ketuhar kombi?',
-   'Pembersihan berkala, menyahkerak sistem stim, dan memeriksa getah pintu. Setiap tiga hingga enam bulan ialah selang yang sesuai untuk menyahkerak dengan air di Malaysia.'),
+   'Pembersihan berkala, mengosongkan tangki air selepas setiap kali guna, dan memeriksa getah pintu. Manual VA05 dan VA06 tidak memberi jadual menyahkerak, jadi jika nampak kerak putih, [mesej kami](https://wa.me/60123366082).'),
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 'ms-MY', 10,
    'Adakah ketuhar kombi memerlukan air?',
    'Ya, untuk bahagian stim. Model ini mempunyai tangki sendiri dan tidak memerlukan sambungan paip, 1.3 liter pada VA06, jadi mengisinya ialah sebahagian daripada penggunaan fungsi stim.'),
