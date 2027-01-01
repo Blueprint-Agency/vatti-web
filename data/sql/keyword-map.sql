@@ -292,6 +292,17 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2026-12-31',
    'Unmeasured: Ubersuggest MY zh returns no figure for 电磁炉, 电磁炉锅具, 电磁炉适用锅 or the question itself. It is the first autocomplete question for Malaysia, followed by 电磁炉适用锅具, 电磁炉锅标志, 电磁炉锅子大小 and 电磁炉可以用瓦煲吗, and Malaysian and mainland results answer it in those words. The title leads with the question.');
 
+-- Electric hob category page (owner, 1 January 2027; draft). English target, in
+-- second-category-electric-hob.sql: `electric hob` 320 (SD 10), Ubersuggest MY en,
+-- 2027-01-01. The gas hob page keeps `gas hob malaysia` and `dapur gas`.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('category:electric-hob-in-malaysia', 'ms-MY', 'dapur elektrik', 'dapur elektrik terbina dalam; gas atau elektrik', 1300, 'volume',
+   'Ubersuggest MY ms', '2027-01-01',
+   'SD 19. Covers portable cookers too: marketplaces, a fuel company''s gas or electric article and weak best-of lists rank. VATTI sells built-in hobs only, so the page says so first and answers gas or electric. beza dapur elektrik dan induction (10) stays with the guide.'),
+  ('category:electric-hob-in-malaysia', 'zh-MY', '电炉', '嵌入式电炉; 电陶炉', 480, 'volume',
+   'Ubersuggest MY zh; Firecrawl KL', '2027-01-01',
+   'SD 62; 电陶炉 210 (SD 60), 嵌入式电陶炉 10. Hard, and the results are shop posts and marketplaces. Malaysian sellers title built-in models 嵌入式电炉. 电炉和电磁炉的区别 (70) stays with the guide.');
+
 -- N22, how to clean an oven (content schedule, January 2027). English target,
 -- recorded in the article header too (see piece-n22-how-to-clean-an-oven.sql):
 -- `clean oven` 260 (SD 28), Ubersuggest MY en, 2027-01-01; clean oven with
