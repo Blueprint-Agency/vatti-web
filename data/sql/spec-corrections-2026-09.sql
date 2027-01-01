@@ -125,7 +125,7 @@ INSERT INTO product_spec (product_id, position, spec_key, spec_value, raw_text) 
 -- rather than reordered: the existing seven are unchanged and correct.
 -- ---------------------------------------------------------------------------
 INSERT INTO product_spec (product_id, position, spec_key, spec_value, raw_text) VALUES
-  (37, 8, NULL, NULL, 'Auto clean function'),
+  (37, 8, NULL, NULL, 'Auto clean function (runs only the lamp, fan and turntable)'),
   (37, 9, NULL, NULL, '8 Auto cooking menu');
 
 -- ---------------------------------------------------------------------------

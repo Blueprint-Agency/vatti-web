@@ -93,7 +93,7 @@ Inilah yang ditambah ketuhar kombi berbanding ketuhar stim. **Stim-panggang** me
 - **Tahap wap.** Masakan yang berbeza memerlukan jumlah wap yang berbeza. Kedua-dua ketuhar kombi VATTI ada tiga: VA05 ada mod stim rendah, sederhana dan tinggi, dan VA06 ada tiga tahap kelembapan.
 - **Kapasiti.** Keluarga yang mengukus beberapa masakan serentak memerlukan ruang untuk lebih daripada satu dulang. Kedua-dua model memuatkan 70 L.
 - **Tangki air.** Ia menentukan berapa lama ketuhar boleh mengukus sebelum diisi semula. VA06 ada tangki 1.3 L.
-- **Pembersihan dan penyahkerakan.** Wap meninggalkan air dan, lama-kelamaan, kerak. Kedua-dua model ada dua fungsi pembersihan automatik, cuci stim dan kering haba, jadi ruang ketuhar dibersihkan dan dikeringkan, bukan dibiarkan lembap.
+- **Pembersihan dan kerak kapur.** Wap meninggalkan air dan, lama-kelamaan, kerak kapur. Kedua-dua model ada dua fungsi pembersihan automatik: cuci stim melonggarkan minyak, dan kering haba mengeringkan ruang ketuhar supaya tidak lembap. Kedua-dua manual tidak menyatakan fungsi ini menanggalkan kerak kapur dan tidak memberi langkah menanggalkannya, malah melarang pencuci berasid. Jika nampak kerak putih, [hantar gambar kepada kami](https://wa.me/60123366082).
 - **Menu automatik.** Kedua-duanya ada 68 menu masakan automatik, cara paling mudah untuk mempelajari ketuhar pada minggu pertama.
 
 ## Ketuhar kombi VATTI dengan fungsi stim

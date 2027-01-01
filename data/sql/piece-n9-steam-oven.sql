@@ -115,7 +115,7 @@ This is what a combi oven adds over a steam oven. **Steam-grill** roasts with st
 - **Steam levels.** Different dishes want different amounts of steam. Both VATTI combi ovens have three: the VA05 has low, mid and high steam modes, and the VA06 has three humidity levels.
 - **Capacity.** A family steaming several dishes at once needs room for more than one tray. Both models hold 70 L.
 - **The water tank.** It sets how long the oven can steam before a refill. The VA06 has a 1.3 L tank.
-- **Cleaning and descaling.** Steam leaves water and, over time, scale. Both models have two auto clean functions, steam clean and heat dry, so the cavity is cleaned and dried rather than left damp.
+- **Cleaning and scale.** Steam leaves water and, over time, scale. Both models have two auto clean functions: steam clean loosens grease, and heat dry leaves the cavity dry rather than damp. Neither manual says they remove scale or gives descaling steps, and both rule out acid cleaners. If you see white scale, [send us a photo](https://wa.me/60123366082).
 - **Auto menus.** Both have 68 auto cooking menus, which is the easiest way to learn the oven in the first week.
 
 ## VATTI combi ovens with steam

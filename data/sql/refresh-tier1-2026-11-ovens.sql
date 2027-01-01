@@ -174,7 +174,7 @@ UPDATE article SET
 ### Quick answer
 
 - **Two horizontal lines:** conventional or bake mode, top and bottom heat with no fan, for cakes, bread and single roasts.
-- **Fan in a circle:** convection or fan mode, hot air blown around the cavity, for cookies and several trays at once.
+- **Fan in a circle:** convection or fan mode, hot air blown around the cavity, for cookies and two trays at once.
 - **Fan with a line underneath:** fan plus bottom heat, the pizza symbol, for crisp bases.
 - **Zigzag line at the top:** the grill, called broil on American ovens, full power from above, for toast, cheese and thin cuts.
 - **One line at the bottom:** bottom heat only, for finishing a pale base or keeping a dish warm.
@@ -206,7 +206,7 @@ Use it for cakes, sponges, cheesecakes, bread and pastries, and for a single roa
 
 ## Fan oven symbol: a fan in a circle
 
-The fan symbol, also labelled convection, shows a fan inside a circle. A heating element around the fan at the back of the oven warms the air and the fan pushes it around the cavity. Every shelf gets the same temperature, so three trays of cookies colour evenly at once.
+The fan symbol, also labelled convection, shows a fan inside a circle. A heating element around the fan at the back of the oven warms the air and the fan pushes it around the cavity. Every shelf gets the same temperature, so two trays of cookies colour evenly at once. Two is the most the VATTI O7559 manual allows.
 
 Fan mode cooks faster and browns more, so lower the temperature by 10 to 20°C from a recipe written for a conventional oven. It suits cookies, biscuits, roast vegetables and anything on more than one tray. It does not suit a delicate sponge, which sets on the outside before it has finished rising. The cookie section below gives the setting for each kind of cookie. For when to use the fan on other dishes, see [convection oven vs conventional oven](/buying-guide/convection-oven-or-regular-oven/).
 
@@ -279,7 +279,7 @@ Match the mode to the dish before you touch the temperature. The mode decides wh
 | Dish | Symbol | Note |
 | --- | --- | --- |
 | Cakes, sponges, pastries | Two lines (conventional) | Middle rack |
-| Cookies, two or three trays | Fan | 10 to 20°C lower |
+| Cookies, two trays | Fan | 10 to 20°C lower |
 | Pizza, quiche, tarts | Fan with bottom heat | Lower rack |
 | A single roast | Conventional or fan | Grill for a few minutes at the end for colour |
 | Gratins and finishing | Top heat or grill | Watch closely |
@@ -293,7 +293,7 @@ The fan symbol suits most cookies: the moving air colours every cookie on every 
 
 | Cookies | Symbol | Note |
 | --- | --- | --- |
-| Two or three trays | Fan | 10 to 20°C below the recipe |
+| Two trays | Fan | 10 to 20°C below the recipe |
 | One tray of thin or delicate cookies | Conventional (two lines) | Middle rack |
 | Thick, chunky cookies | Fan | Check from halfway |
 | Shortbread or biscotti | Bottom heat, to finish | Firms the base |
@@ -333,7 +333,7 @@ The plain fan is convection. The fan with a line underneath adds the bottom elem
 A zigzag line at the top of the square, the setting American ovens call broil. A full zigzag is the full grill, a shorter one is the part grill, and a zigzag with a fan is fan grill, which cooks thicker food through before the top burns.
 
 **Which oven symbol is best for cookies?**
-The fan symbol, with the temperature 10 to 20°C below a conventional recipe, for even colour across one or several trays. Use conventional heat, the two lines, for a single tray of thin or delicate cookies.
+The fan symbol, with the temperature 10 to 20°C below a conventional recipe, for even colour across one or two trays. Use conventional heat, the two lines, for a single tray of thin or delicate cookies.
 
 [Ask us about oven modes](https://wa.me/60123366082)'
 WHERE path = 'tips-tricks/oven-symbols-and-meanings' AND lang = 'en-MY';
@@ -352,7 +352,7 @@ UPDATE article SET
 
 - **The bake symbol:** two horizontal lines, top and bottom, also called conventional, static or top and bottom heat.
 - **Where to put the cake:** on the middle rack, with the tin centred.
-- **Fan symbol:** a fan in a circle, only for cupcakes, thin layers and several trays, set 10 to 20°C lower.
+- **Fan symbol:** a fan in a circle, only for cupcakes, thin layers and two trays, set 10 to 20°C lower.
 - **Cheesecake:** the single bottom line, or the two lines at about 150°C.
 - **Never for cakes:** the zigzag grill line, which burns the top and leaves the middle raw.
 
@@ -377,7 +377,7 @@ Use it for sponges, butter cakes, pound cakes, brownies, loaf cakes, banana brea
 
 ## The fan symbol: when it works and when it does not
 
-The fan symbol circulates hot air, so every shelf bakes at the same temperature. That suits two or three trays of cupcakes, thin sheet cakes and cookies. It is the wrong choice for a tall sponge: the moving air sets the surface before the centre has risen, and the cake domes, cracks or sinks. If a recipe gives a conventional temperature and you use the fan, lower it by 10 to 20°C. For biscuits, our [oven symbols guide](/tips-tricks/oven-symbols-and-meanings/) has a section on cookies. For other dishes, see [when to use the fan](/buying-guide/convection-oven-or-regular-oven/).
+The fan symbol circulates hot air, so every shelf bakes at the same temperature. That suits two trays of cupcakes, thin sheet cakes and cookies. It is the wrong choice for a tall sponge: the moving air sets the surface before the centre has risen, and the cake domes, cracks or sinks. If a recipe gives a conventional temperature and you use the fan, lower it by 10 to 20°C. For biscuits, our [oven symbols guide](/tips-tricks/oven-symbols-and-meanings/) has a section on cookies. For other dishes, see [when to use the fan](/buying-guide/convection-oven-or-regular-oven/).
 
 ## Bottom heat: cheesecakes and pale bases
 
@@ -421,7 +421,7 @@ A VATTI spec sheet counts an oven''s modes rather than drawing them, and each mo
 Two horizontal lines, one at the top of the square and one at the bottom. In a manual it is called bake, conventional, static or top and bottom heat, and it runs both elements with no fan.
 
 **Can I use fan mode instead of conventional for a cake?**
-For cupcakes, thin layers and several trays, yes, at 10 to 20°C lower. For a tall sponge or a rich butter cake, no: the moving air sets the top before the cake has risen.
+For cupcakes, thin layers and two trays, yes, at 10 to 20°C lower. For a tall sponge or a rich butter cake, no: the moving air sets the top before the cake has risen.
 
 **What if my oven has a cake symbol?**
 Use it for ordinary recipes. It is usually conventional heat at a preset temperature, so it suits most cakes; the manual gives the temperature it uses.

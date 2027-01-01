@@ -124,7 +124,7 @@ A microwave with a grill closes part of the gap. The [VATTI M626](/built-in-micr
 - **Grill, 1,200 W:** browns and crisps the surface, the part a microwave cannot do.
 - **Combi, microwave and grill together:** the microwave heats the food through while the grill browns the top, so a lasagna, a gratin or last night''s fried chicken comes out hot and browned rather than pale and soft.
 
-It holds 25 litres in a stainless steel cavity, has 8 auto cooking menus, a 60 minute timer, a full digital touch screen and a handle-free door, and an auto clean function. If the cavity is already burnt on, see [how to clean a burnt microwave](/tips-tricks/how-to-clean-a-burnt-microwave-oven/).
+It holds 25 litres in a stainless steel cavity, has 8 auto cooking menus, a 60 minute timer, a full digital touch screen and a handle-free door, and an auto clean function that runs only the lamp, fan and turntable. If the cavity is already burnt on, see [how to clean a burnt microwave](/tips-tricks/how-to-clean-a-burnt-microwave-oven/).
 
 What the grill does not do is bake. The M626 lists a microwave, a grill and the combi mode, and no convection or baking function, so cakes, bread and a whole roast still belong in an oven.
 

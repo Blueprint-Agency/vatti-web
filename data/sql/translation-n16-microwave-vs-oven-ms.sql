@@ -90,7 +90,7 @@ Microwave dengan gril merapatkan sebahagian jurang itu. [VATTI M626](/built-in-m
 - **Gril, 1,200 W:** menjadikan permukaan perang dan rangup, bahagian yang tidak dapat dilakukan microwave.
 - **Kombi, microwave dan gril serentak:** microwave memanaskan makanan hingga ke dalam sementara gril menjadikan bahagian atas perang, jadi lasagna, gratin atau ayam goreng semalam keluar panas dan perang, bukan pucat dan lembik.
 
-Ia memuatkan 25 liter dalam ruang keluli tahan karat, ada 8 menu masakan automatik, pemasa 60 minit, skrin sentuh digital penuh, pintu tanpa pemegang dan fungsi pembersihan automatik. Untuk ruang yang sudah terlalu kotor, lihat [cara membersihkan microwave yang hangus](/tips-tricks/how-to-clean-a-burnt-microwave-oven/) (dalam bahasa Inggeris).
+Ia memuatkan 25 liter dalam ruang keluli tahan karat, ada 8 menu masakan automatik, pemasa 60 minit, skrin sentuh digital penuh, pintu tanpa pemegang dan fungsi pembersihan automatik yang hanya menghidupkan lampu, kipas dan piring putar. Untuk ruang yang sudah terlalu kotor, lihat [cara membersihkan microwave yang hangus](/tips-tricks/how-to-clean-a-burnt-microwave-oven/) (dalam bahasa Inggeris).
 
 Apa yang gril tidak lakukan ialah membakar. M626 menyenaraikan microwave, gril dan mod kombi, dan tiada fungsi konveksi atau membakar, jadi kek, roti dan ayam panggang seekor masih tempatnya di dalam oven.
 
