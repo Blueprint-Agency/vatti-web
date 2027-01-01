@@ -224,7 +224,7 @@ Both are a flat sheet of glass and wipe clean. The catch on both is that sugar o
 
 ## Safety
 
-Both stay hot after switching off and both should show a residual heat warning until the glass cools. Look for a child lock and an overheat cut-off too; the VATTI ceramic hobs carry all three. Neither has an open flame or produces combustion gases, which is a point in their favour in a small or poorly ventilated kitchen.
+Both stay hot after switching off and both should show a residual heat warning. Take care even after the light is out, because the glass can still be hot. Look for a child lock and an overheat cut-off too; the VATTI ceramic hobs carry all three. Neither has an open flame or produces combustion gases, which is a point in their favour in a small or poorly ventilated kitchen.
 
 ## Energy efficiency
 
@@ -389,6 +389,8 @@ WHERE path = 'buying-guide/is-infrared-gas-stove-good' AND lang = 'en-MY';
 UPDATE article SET
   title = 'Induction vs Ceramic Hob: Which Cooker Is Better?',
   h1 = 'Induction or Ceramic Cooker: Which Is Better?',
+  featured_image_id = 9079,
+  featured_image_alt = 'A VATTI VH-IC9-LA hob seen from above, with an induction zone on the left and a ceramic zone on the right.',
   meta_description = 'Induction is faster and more efficient, with cooler glass. A ceramic cooker is silent and needs no magnetic pan. Compared on speed, safety, pans and cleaning.',
   word_count = 1590,
   reading_minutes = 8,
@@ -428,7 +430,7 @@ A **ceramic hob** has a radiant coil, a ribbon element that glows red under the 
 
 ## Speed and energy efficiency
 
-Induction transfers most of its energy straight into the pan, so water boils in roughly half the time a ceramic hob takes and the kitchen stays cooler while it does it. A ceramic hob loses a share of its heat into the glass and the air around it.
+Induction transfers most of its energy straight into the pan, so water boils sooner and the kitchen stays cooler while it does it. In tests by Which?, the UK consumer body, a large pan of water took 4.57 minutes on average on induction and 7.60 minutes on a ceramic hob. Our [induction vs electric guide](/buying-guide/difference-between-induction-and-electric-cooker/) gives the source. A ceramic hob loses a share of its heat into the glass and the air around it.
 
 ## Temperature control and cooking feel
 
@@ -487,7 +489,7 @@ Choose **ceramic** if you want:
 
 VATTI makes both kinds. The [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) pairs an induction zone of 2,000 W (2,300 W on boost) with a ceramic zone of 1,000 to 2,200 W on one glass top, so you can use each side of this comparison in one hob, with a child lock, residual heat warning and overheat cut-off. The [ER3601T](/ceramic-cooker-hob-er3601t/) is ceramic throughout, with three zones, and the [ER5902T](/ceramic-cooker-hob-er5902t/) has five zones on a 900 mm top, two of them dual zones.
 
-[![VATTI VH-IC9-LA induction and ceramic hob](https://cdn.vattimalaysia.com/2026/08/vatti-cooker-hob-vh-ic09al-front.webp)](/vatti-cooker-hob-vh-ic9-la/)
+[![VATTI VH-IC9-LA hob set into a stone kitchen island](https://cdn.vattimalaysia.com/2026/11/vh-ic9-la-hob.webp)](/vatti-cooker-hob-vh-ic9-la/)
 [![VATTI ER3601T ceramic hob](https://cdn.vattimalaysia.com/2024/08/Top-front-View-On.webp)](/ceramic-cooker-hob-er3601t/)
 [![VATTI ER5902T ceramic hob](https://cdn.vattimalaysia.com/2024/08/Ceramic-cooker-Hob-ER5902T.webp)](/ceramic-cooker-hob-er5902t/)
 
