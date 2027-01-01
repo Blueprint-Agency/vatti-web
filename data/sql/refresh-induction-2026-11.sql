@@ -46,7 +46,7 @@ UPDATE article SET
 
 ## How an induction cooker works
 
-Under the glass of an induction cooker is a coil. When you switch it on, the coil makes a magnetic field that heats the base of an iron or steel pan directly. The glass itself is not the heater: it gets warm only from the pan sitting on it. That is why induction responds quickly when you turn it up or down, and why the kitchen stays cooler than with a flame.
+Under the glass of an induction cooker is a coil. When you switch it on, the coil makes a magnetic field that heats the base of an iron or steel pan directly. The glass itself is not the heater: it gets hot only from the pan sitting on it. That is why induction responds quickly when you turn it up or down, and why the kitchen stays cooler than with a flame.
 
 A gas stove burns gas under the pan. You see the heat, you adjust it by eye, and the flame wraps around the sides of a round-bottomed wok. Some of that heat goes into the room rather than the pan.
 
@@ -103,7 +103,7 @@ For simmering, boiling, soups, curries and shallow frying, yes. For high-heat wo
 Only a flat-bottomed wok with an iron or steel base. It will heat, but you cannot toss it in the air without the heat cutting out.
 
 **Is an induction cooker safer than a gas stove?**
-It has no open flame, and the glass is heated only by the pan, so it is less likely to start a fire. The surface is still hot after cooking; a residual heat warning, like the one on the VH-IC9-LA, tells you when.
+It has no open flame, and the glass is heated only by the pan, so it is less likely to start a fire. The surface is still hot after cooking and can burn. A residual heat warning, like the one on the VH-IC9-LA, helps, but take care even after the light is out.
 
 **What happens to an induction cooker in a power cut?**
 It stops working. A gas stove keeps going, which is one reason many homes keep a gas burner as well.

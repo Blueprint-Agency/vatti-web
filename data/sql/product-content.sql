@@ -1838,7 +1838,7 @@ SELECT id, 1, 'What size cut-out does the ER3601T need?',
   FROM product WHERE slug = 'ceramic-cooker-hob-er3601t';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Is a ceramic hob the same as induction?',
-  'No. A ceramic hob heats an element under the glass, which then heats the pan, so it works with any pan and stays hot after it is switched off, which is what the residual heat warning is for. An induction hob heats the pan itself and needs magnetic cookware. Ceramic is the simpler and cheaper of the two.'
+  'No. A ceramic hob heats an element under the glass, which then heats the pan, so a flat, smooth pan works even if it is not magnetic. Do not use cast iron or a pan with a rough base: the manual says they scratch the hob. The glass stays hot after it is switched off, which is what the residual heat warning is for. An induction hob heats the pan itself and needs magnetic cookware. Ceramic is the simpler and cheaper of the two.'
   FROM product WHERE slug = 'ceramic-cooker-hob-er3601t';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What is a dual zone for?',

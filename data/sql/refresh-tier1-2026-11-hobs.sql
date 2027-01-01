@@ -162,6 +162,9 @@ An infrared gas stove is worth it if you cook the way most Malaysian kitchens do
 WHERE path = 'buying-guide/is-an-infrared-gas-stove-worth-it' AND lang = 'en-MY';
 
 -- 2 ------------------------------------------------------------------------
+-- Corrected 2027-01-01: "any flat-based pan" is wrong for VATTI's ceramic hobs.
+-- Section 7 of the ER3601T and ER5902T manuals rules out cast iron and rough
+-- bottoms. modified_at is unchanged: corrected sentences are not a refresh.
 UPDATE article SET
   title = 'Ceramic Cooker vs Infrared Cooker: The Difference Explained',
   h1 = 'Ceramic Cooker vs Infrared Cooker: What Is the Difference?',
@@ -173,7 +176,7 @@ UPDATE article SET
 
 ### Quick answer
 
-- **What they share:** Both heat a pan through a glass-ceramic top with an electric element underneath, and both take any flat-based pan.
+- **What they share:** Both heat a pan through a glass-ceramic top with an electric element underneath, and both take flat, smooth pans with no magnet needed.
 - **Ceramic cooker:** Uses a radiant coil under the glass that heats steadily and is found mostly on built-in hobs.
 - **Infrared cooker:** Uses a halogen lamp or a hotter radiant element that glows almost instantly, so it heats and responds a little faster.
 - **Which to choose:** Infrared for the quicker response, ceramic for a simple built-in hob; the bigger decision is either of them against induction.
@@ -193,7 +196,7 @@ The VATTI [ER3601T](/ceramic-cooker-hob-er3601t/) is a three-zone ceramic hob of
 
 ## How an electric infrared cooker works
 
-The element is designed to run hotter and radiate more. In a halogen cooker it is a quartz-halogen lamp that reaches full glow almost instantly; in others it is a high-temperature radiant element. Because more of the heat arrives as radiation through the glass rather than conduction, the pan warms faster and the cooker responds more quickly to the control. Portable single-zone "infrared cookers" sold in Malaysia are usually this type, and they are popular because, unlike induction, they take any pot.
+The element is designed to run hotter and radiate more. In a halogen cooker it is a quartz-halogen lamp that reaches full glow almost instantly; in others it is a high-temperature radiant element. Because more of the heat arrives as radiation through the glass rather than conduction, the pan warms faster and the cooker responds more quickly to the control. Portable single-zone "infrared cookers" sold in Malaysia are usually this type, and they are popular because, unlike induction, they do not need a magnetic pot.
 
 ## Ceramic vs infrared at a glance
 
@@ -202,7 +205,7 @@ The element is designed to run hotter and radiate more. In a halogen cooker it i
 | Heat source | Radiant coil under glass | Halogen lamp or high-temperature element under glass |
 | Time to heat | Moderate | Fast, glows almost instantly |
 | Response to the control | Slow, with lag | Quicker, still some lag |
-| Cookware | Any flat-based pan | Any flat-based pan |
+| Cookware | Flat, smooth base, no magnet needed; not cast iron | Flat, smooth base, no magnet needed; check its manual for cast iron |
 | Surface after cooking | Stays hot for a while | Stays hot for a while |
 | Energy efficiency | Moderate | Slightly better |
 | Where sold | Built-in hobs | Portable cooktops and some built-ins |
@@ -213,7 +216,7 @@ The infrared cooker is quicker to heat and quicker to react, because its element
 
 ## Cookware
 
-This is where both beat induction. A ceramic or infrared cooker heats any flat-based pan: aluminium, copper, glass, clay, stainless of any kind. There is no magnet test. A round-bottomed wok does not sit well on either, so wok cooks should look at gas.
+This is where both beat induction. A ceramic or infrared cooker heats flat, smooth pans whether or not they are magnetic: aluminium, copper, stainless of any kind. There is no magnet test. There are limits: VATTI''s manuals for the ER3601T and ER5902T ceramic hobs say never to use cast iron or a pan with a rough bottom, because they scratch the hob. For an infrared cooker, check its own manual. Use a glass or clay pot only if its maker marks it for ceramic hobs. A round-bottomed wok does not sit well on either, so wok cooks should look at gas.
 
 ## Cleaning
 
@@ -229,12 +232,12 @@ An infrared element loses a little less heat than a coil, so slightly more of it
 
 ## Which should you buy?
 
-- **Ceramic:** If you want a built-in electric hob and want to keep your existing pans. The ER3601T and ER5902T are this.
+- **Ceramic:** If you want a built-in electric hob and want to keep flat, smooth pans that are not magnetic. The ER3601T and ER5902T are this.
 - **Electric infrared:** If you want the faster response of the two and are looking at a portable cooktop, or a built-in that offers it.
 - **Induction:** If speed, efficiency and a cooler surface matter more than cookware freedom.
 - **Gas:** If the wok is the centre of your kitchen. See [infrared burner vs gas burner](/buying-guide/is-infrared-gas-stove-good/) for that decision.
 
-If you cannot decide between the electric types, the VATTI [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) puts an induction zone of 2,000 W (2,300 W on boost) beside a ceramic zone of 1,000 to 2,200 W on one 750 mm glass top, so the ceramic side still takes any flat pan.
+If you cannot decide between the electric types, the VATTI [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) puts an induction zone of 2,000 W (2,300 W on boost) beside a ceramic zone of 1,000 to 2,200 W on one 750 mm glass top, so the ceramic side still takes flat, smooth pans that are not magnetic.
 
 [![VATTI VH-IC9-LA induction and ceramic hob](https://cdn.vattimalaysia.com/2026/08/vatti-cooker-hob-vh-ic09al-front.webp)](/vatti-cooker-hob-vh-ic9-la/)
 
@@ -244,13 +247,13 @@ If you cannot decide between the electric types, the VATTI [VH-IC9-LA](/vatti-co
 Nearly. Both heat through glass-ceramic; the infrared version uses a hotter, faster element. Some sellers use the two names interchangeably.
 
 **Is an infrared cooker the same as an induction cooker?**
-No. Induction heats the pan with a magnetic field and needs a magnetic pan. An infrared cooker heats the glass with an element and takes any pan.
+No. Induction heats the pan with a magnetic field and needs a magnetic pan. An infrared cooker heats the glass with an element, so a flat, smooth pan works even if it is not magnetic.
 
 **Is an infrared cooker energy efficient?**
 More than a plain electric plate and slightly more than a ceramic coil, but less than induction.
 
 **Can I use a wok on a ceramic or infrared cooker?**
-A flat-bottomed wok, yes. A round-bottomed wok will not make good contact with the glass, so it is better on gas.
+A wok with a flat, smooth base, yes, unless it is cast iron. A round-bottomed wok will not make good contact with the glass, so it is better on gas.
 
 **Which is safer, ceramic or infrared?**
 They are alike. Both stay hot after use, both should show a residual heat warning, and neither has a flame.
@@ -379,10 +382,14 @@ WHERE path = 'buying-guide/is-infrared-gas-stove-good' AND lang = 'en-MY';
 -- iron included. Section 7 of the ER3601T and ER5902T manuals says to use only
 -- pans suitable for electric cooking and never cast iron or a rough bottom.
 -- modified_at is unchanged: corrected sentences are not a refresh.
+-- Same day, second correction: the page said induction glass will not burn a hand
+-- a minute after cooking. No source, and unsafe. The heat light is not a promise
+-- either: section 7, item 2 of both manuals (hobs with knobs) has it go out just
+-- below 70 C, and 7.1.6 (touch controls) only says a flashing symbol means the zone is still very hot.
 UPDATE article SET
   title = 'Induction vs Ceramic Hob: Which Cooker Is Better?',
   h1 = 'Induction or Ceramic Cooker: Which Is Better?',
-  meta_description = 'Induction is faster, more efficient and cooler to touch. A ceramic cooker is silent and needs no magnetic pan. Compared on speed, safety, pans and cleaning.',
+  meta_description = 'Induction is faster and more efficient, with cooler glass. A ceramic cooker is silent and needs no magnetic pan. Compared on speed, safety, pans and cleaning.',
   word_count = 1590,
   reading_minutes = 8,
   modified_at = '2026-11-05T22:00:00+08:00',
@@ -392,7 +399,7 @@ UPDATE article SET
 
 - **Better overall:** Induction, for most homes: it boils faster, wastes less energy, responds instantly and keeps the glass cooler.
 - **When ceramic wins:** If you want to keep flat aluminium or copper pans, or glass and clay pots marked for ceramic hobs, because a ceramic cooker does not need a magnetic pan.
-- **Safer:** Induction, because the glass only warms from the pan and most zones switch off when the pan is lifted.
+- **Safer:** Induction, because the glass is heated only by the pan and most zones switch off when the pan is lifted.
 - **Easier to clean:** Induction, because spills land on cooler glass and do not bake on.
 - **Both in one:** A hob with one induction zone and one ceramic zone lets you use either kind of pan.
 
@@ -402,7 +409,7 @@ UPDATE article SET
 
 ## How each one makes heat
 
-An **induction hob** has a copper coil under the glass. Switch it on and the coil produces a magnetic field. Put a pan with a magnetic base on top and the field induces a current in the base of the pan, and that current heats the metal. The glass itself is not heated; it only picks up warmth from the pan sitting on it.
+An **induction hob** has a copper coil under the glass. Switch it on and the coil produces a magnetic field. Put a pan with a magnetic base on top and the field induces a current in the base of the pan, and that current heats the metal. The coil does not heat the glass; the glass gets hot from the pan sitting on it.
 
 A **ceramic hob** has a radiant coil, a ribbon element that glows red under the glass. The coil heats the glass, and the glass heats the pan. It works like a traditional electric plate hidden under a smooth surface. Our guide to [induction and electric cookers](/buying-guide/difference-between-induction-and-electric-cooker/) covers the solid plate kind too.
 
@@ -414,7 +421,7 @@ A **ceramic hob** has a radiant coil, a ribbon element that glows red under the 
 | Time to boil water | Faster | Slower, the glass heats first |
 | Heat reaching the pan | Most of it, the pan itself is heated | Less, some is lost warming the glass |
 | Response to a setting change | Instant | Slow, with lag both ways |
-| Surface after cooking | Warm, cools in minutes | Hot for 15 to 30 minutes |
+| Surface after cooking | Heated by the pan, usually cools sooner, can still burn | Stays hot for longer, can burn |
 | Cookware | Magnetic base only | Flat, smooth base, no magnet needed; not cast iron |
 | Noise | Faint hum or fan on high power | Silent |
 | Safety | Pan detection, no red-hot surface | Residual heat indicator, glass stays hot |
@@ -441,7 +448,7 @@ Put a non-magnetic pan on an induction hob and nothing happens: the zone shows a
 
 ## Safety: is ceramic or induction safer?
 
-Induction is the safer of the two. The glass only warms from contact with the pan, so a hand placed on the surface a minute after cooking will not be burned. Most zones switch off automatically when the pan is lifted away. Ceramic glass stays hot long after the element goes off, which is why ceramic hobs have a residual heat indicator that stays on until the surface cools. Both types usually offer a child lock and an auto-off timer, but check the model.
+Induction is the safer of the two. The glass is heated by the pan, so it usually cools sooner than a ceramic zone, but it can still burn. Do not touch it, and wait until the residual heat light is out before you wipe it. Take care even then, because the light can go out while the glass is still hot. Most zones switch off automatically when the pan is lifted away. Ceramic glass stays hot long after the element goes off, which is why ceramic hobs have a residual heat indicator. Both types usually offer a child lock and an auto-off timer, but check the model.
 
 ## Lifespan
 
@@ -469,7 +476,7 @@ Choose **induction** if you want:
 
 - **Speed:** Fast boiling and instant control.
 - **Efficiency:** More of the energy going into the pan.
-- **A cooler surface:** Glass that is safe to touch soon after cooking.
+- **A cooler surface:** Glass that usually cools sooner than a ceramic zone, though it can still burn.
 - **Easy cleaning:** Spills that wipe off rather than bake on.
 
 Choose **ceramic** if you want:
