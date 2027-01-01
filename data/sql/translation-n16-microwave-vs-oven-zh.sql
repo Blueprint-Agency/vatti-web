@@ -116,7 +116,7 @@ VATTI 华帝的三款嵌入式烤箱都没有微波功能。它们用发热管�
 | [VA05](/built-in-combi-oven-va05/) | 595 x 595 x 563 mm | 570 至 600 x 595 至 600 mm | 563 mm 或以上 | 70 L |
 | [VA06](/vatti-magic-series-combi-oven-va06/) | 595 x 595 x 563 mm | 570 至 600 x 595 至 600 mm | 563 mm 或以上 | 70 L |
 
-我们的[嵌入式烤箱尺寸指南](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/)（英文）说明怎么看这些数字、怎么量橱柜。
+[订做橱柜前，请先向我们确认橱柜尺寸。](https://wa.me/60123366082)我们的[嵌入式烤箱尺寸指南](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/)（英文）说明怎么看这些数字、怎么量橱柜。
 
 ## 什么样的厨房两样都需要
 
@@ -157,6 +157,6 @@ VATTI 华帝的三款嵌入式烤箱都没有微波功能。它们用发热管�
 微波炉求快，烤箱负责上色、烘焙和烤肉，带烧烤功能的微波炉介于两者之间。如果你的厨房既烘焙、烤肉或蒸煮，又每天翻热食物，两样都需要，而 VATTI 华帝的微波炉和三款烤箱都是同样的 60 cm 宽度。[比较 VATTI 华帝嵌入式烤箱](/zh/combi-and-steam-oven-in-malaysia/)，看看 [M626 嵌入式微波炉](/built-in-microwave-m626/)，或在我们的[门店地址页面](/store-locations/)找到附近的经销商。
 
 [比较 VATTI 华帝嵌入式烤箱](/zh/combi-and-steam-oven-in-malaysia/)
-', 2500, 7, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:00:00+08:00', 0, 1, 'zh-MY', 'microwave-vs-oven',
+', 2500, 7, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:35:00+08:00', 0, 1, 'zh-MY', 'microwave-vs-oven',
 'VATTI 华帝嵌入式蒸烤箱装在与视线齐平的深色胡桃木橱柜里，显示屏亮着，旁边是大理石墙面。');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (158, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

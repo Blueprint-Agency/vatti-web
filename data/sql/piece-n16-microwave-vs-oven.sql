@@ -151,7 +151,7 @@ All four are 60 cm built-in appliances, 595 to 598 mm across the front, so a VAT
 | [VA05](/built-in-combi-oven-va05/) | 595 x 595 x 563 mm | 570 to 600 x 595 to 600 mm | 563 mm or more | 70 L |
 | [VA06](/vatti-magic-series-combi-oven-va06/) | 595 x 595 x 563 mm | 570 to 600 x 595 to 600 mm | 563 mm or more | 70 L |
 
-Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) explains how to read these figures and measure a cabinet.
+[Please confirm the cabinet size with us before you build.](https://wa.me/60123366082) Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) explains how to read these figures and measure a cabinet.
 
 ## When a kitchen needs both
 
@@ -192,5 +192,5 @@ A microwave for speed, for rice, curry and soup. An oven for food that should st
 A microwave is for speed, an oven for browning, baking and roasting, and a microwave with a grill sits between them. If your kitchen bakes, roasts or steams and also reheats every day, it needs both, and VATTI''s microwave and three ovens share the same 60 cm width. [Compare VATTI built-in ovens](/combi-and-steam-oven-in-malaysia/), see the [M626 built-in microwave](/built-in-microwave-m626/), or find a dealer on our [store locations page](/store-locations/).
 
 [Compare VATTI built-in ovens](/combi-and-steam-oven-in-malaysia/)
-', 1650, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:00:00+08:00', 0, 1, 'en-MY', 'microwave-vs-oven');
+', 1650, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:35:00+08:00', 0, 1, 'en-MY', 'microwave-vs-oven');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (156, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

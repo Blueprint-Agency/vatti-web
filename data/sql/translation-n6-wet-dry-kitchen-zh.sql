@@ -80,7 +80,7 @@ VALUES (123, 'wet-kitchen-vs-dry-kitchen', 'buying-guide/wet-kitchen-vs-dry-kitc
 
 ### 烤箱与微波炉
 
-嵌入式烤箱适合放在**干厨房**，通常叠放在高柜里与视线齐平，方便看着食物、直接上桌。蒸烤箱能蒸也能烤，蒸鱼、蒸蛋和糕点都可以从湿厨房搬出来：[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 容量都是 70 L。[O7559 空气炸烤箱](/vatti-built-in-air-fryer-oven-07559/)容量 75 L，以整台烤箱的空间做空气炸，能省下不少下锅油炸。[M626](/built-in-microwave-m626/) 是 25 L 嵌入式微波炉，带烧烤功能，用来加热饭菜。请看 [VATTI 蒸烤箱](/zh/combi-and-steam-oven-in-malaysia/)。
+嵌入式烤箱适合放在**干厨房**，通常叠放在高柜里与视线齐平，方便看着食物、直接上桌。蒸烤箱能蒸也能烤，蒸鱼、蒸蛋和糕点都可以从湿厨房搬出来：[VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 容量都是 70 L。[O7559 空气炸烤箱](/vatti-built-in-air-fryer-oven-07559/)容量 75 L，以整台烤箱的空间做空气炸，能省下不少下锅油炸。[M626](/built-in-microwave-m626/) 是 25 L 嵌入式微波炉，带烧烤功能，用来加热饭菜。它的说明书写明，不可装在任何会发热的电器上方，所以打算把它和烤箱装在同一个高柜之前，请先[问我们](https://wa.me/60123366082)。请看 [VATTI 蒸烤箱](/zh/combi-and-steam-oven-in-malaysia/)。
 
 [![VATTI 华帝 VA05 蒸烤箱](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI 华帝 VA06 蒸烤箱](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
@@ -130,6 +130,6 @@ VALUES (123, 'wet-kitchen-vs-dry-kitchen', 'buying-guide/wet-kitchen-vs-dry-kitc
 干湿厨房要好用，关键是每个厨房都配上适合它烹饪方式的电器：后面要马力和油脂分离，前面要安静和整洁。先为湿厨房选好抽油烟机和煤气炉，因为油烟都在那里，再按你上菜和招待客人的习惯安排干厨房。到 [VATTI 抽油烟机页面](/zh/kitchen-hood-in-malaysia/)比较每款的风量、噪音和油脂分离度，或在[门店地址](/store-locations/)找离你最近的经销商。
 
 [比较 VATTI 抽油烟机](/zh/kitchen-hood-in-malaysia/)
-', 1980, 6, 'Vatti Malaysia', 9109, '2026-11-05T12:00:00+08:00', '2026-11-05T12:00:00+08:00', 0, 1, 'zh-MY', 'wet-kitchen-vs-dry-kitchen',
+', 1980, 6, 'Vatti Malaysia', 9109, '2026-11-05T12:00:00+08:00', '2027-01-01T13:35:00+08:00', 0, 1, 'zh-MY', 'wet-kitchen-vs-dry-kitchen',
 '开放式厨房，有餐桌和中岛，高柜里嵌着两台烤箱，VATTI 抽油烟机正吸走煤气炉上炒锅冒出的蒸汽。');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (123, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

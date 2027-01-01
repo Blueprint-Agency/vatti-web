@@ -117,7 +117,7 @@ Keempat-empatnya ialah peralatan terbina dalam 60 cm, dengan lebar depan 595 hin
 | [VA05](/built-in-combi-oven-va05/) | 595 x 595 x 563 mm | 570 hingga 600 x 595 hingga 600 mm | 563 mm atau lebih | 70 L |
 | [VA06](/vatti-magic-series-combi-oven-va06/) | 595 x 595 x 563 mm | 570 hingga 600 x 595 hingga 600 mm | 563 mm atau lebih | 70 L |
 
-[Panduan saiz oven terbina dalam](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) kami (dalam bahasa Inggeris) menerangkan cara membaca angka ini dan mengukur kabinet.
+[Sila sahkan saiz kabinet dengan kami sebelum kabinet dibina.](https://wa.me/60123366082) [Panduan saiz oven terbina dalam](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) kami (dalam bahasa Inggeris) menerangkan cara membaca angka ini dan mengukur kabinet.
 
 ## Bila dapur perlukan kedua-duanya
 
@@ -158,6 +158,6 @@ Microwave untuk kelajuan, bagi nasi, kari dan sup. Oven untuk makanan yang perlu
 Microwave untuk kelajuan, oven untuk warna perang, membakar dan memanggang, dan microwave dengan gril terletak di antara kedua-duanya. Jika dapur anda membakar, memanggang atau mengukus dan juga memanaskan semula makanan setiap hari, ia perlukan kedua-duanya, dan microwave serta tiga oven VATTI berkongsi lebar 60 cm yang sama. [Bandingkan oven terbina dalam VATTI](/ms/ketuhar-kombi/), lihat [microwave terbina dalam M626](/built-in-microwave-m626/), atau cari pengedar di [halaman lokasi kedai](/store-locations/) kami.
 
 [Bandingkan oven terbina dalam VATTI](/ms/ketuhar-kombi/)
-', 1600, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:00:00+08:00', 0, 1, 'ms-MY', 'microwave-vs-oven',
+', 1600, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:35:00+08:00', 0, 1, 'ms-MY', 'microwave-vs-oven',
 'Oven kombi terbina dalam VATTI dipasang pada paras mata dalam deretan kabinet kayu walnut gelap, paparannya menyala di sebelah dinding marmar.');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (157, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

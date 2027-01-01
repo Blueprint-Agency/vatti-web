@@ -47,7 +47,7 @@ SELECT p.id, v.position, v.section, v.label, v.value, v.note
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md)
 SELECT id, 1, 'banner', 'Built-in microwave oven size and cabinet opening',
-'The M626 is 595 mm wide, 390 mm high and 400 mm deep, so its front lines up with a standard 60 cm oven column.
+'The M626 is 595 mm wide, 390 mm high and 400 mm deep, so its front fills a standard 60 cm wide cabinet.
 
 The cabinet opening behind that front is smaller. The manual asks for **565 mm wide, 365 to 380 mm high and at least 550 mm deep**. The cabinet is deeper than the microwave on purpose: the drawing keeps a 100 mm vent space at the back so hot air can escape. Show your cabinet maker the manual. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082)'
   FROM product WHERE slug = 'built-in-microwave-m626';

@@ -20,6 +20,9 @@
 -- No other brand is named. Every VATTI figure is product_facet or product_spec.
 -- No price, running cost, renovation or installation arrangement (client,
 -- 2026-10-03): placement is described as which room, never as how it is fitted.
+-- One exception, approved by the owner on 2027-01-01: the oven section carries the
+-- M626 manual's warning 20 (p.3), not to install it over a heat-producing
+-- appliance, because the passage describes ovens stacked in a tall unit.
 -- Smart Auto Link is stated as the spec sheets state it, "selected models",
 -- without promising a pairing the sheets do not list.
 --
@@ -96,7 +99,7 @@ Do not rely on an exhaust fan in either room for oily cooking. It clears the roo
 
 ### Ovens and microwave
 
-The built-in ovens belong in the **dry kitchen**, usually stacked at eye level in a tall unit, where you can watch the food and serve straight from them. A combi oven steams as well as bakes, so steamed fish, steamed egg and kuih can move out of the wet kitchen altogether: the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) each hold 70 L. The [O7559 air fryer oven](/vatti-built-in-air-fryer-oven-07559/) holds 75 L and air fries at full oven size, which takes a lot of frying off the wok. The [M626](/built-in-microwave-m626/) is a 25 L built-in microwave with a grill for reheating. See the [VATTI combi and steam ovens](/combi-and-steam-oven-in-malaysia/).
+The built-in ovens belong in the **dry kitchen**, usually stacked at eye level in a tall unit, where you can watch the food and serve straight from them. A combi oven steams as well as bakes, so steamed fish, steamed egg and kuih can move out of the wet kitchen altogether: the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) each hold 70 L. The [O7559 air fryer oven](/vatti-built-in-air-fryer-oven-07559/) holds 75 L and air fries at full oven size, which takes a lot of frying off the wok. The [M626](/built-in-microwave-m626/) is a 25 L built-in microwave with a grill for reheating. Its manual says not to install it above anything that gives off heat, so [ask us](https://wa.me/60123366082) before planning it in one column with an oven. See the [VATTI combi and steam ovens](/combi-and-steam-oven-in-malaysia/).
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
@@ -146,5 +149,5 @@ Yes. Choose one with finer flame control for lighter cooking, such as the C835G 
 A wet and dry kitchen works when each room gets the appliances its cooking needs: power and oil capture at the back, quiet and clean lines at the front. Start with the hood and hob for the wet kitchen, since that is where the smoke is, then fit the dry kitchen around how you serve and entertain. Compare every model''s airflow, noise and oil capture on the [VATTI kitchen hood page](/kitchen-hood-in-malaysia/), or find a dealer near you on our [store locations page](/store-locations/).
 
 [Compare VATTI kitchen hoods](/kitchen-hood-in-malaysia/)
-', 1550, 8, 'Vatti Malaysia', 9109, '2026-11-05T12:00:00+08:00', '2026-11-05T12:00:00+08:00', 0, 1, 'en-MY', 'wet-kitchen-vs-dry-kitchen');
+', 1550, 8, 'Vatti Malaysia', 9109, '2026-11-05T12:00:00+08:00', '2027-01-01T13:35:00+08:00', 0, 1, 'en-MY', 'wet-kitchen-vs-dry-kitchen');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (121, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);
