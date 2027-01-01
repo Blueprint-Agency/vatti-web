@@ -529,7 +529,7 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
 INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
   ((SELECT id FROM product_category WHERE slug = 'kitchen-hood-in-malaysia'), 1,
    'Which type of kitchen hood is better?',
-   'Wall-mounted and island hoods are the usual choices for powerful ventilation. The question that changes more, in a Malaysian kitchen, is ducted or ductless: venting outside beats recirculating whenever the building permits it. Our [ducted or ductless guide](/buying-guide/which-is-better-ducted-or-ductless-range-hood/) explains when each is the right call.'),
+   'Wall-mounted and island hoods are the usual choices for powerful ventilation. VATTI does not make an island hood. The question that changes more, in a Malaysian kitchen, is ducted or ductless: venting outside beats recirculating whenever the building permits it. Our [ducted or ductless guide](/buying-guide/which-is-better-ducted-or-ductless-range-hood/) explains when each is the right call.'),
 
   ((SELECT id FROM product_category WHERE slug = 'kitchen-hood-in-malaysia'), 2,
    'What should I look for when buying a kitchen hood?',

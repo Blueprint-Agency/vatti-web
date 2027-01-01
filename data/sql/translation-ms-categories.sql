@@ -135,7 +135,7 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
   ((SELECT id FROM product_category WHERE slug = 'kitchen-hood-in-malaysia'), 'ms-MY', 1,
    'Jenis hood dapur yang mana lebih baik?',
-   'Hood lekap dinding dan hood pulau ialah pilihan biasa untuk pengudaraan yang kuat. Soalan yang lebih penting di dapur Malaysia ialah bersaluran atau tanpa saluran: membuang udara ke luar lebih baik daripada mengedarkannya semula setiap kali bangunan membenarkan. Panduan kami tentang [hood dapur tanpa tebuk dinding](/ms/panduan-membeli/hood-dapur-tanpa-tebuk-dinding/) menerangkan bila setiap satunya pilihan yang tepat.'),
+   'Hood lekap dinding dan hood pulau ialah pilihan biasa untuk pengudaraan yang kuat. VATTI tidak membuat hood pulau. Soalan yang lebih penting di dapur Malaysia ialah bersaluran atau tanpa saluran: membuang udara ke luar lebih baik daripada mengedarkannya semula setiap kali bangunan membenarkan. Panduan kami tentang [hood dapur tanpa tebuk dinding](/ms/panduan-membeli/hood-dapur-tanpa-tebuk-dinding/) menerangkan bila setiap satunya pilihan yang tepat.'),
   ((SELECT id FROM product_category WHERE slug = 'kitchen-hood-in-malaysia'), 'ms-MY', 2,
    'Apa yang perlu dilihat semasa membeli hood dapur?',
    'Kuasa sedutan, tekanan statik, tahap bunyi, dan badan yang sekurang-kurangnya selebar dapur anda. Sensor lambaian tangan dan pembersihan automatik hanya penting selepas empat perkara itu. [Panduan jenis hood dapur](/ms/panduan-membeli/hood-dapur/) kami menerangkannya satu per satu.'),

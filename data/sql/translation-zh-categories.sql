@@ -160,7 +160,7 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
   ((SELECT id FROM product_category WHERE slug = 'kitchen-hood-in-malaysia'), 'zh-MY', 1,
    '哪一种抽油烟机比较好？',
-   '要强力排烟，壁挂式和岛式是常见的选择。在马来西亚厨房里，更关键的问题是外排还是内循环：只要大楼允许，排到室外总比循环回室内好。我们的[外排与内循环指南](/buying-guide/which-is-better-ducted-or-ductless-range-hood/)说明两者各自适合的情况。'),
+   '要强力排烟，壁挂式和岛式是常见的选择。VATTI 没有生产岛式抽油烟机。在马来西亚厨房里，更关键的问题是外排还是内循环：只要大楼允许，排到室外总比循环回室内好。我们的[外排与内循环指南](/buying-guide/which-is-better-ducted-or-ductless-range-hood/)说明两者各自适合的情况。'),
   ((SELECT id FROM product_category WHERE slug = 'kitchen-hood-in-malaysia'), 'zh-MY', 2,
    '选购抽油烟机要注意什么？',
    '吸力、静压、噪音，以及至少与煤气炉同宽的机身。挥手感应和自动清洗排在这四点之后。我们的[抽油烟机选购指南](/buying-guide/types-of-range-hoods/)会按顺序逐一说明。'),

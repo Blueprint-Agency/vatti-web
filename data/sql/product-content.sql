@@ -266,7 +266,7 @@ UPDATE product SET intro_md =
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 1, 'product', 'Width', '898 mm', NULL, 'width', 898, 898 FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 2, 'product', 'Depth', '320 mm', 'including the rubber mats; 313 mm at the body' FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
+SELECT id, 2, 'product', 'Depth', '320 mm', 'including the rubber mats; the smoke screen opens to 313 mm' FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 3, 'product', 'Height', '911 mm', 'body and chimney' FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -843,7 +843,7 @@ SELECT id, 1, 'product', 'Width', '896 mm', NULL, 'width', 896, 896 FROM product
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 2, 'product', 'Depth', '225 mm', 'the body, closed' FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 3, 'product', 'Height', '542 mm', NULL FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
+SELECT id, 3, 'product', 'Height', '702 mm', '542 mm chimney and 160 mm front panel, without the telescopic upper section' FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Chimney', '400 mm wide', NULL FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -858,7 +858,7 @@ SELECT id, 8, 'installation', 'Ducting hole from the floor', '2,400 mm', '7 inch
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V960?',
-  '896 mm wide, 225 mm deep and 542 mm tall, with a 400 mm chimney and a 160 mm front panel. The depth is the point: it is one of the slimmest bodies in the range. With the panel open it is 350 mm deep.'
+  '896 mm wide, 225 mm deep and 702 mm tall, with a 400 mm wide chimney and a 160 mm front panel. The depth is the point: it is one of the slimmest bodies in the range. With the panel open it is 350 mm deep.'
   FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V960 be installed above the hob?',
@@ -870,7 +870,7 @@ SELECT id, 3, 'What ducting does the V960 need?',
   FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Is the V960 or the V938 the stronger hood?',
-  'The V960 moves more air, 3,690 m³/h against 3,650, and holds more pressure, 1,700 Pa against 1,600, at 48 dB against 47. They are within a hair of each other: choose the [V938](/vatti-hidden-series-range-hood-v938/) if it has to disappear into a cabinet run, and the V960 if you want the panel and the display on show.'
+  'The V960 moves more air, 3,690 m³/h against 3,650, and holds more pressure, 1,700 Pa against 1,600. Both are rated at 48 dB. They are within a hair of each other: choose the [V938](/vatti-hidden-series-range-hood-v938/) if it has to disappear into a cabinet run, and the V960 if you want the panel and the display on show.'
   FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 5, 'How is the V960 cleaned?',

@@ -352,7 +352,7 @@ SELECT id, 2, 'split', '12.6 cm of panel',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'split', 'Flat into any cabinet run',
-  'Because nothing protrudes, the hood follows the line of the cabinets rather than interrupting it. That is the whole argument for a slim hood: the kitchen reads as joinery, not as appliances.',
+  'With the smoke screen closed, the hood follows the line of the cabinets rather than interrupting it. That is the whole argument for a slim hood: the kitchen reads as joinery, not as appliances. Open, the screen reaches 313mm from the wall.',
   'https://cdn.vattimalaysia.com/2026/08/v998-flat-install.webp',
   'The V998 installed flat in a run of pale kitchen cabinets', 1024, 609
   FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
@@ -577,10 +577,10 @@ SELECT id, 6, 'split', 'Capture ratio 1:5:1',
   FROM product WHERE slug = 'vatti-hidden-series-range-hood-v938';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 7, 'split', '47 dB, and it decides for itself',
+SELECT id, 7, 'split', 'Quiet, and it decides for itself',
   'Smart sensing reads the resistance of the duct and sets extraction to match, so it is not running at full tilt to overcome a run that does not need it. No manual adjustment, and no smoke overflow either.',
   'https://cdn.vattimalaysia.com/2026/08/v938-quiet.webp',
-  'A quiet kitchen with the V938 running at 47 dB', 1152, 1286
+  'A quiet kitchen with the V938 running', 1152, 1286
   FROM product WHERE slug = 'vatti-hidden-series-range-hood-v938';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
