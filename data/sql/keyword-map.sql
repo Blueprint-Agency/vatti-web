@@ -219,6 +219,17 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh', '2026-12-05',
    'SD 54. Pulled 2 Dec, confirmed 5 Dec. Page one is an AI Overview, a Taiwanese guide in Traditional characters and two Baidu Zhidao answers: no Malaysian page. The secondary is a FAQ question, not a measured term.');
 
+-- Improvement 33, convection or conventional oven (January 2027). English target,
+-- recorded in refresh-convection-oven-2027-01.sql too: `convection oven and
+-- conventional oven` 1,900 (SD 22), Ubersuggest MY en, 2027-01-01.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:convection-oven-or-regular-oven', 'ms-MY', 'beza convection oven dan oven biasa', 'convection oven vs regular oven; oven convection vs conventional', NULL, 'competitor',
+   'Ubersuggest MY ms (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured, but beza convection oven is in autocomplete and every ranking Malay video says beza, convection oven and oven biasa. The Malay data measures the English: convection oven vs regular oven 170 (SD 31), oven convection vs conventional 170 (SD 34). ketuhar is not used: the ranking pages say oven.'),
+  ('article:convection-oven-or-regular-oven', 'zh-MY', '风炉和平炉的区别', '风炉烤箱; 热风烤箱', 20, 'volume',
+   'Ubersuggest MY zh', '2027-01-01',
+   'SD 39, 50 in November and January. 风炉烤箱 and 热风烤箱 return no figure. Autocomplete for 风炉 offers the same question, and every ranking Chinese page uses 风炉 and 平炉.');
+
 -- Improvement 34, induction or electric cooker (January 2027). English target,
 -- recorded in refresh-induction-vs-electric-2027-01.sql too: `induction vs
 -- electric cooker` 260 (SD 25), Ubersuggest MY en, 2027-01-01.
