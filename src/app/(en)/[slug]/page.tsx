@@ -528,7 +528,7 @@ function ProductView({ product }: { product: Product }) {
                 boxes. What every one of them has in common is that the figures
                 came off the manufacturer's own drawing. */}
             <p className="mt-3 max-w-[62ch] text-ink-muted">
-              The figures off the {product.model_code} drawing, in full. Whether it fits is the
+              The figures off the {product.model_code} drawing, in full{product.kind === "range hood" && ", with the height from its manual"}. Whether it fits is the
               question that ends a shortlist, so it is answered here rather than four megabytes
               into a PDF.
             </p>
@@ -768,7 +768,7 @@ function ProductView({ product }: { product: Product }) {
               column to sort by it.
             </p>
             <div className="mt-8">
-              <CompareTable products={lineup} columns={compareColumns} />
+              <CompareTable products={lineup} columns={compareColumns} partial />
             </div>
           </section>
         )}

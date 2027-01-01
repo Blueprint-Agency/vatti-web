@@ -22,10 +22,13 @@ export function CompareTable({
   locale = "en",
   products,
   columns,
+  partial = false,
 }: {
   locale?: Locale;
   products: CategoryProduct[];
   columns: Column[];
+  /** True on a product page, where the rows are a shortlist and not the range. */
+  partial?: boolean;
 }) {
   const [sort, setSort] = useState<{ facet: string; dir: "asc" | "desc" } | null>(null);
   const x = t(locale).compare;
@@ -144,7 +147,7 @@ export function CompareTable({
                         {/* The best value in the column, named rather than
                             colour-coded: teal alone is not information if you
                             cannot see it. */}
-                        {top && <span className="sr-only">{x.bestInRange}</span>}
+                        {top && <span className="sr-only">{partial ? ` (${x.bestShown})` : x.bestInRange}</span>}
                       </span>
                     ) : (
                       <>

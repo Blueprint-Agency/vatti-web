@@ -41,13 +41,13 @@ INSERT INTO product_feature (product_id, position, layout, title, body_md, image
 SELECT id, 2, 'card', 'Lifting type air inlet',
   'The inlet drops toward the hob, so smoke is pulled in before it spreads into the room.',
   'https://cdn.vattimalaysia.com/2026/08/v993-highlight-lifting-inlet.webp',
-  'The V993 lowered over a wok, drawing smoke straight off the pan',
+  'The V993 with its inlet lowered, drawing in smoke from a wok',
   338, 355
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 3, 'card', 'Closer to the smoke source',
-  'The inlet sits about 350mm above the pot where a T-type hood sits about 580mm away. Large suction, applied at the pan rather than at the ceiling.',
+SELECT id, 3, 'card', 'An inlet that lowers',
+  'The inlet comes down 150mm when the hood runs, then goes back up when it stops. The distances in the picture are an older comparison, not an installation height: the manual''s minimum is 650mm from the hob to the lowest part of the hood, so measure it with the inlet lowered.',
   'https://cdn.vattimalaysia.com/2026/08/v993-highlight-inlet-height.webp',
   'A T-type hood at 580mm beside the V993 at 350mm above the same pot',
   344, 355
@@ -359,7 +359,7 @@ SELECT id, 3, 'split', 'Flat into any cabinet run',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 4, 'split', '2,850 m³/h at 1,250 Pa',
-  'Top-side dual suction with a 2+2 four-way exhaust: the intake is taken from above and from the side at once, and the smoke is caught at the pan rather than after it has risen.',
+  'Top-side dual suction with a 2+2 four-way exhaust: the intake is taken from above and from the side at once.',
   'https://cdn.vattimalaysia.com/2026/08/v998-dual-suction.webp',
   'Smoke drawn into the underside of the V998 from two directions', 1024, 852
   FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
@@ -373,7 +373,7 @@ SELECT id, 5, 'split', 'A wide screen over the smoke',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 6, 'split', 'Why the screen is wide, not narrow',
-  'A wide screen sits lower and holds a larger area of negative pressure, so nothing escapes at the edges. A narrow screen has to sit higher and pulls harder through a smaller mouth, which is what lets smoke slip out at the sides.',
+  'A wide screen holds a larger area of negative pressure, so nothing escapes at the edges. A narrow screen pulls harder through a smaller mouth, which is what lets smoke slip out at the sides.',
   'https://cdn.vattimalaysia.com/2026/08/v998-screen-compared.webp',
   'A wide screen and a narrow screen compared over the same pan', 1024, 384
   FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
@@ -550,7 +550,7 @@ SELECT id, 2, 'split', 'Half hidden, and that is the point',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'split', '3,650 m³/h against 1,600 Pa',
-  'The most of both in the range. High airflow moves the air in an open kitchen; 1,600 Pa of static pressure is what gets it down a long shared duct on a high floor, and this is the model to reach for when that duct is the problem.',
+  'Second only to the V960 on both. High airflow moves the air in an open kitchen; 1,600 Pa of static pressure is what gets it down a long shared duct on a high floor, and this is a strong choice when that duct is the problem.',
   'https://cdn.vattimalaysia.com/2026/08/v938-clean-cooking.webp',
   'The V938 clearing smoke from a wok in an open kitchen', 1152, 604
   FROM product WHERE slug = 'vatti-hidden-series-range-hood-v938';
@@ -563,7 +563,7 @@ SELECT id, 4, 'split', 'BLDC inverter motor',
   FROM product WHERE slug = 'vatti-hidden-series-range-hood-v938';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 5, 'split', 'Vertical capture, at the pan',
+SELECT id, 5, 'split', 'Vertical capture',
   'The intake pulls straight down over the hob rather than across it, so fumes are taken at the source: from a high-heat stir-fry to a slow simmer, nothing is left to drift into the room.',
   'https://cdn.vattimalaysia.com/2026/08/v938-vertical-capture.webp',
   'Smoke pulled vertically off a wok into the V938', 1152, 987
@@ -693,7 +693,7 @@ SELECT id, 5, 'split', 'It reads the duct while you cook',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 6, 'split', 'A closed negative pressure bottom',
-  'The underside is closed rather than open, 513mm across, so the low-pressure pocket forms under the whole canopy instead of leaking out at the edges.',
+  'The underside is closed rather than open, so the low-pressure pocket forms under the whole canopy instead of leaking out at the edges. The 513mm in the picture is not an installation height: the manual''s minimum is 650mm from the hob to the lowest part of the hood.',
   'https://cdn.vattimalaysia.com/2026/08/v919-negative-pressure.webp',
   'The closed underside of the V919 over a pan', 1040, 576
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
@@ -771,21 +771,21 @@ SELECT id, 1, 'banner', NULL, NULL,
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 2, 'split', 'Top suction, or side suction',
-  'A top-suction hood puts the inlet further from the pan, so smoke has room to spread before it is caught. A side-suction hood catches it low but lets fumes escape past the edges. The panels are labelled with what each one does.',
+  'A top-suction hood takes smoke in from above, so it has room to spread before it is caught. A side-suction hood takes it in from behind the pan but lets fumes escape past the edges. The panels are labelled with what each one does.',
   'https://cdn.vattimalaysia.com/2026/08/v997-suction-types.webp',
   'Top suction and side suction compared over the same pan', 758, 524
   FROM product WHERE slug = 'vatti-range-hood-v997';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'split', 'The V997 does both',
-  'An upgraded three-chamber system pulling from above, and an ultra-slim close that seals the side. The combination is the point: caught low, and held long enough to leave.',
+  'An upgraded three-chamber system pulling from above, and an ultra-slim close that seals the side. The combination is the point: caught, and held long enough to leave.',
   'https://cdn.vattimalaysia.com/2026/08/v997-combination.webp',
   'The V997 top-suction and side-suction paths drawn together', 758, 428
   FROM product WHERE slug = 'vatti-range-hood-v997';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 4, 'split', 'Four chambers, three generations in',
-  'VATTI has been adding chambers for three generations: two chambers captured 70% of the smoke, three captured 80%, and the four-chamber system in the V997 captures 99%. Airflow is up 50% on the generation before it, and the inlet sits 4cm closer to the pan.',
+  'VATTI has been adding chambers for three generations: two chambers captured 70% of the smoke, three captured 80%, and the four-chamber system in the V997 captures 99%. Airflow is up 50% on the generation before it, and the inlet sits 4cm lower in the hood.',
   'https://cdn.vattimalaysia.com/2026/08/v997-generations.webp',
   'Two, three and four chamber hoods compared, each labelled with its capture rate', 743, 444
   FROM product WHERE slug = 'vatti-range-hood-v997';
@@ -1191,7 +1191,7 @@ SELECT id, 2, 'split', 'Wave, do not print',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'split', 'A 3D body, made for Malaysian kitchens',
-  'The upper inlet gathers the smoke and the lower one takes it at the pan, which is what lets a slim body handle wok heat. Designed with Batik Malaysia: local pattern, local cooking.',
+  'The upper inlet gathers the smoke and the lower one draws from below, which is what lets a slim body handle wok heat. Designed with Batik Malaysia: local pattern, local cooking.',
   'https://cdn.vattimalaysia.com/2026/08/v917-3d-design.webp',
   'The white V917 with its two inlets marked', 727, 1141
   FROM product WHERE slug = 'vatti-cooker-hood-v917-white';

@@ -7,17 +7,19 @@ export type FitMetrics = {
   width: number;
   /** The clear opening it needs, which is wider than the appliance. */
   opening: number;
-  /** Hob surface to the bottom of the hood. */
-  clearance: { min: number; max: number };
-  /** Counter surface to the middle of the ducting hole. */
-  duct: { min: number; max: number };
+  /** Hob surface to the bottom of the hood. No maximum when the manual gives none. */
+  clearance: { min: number; max: number | null };
+  /** Where the manual puts the ducting hole. A rule, not a figure off the floor:
+      it is set from the hood's own outlet, so it moves with the hood. */
+  ductRule: string;
 };
 
 /**
  * The one question that ends a shortlist: does it fit MY kitchen.
  *
- * The drawing answers it for the kitchen the drawing was made in — an 850mm
- * counter — and every figure on it is quoted from the floor. A Malaysian condo
+ * The heights start from the manual's minimum above the hob. VATTI's drawings
+ * answer for the kitchen they were made in — an 850mm counter — and quote every
+ * figure from the floor. A Malaysian condo
  * fit-out is rarely 850, so a visitor is left doing arithmetic on a PDF while
  * standing in a showroom. This does that arithmetic.
  *
@@ -44,8 +46,7 @@ export function FitCheck({ model, metrics }: { model: string; metrics: FitMetric
   const [opening, setOpening] = useState(metrics.opening);
 
   const valid = counter >= 600 && counter <= 1200;
-  const hood = { min: counter + metrics.clearance.min, max: counter + metrics.clearance.max };
-  const duct = { min: counter + metrics.duct.min, max: counter + metrics.duct.max };
+  const hood = shift(metrics.clearance, counter);
 
   const verdict =
     opening >= metrics.opening
@@ -67,8 +68,8 @@ export function FitCheck({ model, metrics }: { model: string; metrics: FitMetric
     <div className="rounded-sm border border-line bg-surface p-5 sm:p-7">
       <h3 className="text-[1.0625rem] font-semibold tracking-[-0.02em]">Check it against your kitchen</h3>
       <p className="mt-2 max-w-[54ch] text-sm text-ink-muted">
-        The drawing is quoted from the floor of a kitchen with an 850mm counter. Put your own
-        numbers in and it re-reads itself.
+        It starts with an 850mm counter. Put your own numbers in and the heights off the floor
+        change with them.
       </p>
 
       {/* Placed rather than ordered: on a phone the drawing belongs between the
@@ -110,9 +111,15 @@ export function FitCheck({ model, metrics }: { model: string; metrics: FitMetric
           {valid ? (
             <>
               <dl className="grid gap-4 sm:grid-cols-2">
-                <Result label="Bottom of the hood, off the floor" value={`${range(hood)} mm`} />
-                <Result label="Ducting hole, off the floor" value={`${range(duct)} mm`} />
+                <Result label="Bottom of the hood, off the floor, plus the height of your pan supports" value={`${range(hood)} mm`} />
+                <Result label="Ducting hole" value={metrics.ductRule} />
               </dl>
+              <p className="mt-5 text-sm leading-relaxed text-ink">
+                The manual gives a {mm(metrics.clearance.min)} minimum above the hob, from the surface
+                the pans stand on, and says to follow the hob&apos;s own height requirement if it is
+                larger. Measure to the lowest point the hood reaches while it is running, and confirm the
+                height with your dealer before you drill.
+              </p>
               <p
                 className={`mt-5 border-l-2 pl-4 text-sm leading-relaxed ${
                   verdict.tone === "yes"
@@ -212,11 +219,11 @@ const CANOPY = 230;
 const CHIMNEY = 320;
 const HOB = 780;
 const WORKTOP = 44;
-/** Wall left above the ducting hole, so the chimney has somewhere to go. */
-const HEADROOM = 320;
-/** Half of a 7 inch duct, which is what these drawings specify without
-    exception — see the note on every `duct_above_counter` row. */
-const DUCT_R = 89;
+/** Wall drawn above the bottom of the hood, so the chimney has somewhere to go. */
+const WALL_ABOVE = 1150;
+/** How far the drawn pan supports stand above the counter. Drawn, not quoted:
+    the reader's own hob decides it, which is why the label says "+ supports". */
+const SUPPORTS = 72;
 /** Label size in millimetres of wall. Large in the drawing's own units and
     around 13px on screen, which is the floor for a figure someone squints at. */
 const LABEL = 78;
@@ -240,13 +247,12 @@ function FitDiagram({
   // outside 600 to 1200 and say so; a picture that vanished mid-keystroke
   // would only look broken.
   const c = clamp(counter || 850, 600, 1200);
-  const hoodLo = c + metrics.clearance.min;
-  const hoodHi = c + metrics.clearance.max;
-  const ductLo = c + metrics.duct.min;
-  const ductHi = c + metrics.duct.max;
-  const ductMid = (ductLo + ductHi) / 2;
+  // The clearance is measured from where the pans stand, not from the counter.
+  const pans = c + SUPPORTS;
+  const hoodLo = pans + metrics.clearance.min;
+  const hoodHi = metrics.clearance.max === null ? hoodLo : pans + metrics.clearance.max;
 
-  const TOP = ductHi + HEADROOM;
+  const TOP = hoodLo + WALL_ABOVE;
   const y = (v: number) => TOP - v;
 
   // The hood hangs at the lowest clearance the drawing allows. Drawing it
@@ -371,21 +377,15 @@ function FitDiagram({
           />
         )}
 
-        {/* The ducting hole is in the wall behind the chimney, so it is drawn
-            the way a drawing draws anything hidden: dashed. */}
-        <g className="text-teal" stroke="currentColor" strokeWidth={9} fill="none">
-          <circle cx={CX} cy={y(ductMid)} r={DUCT_R} strokeDasharray="30 24" />
-        </g>
-
         {/* --- the dimensions --------------------------------------------- */}
         {/* Teal for the two the calculator computes, so the arrow and the
             readout that repeat each other look like each other. The clearance
             is the product's own constant and stays quiet. */}
         <Dim className="text-ink-muted">
-          <VLine x={430} from={y(c)} to={y(hoodLo)} />
-          <Tick x={430} y={y(c)} />
+          <VLine x={430} from={y(pans)} to={y(hoodLo)} />
+          <Tick x={430} y={y(pans)} />
           <Tick x={430} y={y(hoodLo)} />
-          <Label x={496} y={y((c + hoodLo) / 2)} anchor="start">
+          <Label x={496} y={y((pans + hoodLo) / 2)} anchor="start">
             {`${range(metrics.clearance)} mm`}
           </Label>
         </Dim>
@@ -419,31 +419,12 @@ function FitDiagram({
             opacity={0.6}
           />
           <Label x={1288} y={y(hoodLo * 0.5)} rotate>
-            {`${range({ min: hoodLo, max: hoodHi })} mm`}
-          </Label>
-        </Dim>
-
-        <Dim className="text-teal">
-          <VLine x={110} from={y(ductMid)} to={y(0)} />
-          <Tick x={110} y={y(ductMid)} />
-          <line
-            x1={110}
-            y1={y(ductMid)}
-            x2={CX - DUCT_R}
-            y2={y(ductMid)}
-            strokeWidth={6}
-            strokeDasharray="24 22"
-            opacity={0.6}
-          />
-          <Label x={172} y={y(ductMid * 0.52)} rotate>
-            {`${range({ min: ductLo, max: ductHi })} mm`}
+            {`${range(shift(metrics.clearance, c))} mm + supports`}
           </Label>
         </Dim>
 
         <Dim className={openTone}>
-          {/* Broken for its own label rather than labelled underneath: there is
-              a ducting hole 130 mm below this line and nowhere else to put the
-              figure. */}
+          {/* Broken for its own label, the way a drafted dimension carries it. */}
           <HLine y={y(TOP - 150)} from={gapL} to={gapR} breakFor={230} />
           <Label x={CX} y={y(TOP - 150)}>
             {`${gap.toLocaleString("en-MY")} mm`}
@@ -549,7 +530,12 @@ function Label({
 
 const clamp = (n: number, lo: number, hi: number) => Math.min(Math.max(n, lo), hi);
 const mm = (n: number) => `${n.toLocaleString("en-MY")} mm`;
-const range = (r: { min: number; max: number }) =>
-  r.min === r.max
-    ? r.min.toLocaleString("en-MY")
-    : `${r.min.toLocaleString("en-MY")} to ${r.max.toLocaleString("en-MY")}`;
+type Range = { min: number; max: number | null };
+const shift = <R extends Range>(r: R, by: number) =>
+  ({ min: r.min + by, max: r.max === null ? null : r.max + by }) as R;
+const range = (r: Range) =>
+  r.max === null
+    ? `At least ${r.min.toLocaleString("en-MY")}`
+    : r.min === r.max
+      ? r.min.toLocaleString("en-MY")
+      : `${r.min.toLocaleString("en-MY")} to ${r.max.toLocaleString("en-MY")}`;

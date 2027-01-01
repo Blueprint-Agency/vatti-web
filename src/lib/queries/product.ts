@@ -192,14 +192,20 @@ export function getFitMetrics(productId: number): FitMetrics | undefined {
   const width = by.get("width");
   const opening = by.get("opening");
   const clearance = by.get("clearance");
-  const duct = by.get("duct_above_counter");
   if (!width?.min_mm || !opening?.min_mm) return undefined;
-  if (!clearance?.min_mm || !clearance.max_mm || !duct?.min_mm || !duct.max_mm) return undefined;
+  if (!clearance?.min_mm) return undefined;
+  // A hood whose manual sets only a minimum has no maximum. Its ducting hole is
+  // set from the hood's own outlet, so the checker prints that rule.
+  const ductRule = all<{ value: string }>(
+    `SELECT value FROM product_dimension WHERE product_id = ? AND label = 'Ducting hole'`,
+    productId
+  )[0]?.value;
+  if (!ductRule) return undefined;
   return {
     width: width.min_mm,
     opening: opening.min_mm,
     clearance: { min: clearance.min_mm, max: clearance.max_mm },
-    duct: { min: duct.min_mm, max: duct.max_mm },
+    ductRule,
   };
 }
 

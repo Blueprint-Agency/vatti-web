@@ -601,7 +601,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    'Magic 系列抽油烟机 V919', '天天猛火烹饪', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929'), 'zh-MY',
    'Aetheris 系列抽油烟机 V929', '猛火炒锅，开放式厨房',
-   '全系列中吸力最强的型号之一，在厨房里却是最安静的：3,125 m³/h 风量，1,300 Pa 静压，噪音只有 46.5 dB，是全系列抽油烟机中最低的。以玻璃代替金属滤网，油顺着流进油杯，而不是凝固在金属上。PM2.5 感应器判断何时完成，挥一挥手就能启动。机身宽 896mm，安装于煤气炉上方 300mm。'),
+   '全系列中吸力最强的型号之一，在厨房里却是最安静的：3,125 m³/h 风量，1,300 Pa 静压，噪音只有 46.5 dB，是全系列抽油烟机中最低的。以玻璃代替金属滤网，油顺着流进油杯，而不是凝固在金属上。PM2.5 感应器判断何时完成，挥一挥手就能启动。机身宽 896mm，须安装在炉具上方至少 650mm 处。'),
   ((SELECT id FROM product WHERE slug = 'vatti-range-hood-v997'), 'zh-MY',
    '抽油烟机 V997', '重油烹饪，自动调节吸力', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998'), 'zh-MY',

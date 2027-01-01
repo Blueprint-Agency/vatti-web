@@ -76,18 +76,17 @@ INSERT INTO product_dimension (product_id, position, section, label, value, note
   (9,  4, 'product', 'Chimney', '400 mm wide', '315 mm deep', NULL, NULL, NULL),
   (9,  5, 'product', 'Body height', '421 mm', NULL, NULL, NULL, NULL),
   (9,  6, 'product', 'Chimney cover', '340 mm', 'optional, fitted over the chimney', NULL, NULL, NULL),
-  (9,  7, 'product', 'Negative pressure bottom', '513 mm', 'the closed underside that holds the pocket', NULL, NULL, NULL),
   (9,  8, 'product', 'Static pressure', '450 Pa rated', '1,300 Pa maximum', NULL, NULL, NULL),
-  (9,  9, 'installation', 'Clearance above the hob', '400 to 430 mm', NULL, 'clearance', 400, 430),
-  (9, 10, 'installation', 'Bottom of hood from the floor', '1,250 to 1,280 mm', 'over an 850 mm cabinet', NULL, NULL, NULL),
-  (9, 11, 'installation', 'Ducting hole from the floor', '2,390 to 2,420 mm', '7 inch, back to back or side way', 'duct_above_counter', 1540, 1570);
+  (9,  9, 'installation', 'Clearance above the hob', '650 mm minimum', 'from the surface the pans stand on to the lowest part of the hood', 'clearance', 650, NULL),
+  (9, 10, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum', 'over an 850 mm counter, plus however far the pans stand above it', NULL, NULL, NULL),
+  (9, 11, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL);
 
 -- V960 (id 14). Width and chimney width already agreed with the catalogue. What
 -- was missing is the chimney stack height and the depth over the mats.
 UPDATE product_dimension SET position = position + 1000 WHERE product_id = 14 AND position >= 5;
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm) VALUES
   (14, 5, 'product', 'Chimney height', '689 to 850 mm', '519 mm fixed, plus a 170 to 330 mm telescopic upper section', NULL, NULL, NULL),
-  (14, 6, 'product', 'Depth over the mats', '320 mm', 'against 225 mm at the body alone', NULL, NULL, NULL),
+  (14, 6, 'product', 'Chimney depth', '320 mm', 'including the mats; the front body is 225 mm', NULL, NULL, NULL),
   (14, 7, 'product', 'Canopy when open', '350 mm forward', '200 mm below the body', NULL, NULL, NULL);
 UPDATE product_dimension SET position = position - 1000 + 3
   WHERE product_id = 14 AND position >= 1000;
