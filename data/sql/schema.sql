@@ -102,6 +102,10 @@ CREATE TABLE product (
   -- a buyer is trying to make and cannot make from the numbers alone. Written
   -- in category-content.sql, because products.sql is generated.
   best_for         TEXT,
+  -- One line under "The space it goes in" on the product page, inline markdown.
+  -- For a model whose published sizes have disagreed, so a buyer checks before
+  -- building (the O7559 and M626, owner's decision 2027-01-01).
+  space_note_md    TEXT,
   hero_image_id    INTEGER REFERENCES image(id),
   is_published     INTEGER NOT NULL DEFAULT 1,
   sort_order       INTEGER NOT NULL DEFAULT 0

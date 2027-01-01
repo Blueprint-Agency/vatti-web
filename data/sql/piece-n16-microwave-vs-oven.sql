@@ -12,22 +12,28 @@
 -- countertop only, with no table and no sizes. So this page leads with the
 -- answer, a quick-answer panel and a comparison table, and adds what only
 -- VATTI can: the M626's grill and combi mode, the fact that none of VATTI's
--- ovens has a microwave function, and the matching 60 cm widths and openings.
+-- ovens has a microwave function, the matching 60 cm widths and each model's opening.
 --
 -- Search Console: the site has no microwave page and no microwave
 -- impressions, bar the burnt-microwave cleaning post, so nothing of ours is
 -- cannibalised. Does not overlap the steam oven guide (N9), which answers
 -- "steam oven or microwave" for reheating only; it links there for steam.
 --
+-- Corrected 2027-01-01: the M626 and O7559 figures, in all three editions, now
+-- follow their instruction manuals (M626 p.7 and p.15, O7559 p.14), by the
+-- owner's decision that day. Do not put the 2026 catalogue's figures back for
+-- those two. The VA05 and VA06 stay on the catalogue (ruling of 2026-09-15), so
+-- the four share a front width but not a cabinet opening.
+--
 -- Every VATTI figure is product_spec, product_facet or product_dimension:
--- M626 25 L, 800 W microwave, 1,100 W grill, combi microwave and grill, full
+-- M626 25 L, 900 W microwave, 1,200 W grill, combi microwave and grill, full
 -- digital touch screen, stainless steel cavity, handle-free door, 60 minute
--- timer, auto clean, 8 auto menus, 595 x 390 x 350 mm plus a 20 mm trim, opening
--- 570 to 600 x 380 to 395 mm, 370 mm deep; O7559 75 L, nine baking functions
--- with air fry and an air fry rack, 598 x 592 x 577 mm; VA05 70 L, 9 baking + 3
+-- timer, auto clean, 8 auto menus, 595 x 390 x 400 mm, opening 565 x 365 to
+-- 380 mm, 550 mm deep; O7559 75 L, nine baking functions with air fry and an air
+-- fry rack, 598 x 598 x 577 mm, opening 565 x 590 to 600 mm, 585 mm deep; VA05 70 L, 9 baking + 3
 -- steam, 2 combi, air fryer, defrost; VA06 70 L, 8 baking, 3 steaming, 2 air
--- fryer, steam grill and steam bake, defrost; ovens' opening 570 to 600 x 595
--- to 600 mm, 560 / 563 mm deep. No microwave function appears on any oven's
+-- fryer, steam grill and steam bake, defrost; the combis' opening 570 to 600 x
+-- 595 to 600 mm, 563 mm deep. No microwave function appears on any oven's
 -- sheet, and no convection or baking function on the M626's. The physics
 -- (water molecules, the outer few centimetres, no browning at 100°C, metal
 -- reflecting microwaves) is general and stated generally. The M626 lists no
@@ -60,7 +66,7 @@ VALUES (156, 'microwave-vs-oven', 'buying-guide/microwave-vs-oven', 'buying-guid
 
 - **Microwave:** the fastest way to reheat rice and lauk, defrost, melt and warm. Food comes out hot, but pale and soft.
 - **Oven:** for cakes, bread, cookies, roast chicken, grilled fish and anything that should brown or crisp. It takes longer.
-- **A microwave with a grill:** browns the surface too. The VATTI [M626](/built-in-microwave-m626/) has an 800 W microwave, a 1,100 W grill and a combi mode that runs both together.
+- **A microwave with a grill:** browns the surface too. The VATTI [M626](/built-in-microwave-m626/) has a 900 W microwave, a 1,200 W grill and a combi mode that runs both together.
 - **Do you need both?** If you bake, roast or steam and also reheat every day, yes. None of VATTI''s built-in ovens has a microwave function, and the M626 lists no baking or convection function.
 
 [Ask us which suits your kitchen](https://wa.me/60123366082)
@@ -114,8 +120,8 @@ The price is time. An oven needs preheating, and most of what you bake or roast 
 
 A microwave with a grill closes part of the gap. The [VATTI M626](/built-in-microwave-m626/) has three ways to heat:
 
-- **Microwave, 800 W:** for reheating and warming, as above.
-- **Grill, 1,100 W:** browns and crisps the surface, the part a microwave cannot do.
+- **Microwave, 900 W:** for reheating and warming, as above.
+- **Grill, 1,200 W:** browns and crisps the surface, the part a microwave cannot do.
 - **Combi, microwave and grill together:** the microwave heats the food through while the grill browns the top, so a lasagna, a gratin or last night''s fried chicken comes out hot and browned rather than pale and soft.
 
 It holds 25 litres in a stainless steel cavity, has 8 auto cooking menus, a 60 minute timer, a full digital touch screen and a handle-free door, and an auto clean function. If the cavity is already burnt on, see [how to clean a burnt microwave](/tips-tricks/how-to-clean-a-burnt-microwave-oven/).
@@ -134,18 +140,18 @@ None of VATTI''s three built-in ovens has a microwave function. They heat with e
 
 So a VATTI oven reheats with hot air or steam: better for food that should be crisp or should not dry out, slower for a plate of rice you want hot in minutes. That plate is the microwave''s job.
 
-## Matching 60 cm widths and openings
+## Matching 60 cm widths, different openings
 
-All four are 60 cm built-in appliances and take a cabinet opening of the same width, 570 to 600 mm. The microwave is shorter, so a VATTI microwave and oven are the same width across the front and read as a pair in a run of cabinets. Every figure is from the model''s drawing in VATTI''s 2026 catalogue.
+All four are 60 cm built-in appliances, 595 to 598 mm across the front, so a VATTI microwave and oven read as a pair in a run of cabinets. The openings behind those fronts are not the same, so each appliance needs one made to its own figures. The M626 and O7559 figures are from their instruction manuals; the VA05 and VA06 figures are from the drawing in VATTI''s 2026 catalogue.
 
 | Model | Size (W x H x D) | Cabinet opening (W x H) | Opening depth | Capacity |
 | --- | --- | --- | --- | --- |
-| [M626](/built-in-microwave-m626/) | 595 x 390 x 350 mm, plus a 20 mm trim | 570 to 600 x 380 to 395 mm | 370 mm or more | 25 L |
-| [O7559](/vatti-built-in-air-fryer-oven-07559/) | 598 x 592 x 577 mm | 570 to 600 x 595 to 600 mm | 560 mm or more | 75 L |
+| [M626](/built-in-microwave-m626/) | 595 x 390 x 400 mm | 565 x 365 to 380 mm | 550 mm or more | 25 L |
+| [O7559](/vatti-built-in-air-fryer-oven-07559/) | 598 x 598 x 577 mm | 565 x 590 to 600 mm | 585 mm or more | 75 L |
 | [VA05](/built-in-combi-oven-va05/) | 595 x 595 x 563 mm | 570 to 600 x 595 to 600 mm | 563 mm or more | 70 L |
 | [VA06](/vatti-magic-series-combi-oven-va06/) | 595 x 595 x 563 mm | 570 to 600 x 595 to 600 mm | 563 mm or more | 70 L |
 
-Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) explains how to read these ranges and measure a cabinet.
+Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) explains how to read these figures and measure a cabinet.
 
 ## When a kitchen needs both
 
@@ -186,5 +192,5 @@ A microwave for speed, for rice, curry and soup. An oven for food that should st
 A microwave is for speed, an oven for browning, baking and roasting, and a microwave with a grill sits between them. If your kitchen bakes, roasts or steams and also reheats every day, it needs both, and VATTI''s microwave and three ovens share the same 60 cm width. [Compare VATTI built-in ovens](/combi-and-steam-oven-in-malaysia/), see the [M626 built-in microwave](/built-in-microwave-m626/), or find a dealer on our [store locations page](/store-locations/).
 
 [Compare VATTI built-in ovens](/combi-and-steam-oven-in-malaysia/)
-', 1650, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2026-12-05T17:00:00+08:00', 0, 1, 'en-MY', 'microwave-vs-oven');
+', 1650, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:00:00+08:00', 0, 1, 'en-MY', 'microwave-vs-oven');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (156, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

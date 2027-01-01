@@ -1283,7 +1283,9 @@ SELECT id, 3, 'product', 'Depth', '563 mm', NULL FROM product WHERE slug = 'buil
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Capacity', '70 L', 'twelve functions' FROM product WHERE slug = 'built-in-combi-oven-va05';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 5, 'product', 'Power', '3,000 W', '220 to 240 V' FROM product WHERE slug = 'built-in-combi-oven-va05';
+SELECT id, 5, 'product', 'Power', '2,800 W', '220 to 240 V' FROM product WHERE slug = 'built-in-combi-oven-va05';
+-- 2,800 W is the manual's rated power (p.2), by the owner's decision of 2027-01-01.
+-- It was 3,000 W, from the old site's specification picture. Do not put that back.
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 6, 'installation', 'Cabinet column', '60 cm built-in', 'VATTI publishes no cut-out drawing for this model; the body is the same 595mm as the VA06, whose stated cut-out is 560 x 595 x 550mm' FROM product WHERE slug = 'built-in-combi-oven-va05';
 
@@ -1642,25 +1644,32 @@ SELECT id, 4, 'What warranty does the O755P carry, and where can I buy it?',
   FROM product WHERE slug = 'vatti-built-in-oven-o755p';
 
 -- vatti-built-in-air-fryer-oven-07559 ---------------------------------------
+-- Height and cabinet opening from the instruction manual (p.14) since 2027-01-01,
+-- by the owner's decision that day ("The manuals are right, correct the
+-- website"). The composite picture on the old site and the 2026 catalogue say
+-- 592 mm high; do not put that back.
 
 UPDATE product SET intro_md =
-  'A 75 litre built-in oven that air-fries a full tray rather than a basket: double M-shaped elements across the top and one at the back give it even heat with the cavity left clear. Nine baking modes, a three-layer low-E door that comes off without tools, 598 x 592 x 577 mm.'
+  'A 75 litre built-in oven that air-fries a full tray rather than a basket: double M-shaped elements across the top and one at the back give it even heat with the cavity left clear. Nine baking modes, a three-layer low-E door that comes off without tools, 598 x 598 x 577 mm.'
+  WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+UPDATE product SET space_note_md =
+  '[Please confirm the cabinet size with us before you build.](https://wa.me/60123366082)'
   WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 1, 'product', 'Width', '598 mm', NULL, 'width', 598, 598 FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 2, 'product', 'Height', '592 mm', NULL FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+SELECT id, 2, 'product', 'Height', '598 mm', 'at the front; the body behind it is 585 mm' FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 3, 'product', 'Depth', '577 mm', NULL FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+SELECT id, 3, 'product', 'Depth', '577 mm', '555 mm body plus a 22 mm door' FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Capacity', '75 L', 'nine baking modes including air-fry' FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 5, 'installation', 'Cabinet column', '60 cm built-in', 'a little deeper than the 563mm ovens at 577mm; check the cabinet depth' FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+SELECT id, 5, 'installation', 'Cabinet column', '60 cm built-in', 'a cabinet at least 600 mm wide on the outside' FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size cabinet does the 07559 need?',
-  'The oven is 598 x 592 x 577 mm, a standard 60cm column, but note the 577mm depth: it is 14mm deeper than VATTI''s other built-in ovens, so check the cabinet before ordering.'
+  'An opening 565 mm wide inside, 590 to 600 mm high and at least 585 mm deep, in a cabinet at least 600 mm wide on the outside. The oven itself is 598 mm wide and 598 mm high at the front, and 577 mm deep: a 555 mm body plus a 22 mm door. That opening is narrower and deeper than the one VATTI''s combi ovens take, so a cabinet made for one of those needs checking first. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082)'
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Does it really air-fry, or is it a fan oven with a label?',
@@ -1924,15 +1933,15 @@ SELECT id, 4, 'What warranty does the VA04 carry, and where can I buy it?',
 -- built-in-microwave-m626 ---------------------------------------------------
 
 UPDATE product SET intro_md =
-  'A 25 litre built-in microwave with a grill: 800 W of microwave, 1,100 W of grill, and a combi mode that runs both so things brown instead of steaming. A stainless cavity, a full digital touch screen, a 60 minute timer and no handle on the door, so it sits flush in a cabinet run.'
+  'A 25 litre built-in microwave with a grill: 900 W of microwave, 1,200 W of grill, and a combi mode that runs both so things brown instead of steaming. A stainless cavity, a full digital touch screen, a 60 minute timer and no handle on the door, so it sits flush in a cabinet run.'
   WHERE slug = 'built-in-microwave-m626';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 1, 'product', 'Capacity', '25 L', NULL FROM product WHERE slug = 'built-in-microwave-m626';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 2, 'product', 'Microwave power', '800 W', NULL FROM product WHERE slug = 'built-in-microwave-m626';
+SELECT id, 2, 'product', 'Microwave power', '900 W', 'output' FROM product WHERE slug = 'built-in-microwave-m626';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 3, 'product', 'Grill power', '1,100 W', 'with a combi microwave and grill mode' FROM product WHERE slug = 'built-in-microwave-m626';
+SELECT id, 3, 'product', 'Grill power', '1,200 W', 'with a combi microwave and grill mode' FROM product WHERE slug = 'built-in-microwave-m626';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Cavity', 'Stainless steel', NULL FROM product WHERE slug = 'built-in-microwave-m626';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -1940,14 +1949,14 @@ SELECT id, 5, 'product', 'Controls', 'Full digital touch screen', '60 minute tim
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size cabinet does the M626 need?',
-  'A 60cm cabinet column. The catalogue drawing gives an opening 570 to 600 mm wide, 380 to 395 mm high and at least 370 mm deep. The microwave itself is 595 x 390 x 350 mm, plus a 20 mm front trim.'
+  'An opening 565 mm wide, 365 to 380 mm high and at least 550 mm deep, including a 100 mm vent space at the back. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082)'
   FROM product WHERE slug = 'built-in-microwave-m626';
--- Rewritten 2026-12-02. It said VATTI publishes no drawing for the M626, but
--- catalogue p.22 does, and its figures have been on this page's dimension
--- table since product-outline-dimensions-2026-09.sql.
+-- The owner decided on 2027-01-01 that the manual is right, not the catalogue, for
+-- this model's power, depth and cabinet opening. The page's fuller answer is in
+-- refresh-m626-size-and-power-2027-01.sql.
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'What does the combi mode do?',
-  'It runs the microwave and the 1,100 W grill together, so food heats through from the microwave while the grill browns the surface. A microwave alone reheats; combi is what stops leftovers coming out pale and soft.'
+  'It runs the microwave and the 1,200 W grill together, so food heats through from the microwave while the grill browns the surface. A microwave alone reheats; combi is what stops leftovers coming out pale and soft.'
   FROM product WHERE slug = 'built-in-microwave-m626';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'Why is there no handle?',

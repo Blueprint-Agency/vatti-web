@@ -578,6 +578,11 @@ function ProductView({ product }: { product: Product }) {
                           </div>
                         ))}
                       </dl>
+                      {section === "installation" && product.space_note_md && (
+                        <p className="mt-4 text-ink">
+                          <Inline text={product.space_note_md} />
+                        </p>
+                      )}
                     </div>
                   );
                 })}

@@ -10,6 +10,9 @@
 -- grill on a microwave limited, which the M626 section answers with what the
 -- combi mode is for and what it is not.
 --
+-- M626 and O7559 figures corrected 2027-01-01 to the manuals, by the owner's
+-- decision; see the English file before changing any of them.
+--
 -- Same outline, tables, FAQ, models, figures and link targets as the English.
 -- Product pages keep their English URLs; the oven pillar, the steam oven guide
 -- and the air fryer salmon recipe link to their Chinese editions; the oven
@@ -28,7 +31,7 @@ VALUES (158, 'microwave-vs-oven', 'buying-guide/microwave-vs-oven', 'buying-guid
 
 - **微波炉：**翻热米饭和菜肴、解冻、融化、加热，最快的方法。食物出来是热的，但颜色发白、口感偏软。
 - **烤箱：**做蛋糕、面包、饼干、烤鸡、烤鱼，以及任何需要上色或烤脆的食物。需要的时间较长。
-- **带烧烤功能的微波炉：**也能让表面上色。VATTI 华帝 [M626](/built-in-microwave-m626/) 有 800 W 微波、1,100 W 烧烤，以及同时运行两者的组合模式。
+- **带烧烤功能的微波炉：**也能让表面上色。VATTI 华帝 [M626](/built-in-microwave-m626/) 有 900 W 微波、1,200 W 烧烤，以及同时运行两者的组合模式。
 - **两样都需要吗？**如果你烘焙、烤肉或蒸煮，同时每天都要翻热食物，需要。VATTI 华帝的嵌入式烤箱都没有微波功能，M626 也没有列出烘焙或热风对流功能。
 
 [向我们咨询哪款适合你的厨房](https://wa.me/60123366082)
@@ -82,8 +85,8 @@ VALUES (158, 'microwave-vs-oven', 'buying-guide/microwave-vs-oven', 'buying-guid
 
 带烧烤功能的微波炉能补上一部分差距。[VATTI 华帝 M626](/built-in-microwave-m626/) 有三种加热方式：
 
-- **微波，800 W：**翻热菜肴、加热饮品，如上所述。
-- **烧烤，1,100 W：**让表面上色、变脆，正是微波做不到的部分。
+- **微波，900 W：**翻热菜肴、加热饮品，如上所述。
+- **烧烤，1,200 W：**让表面上色、变脆，正是微波做不到的部分。
 - **组合，微波加烧烤同时运行：**微波把食物热透，烧烤同时让顶部上色，所以千层面、焗烤或昨晚的炸鸡出来又热又有焦色，而不是发白发软。
 
 它的不锈钢内胆容量 25 公升，有 8 道自动烹饪菜单、60 分钟定时、全数码触控屏、无把手门，以及自动清洁功能。如果内胆已经烧焦，可参考[如何清洁烧焦的微波炉](/tips-tricks/how-to-clean-a-burnt-microwave-oven/)（英文）。
@@ -102,18 +105,18 @@ VATTI 华帝的三款嵌入式烤箱都没有微波功能。它们用发热管�
 
 所以 VATTI 华帝烤箱翻热靠的是热空气或蒸汽：对需要保持酥脆或不能变干的食物更好，但想几分钟就吃上一盘热饭，就比较慢。那盘饭是微波炉的工作。
 
-## 同样 60 cm 宽，开孔也一致
+## 同样 60 cm 宽，开孔各不相同
 
-四款都是 60 cm 嵌入式电器，橱柜开孔宽度一样，都是 570 至 600 mm。微波炉比较矮，所以 VATTI 华帝的微波炉和烤箱正面一样宽，放在一排橱柜里看起来是一对。所有数字都来自 VATTI 华帝 2026 年产品目录里各型号的尺寸图。
+四款都是 60 cm 嵌入式电器，正面宽 595 至 598 mm，所以 VATTI 华帝的微波炉和烤箱放在一排橱柜里看起来是一对。正面后方的橱柜开孔却不一样，每一台都要按自己的尺寸开孔。M626 和 O7559 的数字来自各自的说明书；VA05 和 VA06 的数字来自 VATTI 华帝 2026 年产品目录里的尺寸图。
 
 | 型号 | 尺寸（宽 x 高 x 深） | 橱柜开孔（宽 x 高） | 开孔深度 | 容量 |
 | --- | --- | --- | --- | --- |
-| [M626](/built-in-microwave-m626/) | 595 x 390 x 350 mm，另加 20 mm 面框 | 570 至 600 x 380 至 395 mm | 370 mm 或以上 | 25 L |
-| [O7559](/vatti-built-in-air-fryer-oven-07559/) | 598 x 592 x 577 mm | 570 至 600 x 595 至 600 mm | 560 mm 或以上 | 75 L |
+| [M626](/built-in-microwave-m626/) | 595 x 390 x 400 mm | 565 x 365 至 380 mm | 550 mm 或以上 | 25 L |
+| [O7559](/vatti-built-in-air-fryer-oven-07559/) | 598 x 598 x 577 mm | 565 x 590 至 600 mm | 585 mm 或以上 | 75 L |
 | [VA05](/built-in-combi-oven-va05/) | 595 x 595 x 563 mm | 570 至 600 x 595 至 600 mm | 563 mm 或以上 | 70 L |
 | [VA06](/vatti-magic-series-combi-oven-va06/) | 595 x 595 x 563 mm | 570 至 600 x 595 至 600 mm | 563 mm 或以上 | 70 L |
 
-我们的[嵌入式烤箱尺寸指南](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/)（英文）说明怎么看这些范围、怎么量橱柜。
+我们的[嵌入式烤箱尺寸指南](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/)（英文）说明怎么看这些数字、怎么量橱柜。
 
 ## 什么样的厨房两样都需要
 
@@ -154,6 +157,6 @@ VATTI 华帝的三款嵌入式烤箱都没有微波功能。它们用发热管�
 微波炉求快，烤箱负责上色、烘焙和烤肉，带烧烤功能的微波炉介于两者之间。如果你的厨房既烘焙、烤肉或蒸煮，又每天翻热食物，两样都需要，而 VATTI 华帝的微波炉和三款烤箱都是同样的 60 cm 宽度。[比较 VATTI 华帝嵌入式烤箱](/zh/combi-and-steam-oven-in-malaysia/)，看看 [M626 嵌入式微波炉](/built-in-microwave-m626/)，或在我们的[门店地址页面](/store-locations/)找到附近的经销商。
 
 [比较 VATTI 华帝嵌入式烤箱](/zh/combi-and-steam-oven-in-malaysia/)
-', 2500, 7, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2026-12-05T17:00:00+08:00', 0, 1, 'zh-MY', 'microwave-vs-oven',
+', 2500, 7, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:00:00+08:00', 0, 1, 'zh-MY', 'microwave-vs-oven',
 'VATTI 华帝嵌入式蒸烤箱装在与视线齐平的深色胡桃木橱柜里，显示屏亮着，旁边是大理石墙面。');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (158, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

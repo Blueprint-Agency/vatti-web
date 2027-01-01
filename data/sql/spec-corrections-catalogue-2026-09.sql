@@ -5,6 +5,12 @@
 -- and the site did not, and fixes four typos. Nothing is inferred: each bullet
 -- below is printed on the page cited.
 --
+-- Superseded in part on 2027-01-01. The owner decided that day, where a manual
+-- and this catalogue disagree on the O7559, the M626 or the VA05's power: "The
+-- manuals are right, correct the website". The 07559 power and opening rows below
+-- now carry the manual's figures. The VA05 and VA06 openings at the foot of this
+-- file are NOT part of that: there the catalogue still wins (2026-09-15).
+--
 -- Not changed here, because the catalogue and the site disagree and only the
 -- client can say which is current: the V917 colour names (catalogue Carbon
 -- Grey and Malaysian Batik, site Carbon Black and Batik White since 2026-08),
@@ -262,24 +268,26 @@ DELETE FROM product_spec
   WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-oylimpic-hob-m822g') AND raw_text = 'Tempered Glass';
 
 -- ── ovens ──────────────────────────────────────────────────────────────────
--- 07559, page 14 and page 22. Two scrape typos, and the catalogue now prints
--- the cabinet opening the site could only guess at.
+-- 07559, page 14. Two scrape typos. The cabinet opening came from the catalogue's
+-- page 22 until 2027-01-01 (570 to 600 wide, 595 to 600 high, 560 deep); it is now
+-- the instruction manual's, page 14, by the owner's decision of that date. Do not
+-- put the catalogue's back.
+-- The power is the manual's too (p.16): the catalogue and the old site say 2800W,
+-- and the owner confirmed 2000W on 2027-01-01.
 UPDATE product_spec SET raw_text = 'Capacity: 75L (Nett)', spec_key = 'Capacity', spec_value = '75L (Nett)'
   WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559') AND raw_text LIKE 'Capacity : 75L%';
 UPDATE product_spec SET raw_text = 'A+ Energy Consumption'
   WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559') AND raw_text = 'A+ Energy Consumpt ion';
 UPDATE product_spec SET raw_text = 'Voltage: 220 to 240V', spec_key = 'Voltage', spec_value = '220 to 240V'
   WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559') AND raw_text LIKE 'Voltage :%';
-UPDATE product_spec SET raw_text = 'Power: 2800W', spec_key = 'Power', spec_value = '2800W'
+UPDATE product_spec SET raw_text = 'Power: 2000W', spec_key = 'Power', spec_value = '2000W'
   WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559') AND raw_text LIKE 'Power :%';
-UPDATE product_dimension SET note = '598 mm wide and 592 mm high at the fascia, 577 mm deep including the 22 mm door'
-  WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559') AND label = 'Cabinet column';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT p.id, (SELECT max(position) + 1 FROM product_dimension WHERE product_id = p.id), 'installation', 'Cabinet opening, width', '570 to 600 mm', 'per the catalogue drawing', 'opening', 570, 600 FROM product p WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+SELECT p.id, (SELECT max(position) + 1 FROM product_dimension WHERE product_id = p.id), 'installation', 'Cabinet opening, width', '565 mm', 'inside, between the cabinet sides', 'opening', 565, 565 FROM product p WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT p.id, (SELECT max(position) + 1 FROM product_dimension WHERE product_id = p.id), 'installation', 'Cabinet opening, height', '595 to 600 mm', NULL, NULL, NULL, NULL FROM product p WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+SELECT p.id, (SELECT max(position) + 1 FROM product_dimension WHERE product_id = p.id), 'installation', 'Cabinet opening, height', '590 to 600 mm', NULL, NULL, NULL, NULL FROM product p WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT p.id, (SELECT max(position) + 1 FROM product_dimension WHERE product_id = p.id), 'installation', 'Cabinet opening, depth', '560 mm minimum', NULL, NULL, NULL, NULL FROM product p WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
+SELECT p.id, (SELECT max(position) + 1 FROM product_dimension WHERE product_id = p.id), 'installation', 'Cabinet opening, depth', '585 mm minimum', NULL, NULL, NULL, NULL FROM product p WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 -- VA05, page 16
 INSERT INTO product_spec (product_id, position, spec_key, spec_value, raw_text)

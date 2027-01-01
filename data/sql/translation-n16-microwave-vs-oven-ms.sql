@@ -11,6 +11,9 @@
 -- is an AI Overview, a Facebook post, TikTok videos and Indonesian brand blogs
 -- (perbedaan, not perbezaan): no Malaysian Malay guide, no table, no sizes.
 --
+-- M626 and O7559 figures corrected 2027-01-01 to the manuals, by the owner's
+-- decision; see the English file before changing any of them.
+--
 -- Same outline, tables, FAQ, models, figures and link targets as the English.
 -- Product pages keep their English URLs; the oven pillar, the steam oven guide
 -- and the air fryer salmon recipe link to their Malay editions; the oven size
@@ -29,7 +32,7 @@ VALUES (157, 'perbezaan-microwave-dan-oven', 'panduan-membeli/perbezaan-microwav
 
 - **Microwave:** cara paling cepat untuk memanaskan semula nasi dan lauk, menyahbeku, mencairkan dan memanaskan. Makanan keluar panas, tetapi pucat dan lembik.
 - **Oven:** untuk kek, roti, biskut, ayam panggang, ikan bakar dan apa sahaja yang perlu perang atau rangup. Ia mengambil masa lebih lama.
-- **Microwave dengan gril:** menjadikan permukaan perang juga. [M626](/built-in-microwave-m626/) VATTI ada microwave 800 W, gril 1,100 W dan mod kombi yang menjalankan kedua-duanya serentak.
+- **Microwave dengan gril:** menjadikan permukaan perang juga. [M626](/built-in-microwave-m626/) VATTI ada microwave 900 W, gril 1,200 W dan mod kombi yang menjalankan kedua-duanya serentak.
 - **Perlukah kedua-duanya?** Jika anda membakar, memanggang atau mengukus dan juga memanaskan semula makanan setiap hari, ya. Tiada satu pun oven terbina dalam VATTI yang ada fungsi microwave, dan M626 tidak menyenaraikan fungsi membakar atau konveksi.
 
 [Tanya kami mana yang sesuai untuk dapur anda](https://wa.me/60123366082)
@@ -83,8 +86,8 @@ Harganya ialah masa. Oven perlu dipanaskan dahulu, dan kebanyakan yang anda baka
 
 Microwave dengan gril merapatkan sebahagian jurang itu. [VATTI M626](/built-in-microwave-m626/) ada tiga cara memanaskan:
 
-- **Microwave, 800 W:** untuk memanaskan semula lauk dan memanaskan minuman, seperti di atas.
-- **Gril, 1,100 W:** menjadikan permukaan perang dan rangup, bahagian yang tidak dapat dilakukan microwave.
+- **Microwave, 900 W:** untuk memanaskan semula lauk dan memanaskan minuman, seperti di atas.
+- **Gril, 1,200 W:** menjadikan permukaan perang dan rangup, bahagian yang tidak dapat dilakukan microwave.
 - **Kombi, microwave dan gril serentak:** microwave memanaskan makanan hingga ke dalam sementara gril menjadikan bahagian atas perang, jadi lasagna, gratin atau ayam goreng semalam keluar panas dan perang, bukan pucat dan lembik.
 
 Ia memuatkan 25 liter dalam ruang keluli tahan karat, ada 8 menu masakan automatik, pemasa 60 minit, skrin sentuh digital penuh, pintu tanpa pemegang dan fungsi pembersihan automatik. Untuk ruang yang sudah terlalu kotor, lihat [cara membersihkan microwave yang hangus](/tips-tricks/how-to-clean-a-burnt-microwave-oven/) (dalam bahasa Inggeris).
@@ -103,18 +106,18 @@ Tiada satu pun daripada tiga oven terbina dalam VATTI yang ada fungsi microwave.
 
 Jadi oven VATTI memanaskan semula dengan udara panas atau wap: lebih baik untuk makanan yang perlu rangup atau tidak boleh kering, tetapi lebih perlahan untuk sepinggan nasi yang anda mahu panas dalam beberapa minit. Pinggan itu kerja microwave.
 
-## Lebar 60 cm dan bukaan kabinet yang sepadan
+## Lebar 60 cm yang sepadan, bukaan kabinet yang berbeza
 
-Keempat-empatnya ialah peralatan terbina dalam 60 cm dan mengambil bukaan kabinet dengan lebar yang sama, 570 hingga 600 mm. Microwave lebih rendah, jadi microwave dan oven VATTI sama lebar di bahagian depan dan kelihatan sepasang dalam deretan kabinet. Setiap angka diambil daripada lukisan model dalam katalog VATTI 2026.
+Keempat-empatnya ialah peralatan terbina dalam 60 cm, dengan lebar depan 595 hingga 598 mm, jadi microwave dan oven VATTI kelihatan sepasang dalam deretan kabinet. Bukaan kabinet di belakangnya pula tidak sama, jadi setiap satu perlukan bukaan mengikut ukurannya sendiri. Angka M626 dan O7559 diambil daripada manual arahannya; angka VA05 dan VA06 daripada lukisan dalam katalog VATTI 2026.
 
 | Model | Saiz (L x T x D) | Bukaan kabinet (L x T) | Kedalaman bukaan | Kapasiti |
 | --- | --- | --- | --- | --- |
-| [M626](/built-in-microwave-m626/) | 595 x 390 x 350 mm, tambah bingkai 20 mm | 570 hingga 600 x 380 hingga 395 mm | 370 mm atau lebih | 25 L |
-| [O7559](/vatti-built-in-air-fryer-oven-07559/) | 598 x 592 x 577 mm | 570 hingga 600 x 595 hingga 600 mm | 560 mm atau lebih | 75 L |
+| [M626](/built-in-microwave-m626/) | 595 x 390 x 400 mm | 565 x 365 hingga 380 mm | 550 mm atau lebih | 25 L |
+| [O7559](/vatti-built-in-air-fryer-oven-07559/) | 598 x 598 x 577 mm | 565 x 590 hingga 600 mm | 585 mm atau lebih | 75 L |
 | [VA05](/built-in-combi-oven-va05/) | 595 x 595 x 563 mm | 570 hingga 600 x 595 hingga 600 mm | 563 mm atau lebih | 70 L |
 | [VA06](/vatti-magic-series-combi-oven-va06/) | 595 x 595 x 563 mm | 570 hingga 600 x 595 hingga 600 mm | 563 mm atau lebih | 70 L |
 
-[Panduan saiz oven terbina dalam](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) kami (dalam bahasa Inggeris) menerangkan cara membaca julat ini dan mengukur kabinet.
+[Panduan saiz oven terbina dalam](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) kami (dalam bahasa Inggeris) menerangkan cara membaca angka ini dan mengukur kabinet.
 
 ## Bila dapur perlukan kedua-duanya
 
@@ -155,6 +158,6 @@ Microwave untuk kelajuan, bagi nasi, kari dan sup. Oven untuk makanan yang perlu
 Microwave untuk kelajuan, oven untuk warna perang, membakar dan memanggang, dan microwave dengan gril terletak di antara kedua-duanya. Jika dapur anda membakar, memanggang atau mengukus dan juga memanaskan semula makanan setiap hari, ia perlukan kedua-duanya, dan microwave serta tiga oven VATTI berkongsi lebar 60 cm yang sama. [Bandingkan oven terbina dalam VATTI](/ms/ketuhar-kombi/), lihat [microwave terbina dalam M626](/built-in-microwave-m626/), atau cari pengedar di [halaman lokasi kedai](/store-locations/) kami.
 
 [Bandingkan oven terbina dalam VATTI](/ms/ketuhar-kombi/)
-', 1600, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2026-12-05T17:00:00+08:00', 0, 1, 'ms-MY', 'microwave-vs-oven',
+', 1600, 8, 'Vatti Malaysia', 9135, '2026-12-05T17:00:00+08:00', '2027-01-01T13:00:00+08:00', 0, 1, 'ms-MY', 'microwave-vs-oven',
 'Oven kombi terbina dalam VATTI dipasang pada paras mata dalam deretan kabinet kayu walnut gelap, paparannya menyala di sebelah dinding marmar.');
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (157, (SELECT id FROM blog_category WHERE slug = 'buying-guide'), 1);

@@ -58,6 +58,7 @@ export type Product = {
   series: string | null;
   colour_variant: string | null;
   intro_md: string | null;
+  space_note_md: string | null;
   seo_title: string | null;
   meta_description: string | null;
   category_slug: string;
@@ -115,7 +116,7 @@ export function productSlugs(): string[] {
 export function getProduct(slug: string): Product | undefined {
   return get<Product>(
     `SELECT p.id, p.slug, p.kind, p.model_code, p.secondary_model, p.name, p.series,
-            p.colour_variant, p.intro_md, p.seo_title, p.meta_description,
+            p.colour_variant, p.intro_md, p.space_note_md, p.seo_title, p.meta_description,
             c.slug AS category_slug, c.name AS category_name
        FROM product p
        JOIN product_category c ON c.id = p.category_id

@@ -205,15 +205,13 @@ INSERT INTO product_dimension (product_id, position, section, label, value, note
   (27, 9, 'installation', 'Cut-out depth', '495 mm', NULL, NULL, NULL, NULL);
 
 -- ═══ MICROWAVE ═════════════════════════════════════════════════════════════
--- M626 (id 37) — catalogue p.22. Had capacity and power but no box and no
--- niche, which is the pair that decides whether it goes in the cabinet.
+-- M626 (id 37). The catalogue (p.22) gives 350 mm deep plus a 20 mm trim and an
+-- opening 570 to 600 x 380 to 395 x 370 mm. The instruction manual disagrees, and
+-- the owner decided on 2027-01-01 that the manual is right, so the depth and the
+-- three opening rows are in refresh-m626-size-and-power-2027-01.sql instead.
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm) VALUES
-  (37,  6, 'product', 'Width', '595 mm', '512 mm at the body, behind the trim', NULL, NULL, NULL),
-  (37,  7, 'product', 'Height', '390 mm', NULL, NULL, NULL, NULL),
-  (37,  8, 'product', 'Depth', '350 mm', 'plus a 20 mm front trim', NULL, NULL, NULL),
-  (37,  9, 'installation', 'Cabinet opening, width', '570 to 600 mm', NULL, NULL, NULL, NULL),
-  (37, 10, 'installation', 'Cabinet opening, height', '380 to 395 mm', NULL, NULL, NULL, NULL),
-  (37, 11, 'installation', 'Cabinet opening, depth', '370 mm minimum', NULL, NULL, NULL, NULL);
+  (37,  6, 'product', 'Width', '595 mm', 'at the front frame', NULL, NULL, NULL),
+  (37,  7, 'product', 'Height', '390 mm', NULL, NULL, NULL, NULL);
 
 -- ═══ DISHWASHER ════════════════════════════════════════════════════════════
 -- DWID3 (ids 40 and 41) was here as the catalogue's shared DWBB7/DWID3 outline.

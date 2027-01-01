@@ -153,9 +153,9 @@ UPDATE product_category SET
 UPDATE product_category SET
   seo_title = 'Built-in Oven Malaysia | VATTI Combi, Steam & Air Fryer Ovens',
   meta_description =
-    'VATTI built-in ovens in Malaysia: 60 cm, 70 to 75L, for a 570 to 600 mm cabinet opening. Combi ovens that steam, bake and air fry in one cavity.',
+    'VATTI built-in ovens in Malaysia: 60 cm wide, 70 to 75L, with the cabinet opening for each model. Combi ovens that steam, bake and air fry in one cavity.',
   intro_md =
-    'Every VATTI built-in oven is a 60 cm oven for a cabinet opening 570 to 600 mm wide. Two are combi ovens that steam, bake and air fry in one cavity, with three steam levels and a steam-rice mode; the VA06 adds porridge. The third is a 75L air fryer oven, and beside them sits a 25L built-in microwave.'
+    'Every VATTI built-in oven is a 60 cm oven. Two are combi ovens that steam, bake and air fry in one cavity, with three steam levels and a steam-rice mode; the VA06 adds porridge. Both take a cabinet opening 570 to 600 mm wide. The third is a 75L air fryer oven for an opening 565 mm wide, and beside them sits a 25L built-in microwave.'
   WHERE slug = 'combi-and-steam-oven-in-malaysia';
 
 -- ── the purifier page's head ───────────────────────────────────────────────
@@ -894,6 +894,9 @@ UPDATE product SET intro_md =
 -- dough. No page in the top ten frames a combi that way, and the VA05 and VA06
 -- spec rows carry every mode it names. No price, energy or installation copy,
 -- by the client's decision (2026-10-03).
+-- The O7559 and M626 figures here follow their instruction manuals since
+-- 2027-01-01, by the owner's decision that day, not the 2026 catalogue. The VA05
+-- and VA06 openings stay on the catalogue (ruling of 2026-09-15).
 INSERT INTO category_guide (category_id, position, heading, body_md, figure, figure_unit) VALUES
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 1,
    'Steam is what a Malaysian kitchen asks of an oven',
@@ -906,8 +909,8 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
    NULL, NULL),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 3,
-   'Built-in oven size: 60 cm, for a 570 to 600 mm opening',
-   'All three ovens are 60 cm built-in ovens: 595 mm wide and 595 mm high for the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/), 598 by 592 mm for the [O7559](/vatti-built-in-air-fryer-oven-07559/). Each takes a cabinet opening 570 to 600 mm wide and 595 to 600 mm high, at least 563 mm deep for the two combis and 560 mm for the O7559. Inside that is 70 litres on the VA05 and VA06 and 75 on the O7559, room for a family''s roast and its sides together. There is no 45 cm compact oven in the range, so measure the opening before choosing rather than after; each product page carries its model''s own drawing.',
+   'Built-in oven size: 60 cm, with an opening for each model',
+   'All three ovens are 60 cm built-in ovens: 595 mm wide and 595 mm high for the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/), 598 by 598 mm for the [O7559](/vatti-built-in-air-fryer-oven-07559/). The cabinet openings differ. The two combis take one 570 to 600 mm wide, 595 to 600 mm high and at least 563 mm deep; the O7559 takes one 565 mm wide, 590 to 600 mm high and at least 585 mm deep. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082) Capacity is 70 litres on the VA05 and VA06 and 75 on the O7559, room for a family''s roast and its sides together. There is no 45 cm compact oven in the range, so measure the opening before choosing rather than after; each product page carries its model''s own drawing.',
    '60', 'cm'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 4,
@@ -1011,11 +1014,11 @@ INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
   -- original ten follow as 4 to 13.
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 2,
    'What size is a built-in oven?',
-   'Most built-in ovens sold in Malaysia are 60 cm wide, and every VATTI oven is one. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) are 595 mm wide, 595 mm high and 563 mm deep; the [O7559](/vatti-built-in-air-fryer-oven-07559/) is 598 by 592 mm and 577 mm deep. All three take a cabinet opening 570 to 600 mm wide and 595 to 600 mm high. Capacity is 70 litres on the combis and 75 on the O7559. Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) shows how to measure the cabinet.'),
+   'Most built-in ovens sold in Malaysia are 60 cm wide, and every VATTI oven is one. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) are 595 mm wide, 595 mm high and 563 mm deep; the [O7559](/vatti-built-in-air-fryer-oven-07559/) is 598 by 598 mm and 577 mm deep. The VA05 and VA06 take a cabinet opening 570 to 600 mm wide, 595 to 600 mm high and at least 563 mm deep; the O7559 takes one 565 mm wide, 590 to 600 mm high and at least 585 mm deep. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082) Capacity is 70 litres on the combis and 75 on the O7559. Our [built-in oven size guide](/buying-guide/wall-oven-sizes-how-to-choose-perfect-built-in-oven-size/) shows how to measure the cabinet.'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 3,
    'Is there a built-in oven with a microwave?',
-   'Not in one appliance. None of the three VATTI ovens has a microwave function. The [M626](/built-in-microwave-m626/) is a separate 25L built-in microwave, 800 W with a 1,100 W grill, and the same 60 cm width as the ovens: it takes an opening 570 to 600 mm wide and 380 to 395 mm high.'),
+   'Not in one appliance. None of the three VATTI ovens has a microwave function. The [M626](/built-in-microwave-m626/) is a separate 25L built-in microwave, 900 W with a 1,200 W grill, and the same 60 cm width across the front as the ovens. Its cabinet opening is its own: 565 mm wide, 365 to 380 mm high and at least 550 mm deep. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082)'),
 
   ((SELECT id FROM product_category WHERE slug = 'combi-and-steam-oven-in-malaysia'), 1,
    'What is a built-in oven?',
