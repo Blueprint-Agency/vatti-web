@@ -56,6 +56,9 @@ export type Partner = { name: string; url: string; width: number; height: number
  * `product_category` table carries no image of its own, and picking by
  * sort_order keeps the choice stable across rebuilds rather than letting
  * SQLite hand back an arbitrary group member.
+ *
+ * Drafts are left out, and so is a category that is no product's main one
+ * (product_extra_category): its models are already on another card.
  */
 export function getCategoryCards(locale: Locale = "en"): CategoryCard[] {
   return all<Omit<CategoryCard, "href">>(
@@ -64,7 +67,7 @@ export function getCategoryCards(locale: Locale = "en"): CategoryCard[] {
             i.url, i.alt
        FROM product_category c
        LEFT JOIN product_category_i18n ci ON ci.category_id = c.id AND ci.lang = ?
-       LEFT JOIN product p ON p.category_id = c.id AND p.is_published = 1
+       JOIN product p ON p.category_id = c.id AND p.is_published = 1
        LEFT JOIN image i ON i.id = (
               SELECT f.hero_image_id
                 FROM product f
@@ -72,6 +75,7 @@ export function getCategoryCards(locale: Locale = "en"): CategoryCard[] {
                  AND f.hero_image_id IS NOT NULL
                ORDER BY f.sort_order, f.id
                LIMIT 1)
+      WHERE c.is_published = 1
       GROUP BY c.id
       ORDER BY c.sort_order`,
     TAG[locale]

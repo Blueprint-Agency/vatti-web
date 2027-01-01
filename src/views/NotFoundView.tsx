@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import { SiteHeader } from "@/components/SiteHeader";
 import { t, type Locale } from "@/i18n";
+import { publishedOnly } from "@/lib/queries/category";
 import { categoryHref, homeHref, staticHref } from "@/lib/routes";
 
 /**
@@ -44,7 +45,7 @@ export function notFoundTitle(locale: Locale): string {
 export function NotFoundView({ locale }: { locale: Locale }) {
   const n = t(locale).notFound;
   const links = [
-    ...CATEGORY_LINKS.map((slug) => ({ href: categoryHref(locale, slug), label: n.links[slug] })),
+    ...publishedOnly(CATEGORY_LINKS).map((slug) => ({ href: categoryHref(locale, slug), label: n.links[slug] })),
     ...STATIC_LINKS.map((page) => ({ href: staticHref(locale, page), label: n.links[page] })),
   ];
 

@@ -4,6 +4,7 @@ import { InstagramLogo } from "@phosphor-icons/react/dist/ssr/InstagramLogo";
 import { YoutubeLogo } from "@phosphor-icons/react/dist/ssr/YoutubeLogo";
 
 import { t, type Locale } from "@/i18n";
+import { publishedOnly } from "@/lib/queries/category";
 import { archiveHref, categoryHref, sectionLabel, staticHref } from "@/lib/routes";
 
 /** Phosphor has no Xiaohongshu/RedNote mark, so this stands in with the same
@@ -55,7 +56,7 @@ function columns(locale: Locale) {
     {
       id: "products",
       heading: f.products,
-      links: CATEGORY_SLUGS.map((slug) => ({
+      links: publishedOnly(CATEGORY_SLUGS).map((slug) => ({
         label: f.categories[slug],
         href: categoryHref(locale, slug),
       })),

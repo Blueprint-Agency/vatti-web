@@ -73,12 +73,29 @@ check("facets pointing at a missing spec row", `
      ON s.product_id = f.product_id AND s.position = f.source_position
    WHERE s.id IS NULL`);
 
-// The category page fronts this model. A signature filed under another
-// category renders a hood at the top of the dishwasher page.
+// The category page fronts this model. A signature from outside the category's
+// own list renders a hood at the top of the dishwasher page. A model listed there
+// as its second category counts as inside.
 check("signature product outside its own category", `
   SELECT c.slug, p.slug AS product
     FROM product_category c JOIN product p ON p.id = c.signature_product_id
-   WHERE p.category_id <> c.id OR p.is_published = 0`);
+   WHERE p.is_published = 0
+      OR (p.category_id <> c.id
+          AND NOT EXISTS (SELECT 1 FROM product_extra_category e
+                           WHERE e.product_id = p.id AND e.category_id = c.id))`);
+
+// The row would do nothing, and would read as if the product had moved.
+check("product listed a second time in its own main category", `
+  SELECT p.slug, c.slug AS category FROM product_extra_category e
+    JOIN product p ON p.id = e.product_id
+    JOIN product_category c ON c.id = e.category_id
+   WHERE p.category_id = e.category_id`);
+
+// Its breadcrumb, schema and "back to" link would all point at a 404.
+check("published product whose main category is unpublished", `
+  SELECT p.slug, c.slug AS category FROM product p
+    JOIN product_category c ON c.id = p.category_id
+   WHERE p.is_published = 1 AND c.is_published = 0`);
 
 // The series filter is the primary way the grid is browsed, so a published
 // model in no term is a model that disappears whichever chip is pressed. Only
@@ -102,7 +119,11 @@ check("series member filed under another category", `
 
 check("category content for a category with no products", `
   SELECT c.slug FROM product_category c
-   WHERE (SELECT count(*) FROM product p WHERE p.category_id = c.id AND p.is_published = 1) = 0
+   WHERE NOT EXISTS (
+           SELECT 1 FROM product p
+            WHERE p.is_published = 1
+              AND (p.category_id = c.id
+                   OR p.id IN (SELECT product_id FROM product_extra_category e WHERE e.category_id = c.id)))
      AND ((SELECT count(*) FROM category_guide g WHERE g.category_id = c.id) > 0
        OR (SELECT count(*) FROM category_faq f WHERE f.category_id = c.id) > 0)`);
 
@@ -297,7 +318,7 @@ check("slug collisions across the root namespace", `
   const prefixOf = { "en-MY": "", "ms-MY": "ms/", "zh-MY": "zh/" };
   const paths = new Set([
     ...db.prepare("SELECT slug FROM product WHERE is_published = 1").all().map((r) => r.slug),
-    ...db.prepare("SELECT slug FROM product_category").all().map((r) => r.slug),
+    ...db.prepare("SELECT slug FROM product_category WHERE is_published = 1").all().map((r) => r.slug),
     ...db
       .prepare("SELECT lang, path FROM article WHERE is_published = 1")
       .all()
@@ -305,7 +326,10 @@ check("slug collisions across the root namespace", `
     ...db.prepare("SELECT path FROM store").all().map((r) => r.path),
     // Translated category pages.
     ...db
-      .prepare("SELECT lang, slug FROM product_category_i18n")
+      .prepare(
+        `SELECT i.lang, i.slug FROM product_category_i18n i
+           JOIN product_category c ON c.id = i.category_id WHERE c.is_published = 1`
+      )
       .all()
       .map((r) => prefixOf[r.lang] + r.slug),
     // from_path is stored with both slashes ('/oven/'); strip them like the
@@ -322,7 +346,8 @@ check("slug collisions across the root namespace", `
       .all()
       .map((r) => `${prefixOf[r.lang]}category/${r.slug}`),
     // Static routes, which have no table.
-    "about-us", "contact-us", "store-locations", "vatti-ewarranty", "vatti-pay", "instruction-manual",
+    // "" is the home page.
+    "", "about-us", "contact-us", "store-locations", "vatti-ewarranty", "vatti-pay", "instruction-manual",
     // Built in all three editions (src/lib/routes.ts).
     "kitchen-visualiser", "ms/kitchen-visualiser", "zh/kitchen-visualiser",
   ]);
@@ -331,13 +356,18 @@ check("slug collisions across the root namespace", `
     ...db.prepare("SELECT category_id, question AS ctx, answer_md AS md FROM category_faq").all(),
     ...db.prepare("SELECT category_id, heading AS ctx, body_md AS md FROM category_guide").all(),
     ...db.prepare("SELECT category_id, title AS ctx, body_md AS md FROM category_reason").all(),
+    ...db
+      .prepare(
+        `SELECT slug AS ctx, overview_md AS md FROM product_category WHERE overview_md IS NOT NULL
+         UNION ALL SELECT lang || ' ' || slug, overview_md FROM product_category_i18n WHERE overview_md IS NOT NULL`
+      )
+      .all(),
     // Product FAQ answers send readers to the model that IS the right answer
     // when this one is not, so they carry internal links like the copy above.
     ...db.prepare("SELECT product_id, question AS ctx, answer_md AS md FROM product_faq").all(),
-    // Translated articles are written by hand rather than imported, so they
-    // have no article_link rows; their bodies are checked here instead.
+    // Every edition: an article may link to a category that is still a draft.
     ...db
-      .prepare("SELECT lang || ' ' || path AS ctx, body_md AS md FROM article WHERE lang <> 'en-MY'")
+      .prepare("SELECT lang || ' ' || path AS ctx, body_md AS md FROM article WHERE is_published = 1")
       .all(),
   ];
   for (const row of rows) {

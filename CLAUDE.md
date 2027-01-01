@@ -208,6 +208,13 @@ anything still open in the commit message under **Open** for the owner.
 
 - **Queries live in `src/lib/queries/`**, one file per entity, each exporting plain functions that
   return typed rows. Components never open the database themselves.
+- **A product has one main category and may be listed in others.** `product.category_id` is its
+  home: breadcrumb, canonical, schema and "back to" read only that. A row in
+  `product_extra_category` adds it to another category page's list and changes nothing else. A category made only of such rows
+  gets no home or About card, so give it a menu or in-page link when it is published.
+- **`product_category.is_published = 0` is a draft category**: 404 in every edition, and out of the
+  sitemap, menus, lists and hreflang. Read categories through `src/lib/queries/category.ts`, which
+  applies the filter; a raw `FROM product_category` elsewhere must add it.
 - **Slugs are the join key**, not integer ids. The scraped WordPress ids are kept in
   `wp_id` columns for provenance only — never reference them in application code.
 - Specs are an **ordered list of bullets with a nullable key**, not columns. The source site has no

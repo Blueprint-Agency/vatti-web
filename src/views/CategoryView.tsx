@@ -25,7 +25,7 @@ import { SoundLevelMark } from "@/components/SoundLevelMark";
 import { TAG, t, type Locale } from "@/i18n";
 import type { Editions } from "@/lib/alternates";
 import { SITE_ORIGIN } from "@/lib/deployment";
-import { Inline, plain } from "@/lib/markdown";
+import { Inline, Markdown, plain } from "@/lib/markdown";
 import { homeHref, staticHref } from "@/lib/routes";
 import type {
   Category,
@@ -468,7 +468,7 @@ export function CategoryView({
             IS the product section, and the grid is the part that goes. The
             dishwasher page is the case: one machine, shown once, at the size
             the only thing on the page deserves. */}
-        {signature && products.length !== 2 && (
+        {afterOverview(category.overview_md, signature && products.length !== 2 && (
           <SignatureBand
             signature={signature}
             cta={c.seeModel(signature.model_code)}
@@ -493,7 +493,7 @@ export function CategoryView({
                   : c.signatureModel(signature.model_code)
             }
           />
-        )}
+        ))}
 
         {/* Every model, with the filters over it. Gone where there is only one
             of them: "Every dishwasher we sell", a filter bar with nothing to
@@ -932,6 +932,26 @@ export function CategoryView({
         label={d.cta.help}
         lang={locale === "en" ? undefined : TAG[locale]}
       />
+    </>
+  );
+}
+
+/**
+ * The category in words and one table, above the lead model. For a range whose
+ * deciding facts are text (type, cut-out) and so never reach the comparison
+ * table. With no product_category.overview_md it hands `rest` back untouched,
+ * so a category without one renders exactly what it did before this existed.
+ */
+function afterOverview(md: string | null, rest: ReactNode): ReactNode {
+  if (!md) return rest;
+  return (
+    <>
+      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+        <div className="max-w-4xl [&>:first-child]:mt-0 [&>:last-child]:mb-0">
+          <Markdown md={md} />
+        </div>
+      </div>
+      {rest}
     </>
   );
 }

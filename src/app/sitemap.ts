@@ -91,8 +91,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // The kitchen visualiser, one hreflang set across its three editions.
     ...Object.values(VISUALISER_EDITIONS).map((p) => entry(p!, undefined, VISUALISER_EDITIONS)),
     ...productSlugs().map((slug) => entry(`/${slug}/`)),
-    // Every edition of every category, each carrying its hreflang set.
-    ...rows<{ id: number }>(`SELECT id FROM product_category ORDER BY sort_order`).flatMap(({ id }) => {
+    // Every edition of every published category, each carrying its hreflang set.
+    ...rows<{ id: number }>(`SELECT id FROM product_category WHERE is_published = 1 ORDER BY sort_order`).flatMap(({ id }) => {
       const editions = categoryEditions(id);
       return Object.values(editions).map((path) => entry(path!, undefined, editions));
     }),

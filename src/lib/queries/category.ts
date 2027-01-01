@@ -18,6 +18,8 @@ export type Category = {
   seo_title: string | null;
   meta_description: string | null;
   intro_md: string | null;
+  /** Headings, paragraphs and a table under the summary band. Usually null. */
+  overview_md: string | null;
   signature_product_id: number | null;
   /** Decorative backdrops for the hero and the questionnaire band. Usually null. */
   hero_image_url: string | null;
@@ -101,7 +103,7 @@ export type Reason = {
 export type Faq = { question: string; answer_md: string };
 
 /**
- * The 5 live category pages. The six plain slugs (/kitchen-hood/, /cooker-hob/,
+ * The live category pages. The six plain slugs (/kitchen-hood/, /cooker-hob/,
  * /built-in-oven/, /steamer-combi-oven/, /dishwasher/, /one-tap-purifier/) are
  * NOT pages — the live site 301s all six to their "-in-malaysia" twin (probed
  * in research/url-inventory.json, status 301 → final 200) and all six are
@@ -112,17 +114,26 @@ export type Faq = { question: string; answer_md: string };
 /** slug -> display name, for the page buttons `Markdown` renders. */
 export function categoryNames(): Record<string, string> {
   return Object.fromEntries(
-    all<{ slug: string; name: string }>(`SELECT slug, name FROM product_category`).map((r) => [
-      r.slug,
-      r.name,
-    ])
+    all<{ slug: string; name: string }>(
+      `SELECT slug, name FROM product_category WHERE is_published = 1`
+    ).map((r) => [r.slug, r.name])
   );
 }
 
 export function categorySlugs(): string[] {
   return all<{ slug: string }>(
-    `SELECT slug FROM product_category ORDER BY sort_order`
+    `SELECT slug FROM product_category WHERE is_published = 1 ORDER BY sort_order`
   ).map((r) => r.slug);
+}
+
+/**
+ * A hand-kept list of category slugs (the header, the footer, the 404 page)
+ * with the drafts taken out, so a menu can name a category before its page
+ * exists and the link appears the day it is published.
+ */
+export function publishedOnly(slugs: readonly string[]): string[] {
+  const live = new Set(categorySlugs());
+  return slugs.filter((s) => live.has(s));
 }
 
 /** One edition's category URL segments: the English slugs, or the translated rows. */
@@ -131,15 +142,19 @@ export function categoryParams(locale: Locale): string[] {
   return all<{ slug: string }>(
     `SELECT i.slug FROM product_category_i18n i
        JOIN product_category c ON c.id = i.category_id
-      WHERE i.lang = ? ORDER BY c.sort_order`,
+      WHERE i.lang = ? AND c.is_published = 1 ORDER BY c.sort_order`,
     TAG[locale]
   ).map((r) => r.slug);
 }
 
-/** A category's URL in every edition it exists in, keyed by locale. */
+/** A category's URL in every edition it exists in, keyed by locale. Empty for a draft. */
 export function categoryEditions(categoryId: number): Partial<Record<Locale, string>> {
-  const en = get<{ slug: string }>(`SELECT slug FROM product_category WHERE id = ?`, categoryId);
-  const out: Partial<Record<Locale, string>> = en ? { en: `/${en.slug}/` } : {};
+  const en = get<{ slug: string }>(
+    `SELECT slug FROM product_category WHERE id = ? AND is_published = 1`,
+    categoryId
+  );
+  if (!en) return {};
+  const out: Partial<Record<Locale, string>> = { en: `/${en.slug}/` };
   for (const row of all<{ lang: string; slug: string }>(
     `SELECT lang, slug FROM product_category_i18n WHERE category_id = ?`,
     categoryId
@@ -180,7 +195,7 @@ export function localProductPath(_locale: Locale, slug: string): string {
 export function categoryBackdrops(): string[] {
   return all<{ url: string }>(
     `SELECT hero_image_url AS url FROM product_category
-      WHERE hero_image_url IS NOT NULL ORDER BY sort_order`
+      WHERE hero_image_url IS NOT NULL AND is_published = 1 ORDER BY sort_order`
   ).map((r) => r.url);
 }
 
@@ -202,36 +217,36 @@ export function categoryMenuImages(): Record<string, MenuImage> {
        FROM product_category c
        JOIN product p ON p.id = c.signature_product_id AND p.is_published = 1
        JOIN image i ON i.id = p.hero_image_id
-      WHERE i.width IS NOT NULL AND i.height IS NOT NULL`
+      WHERE c.is_published = 1 AND i.width IS NOT NULL AND i.height IS NOT NULL`
   );
   return Object.fromEntries(rows.map(({ slug, ...img }) => [slug, img]));
 }
 
 /**
- * By the URL segment of the edition. A translated category keeps its English
+ * By the URL segment of the edition; undefined for a draft. A translated category keeps its English
  * `slug` field as identity (it is what the dictionaries and the guide map are
  * keyed on) and gains `path`, its URL in this edition.
  */
 export function getCategory(locale: Locale, slug: string): (Category & { path: string }) | undefined {
   if (locale === "en") {
     const row = get<Category>(
-      `SELECT id, slug, name, h1, seo_title, meta_description, intro_md, signature_product_id,
+      `SELECT id, slug, name, h1, seo_title, meta_description, intro_md, overview_md, signature_product_id,
               hero_image_url, finder_image_url,
               hero_product_image_url, hero_product_image_alt, hero_product_image_focus,
               signature_image_url, signature_image_alt, signature_image_focus
-         FROM product_category WHERE slug = ?`,
+         FROM product_category WHERE slug = ? AND is_published = 1`,
       slug
     );
     return row && { ...row, path: `/${row.slug}/` };
   }
   const row = get<Category & { local_slug: string }>(
     `SELECT c.id, c.slug, i.slug AS local_slug, i.name, i.h1, i.seo_title, i.meta_description,
-            i.intro_md, c.signature_product_id, c.hero_image_url, c.finder_image_url,
+            i.intro_md, i.overview_md, c.signature_product_id, c.hero_image_url, c.finder_image_url,
             c.hero_product_image_url, c.hero_product_image_alt, c.hero_product_image_focus,
             c.signature_image_url, coalesce(i.signature_image_alt, c.signature_image_alt) AS signature_image_alt,
             c.signature_image_focus
        FROM product_category_i18n i JOIN product_category c ON c.id = i.category_id
-      WHERE i.lang = ? AND i.slug = ?`,
+      WHERE i.lang = ? AND i.slug = ? AND c.is_published = 1`,
     TAG[locale],
     slug
   );
@@ -305,6 +320,10 @@ const BETTER: Record<string, "high" | "low"> = {
 // lives in src/i18n under filters.superlative and filters.peak: the default suits
 // any measurement; the exceptions are noise (best at the bottom) and the counts.
 
+/**
+ * The category's own products, plus any listed here as a second category
+ * (product_extra_category). The cards link to the same product pages.
+ */
 export function getCategoryProducts(categoryId: number, locale: Locale = "en"): CategoryProduct[] {
   const d = t(locale);
   const rows = all<
@@ -315,7 +334,9 @@ export function getCategoryProducts(categoryId: number, locale: Locale = "en"): 
        FROM product p
        LEFT JOIN image i ON i.id = p.hero_image_id
        LEFT JOIN product_i18n pi ON pi.product_id = p.id AND pi.lang = ?
-      WHERE p.category_id = ? AND p.is_published = 1
+      WHERE (p.category_id = ?
+             OR p.id IN (SELECT product_id FROM product_extra_category WHERE category_id = ?))
+        AND p.is_published = 1
         -- One card per colourway group (V917, DWID3): the lowest sort_order
         -- member fronts the grid, the rest are reachable only through its
         -- "Finish" switcher (getColourways) — see product.ts. Both URLs stay
@@ -325,6 +346,7 @@ export function getCategoryProducts(categoryId: number, locale: Locale = "en"): 
            WHERE variant_group = p.variant_group AND is_published = 1))
       ORDER BY p.sort_order`,
     TAG[locale],
+    categoryId,
     categoryId
   );
   if (rows.length === 0) return [];

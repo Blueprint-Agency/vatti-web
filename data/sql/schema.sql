@@ -30,6 +30,14 @@ CREATE TABLE product_category (
   meta_description TEXT,
   intro_md         TEXT,
   sort_order       INTEGER NOT NULL DEFAULT 0,
+  -- 0 is a draft: no page in any edition, and out of the sitemap, menus, lists,
+  -- hreflang. A query that lists categories must filter on it; src/lib/queries/
+  -- category.ts does. One switch for all editions.
+  is_published     INTEGER NOT NULL DEFAULT 1 CHECK (is_published IN (0,1)),
+  -- Optional block under the summary band: headings, paragraphs and a table, in
+  -- the markdown `Markdown` renders. For a category whose comparison is text
+  -- (type, cut-out) rather than facets. NULL renders nothing.
+  overview_md      TEXT,
   -- The model the category leads with. Editorial: there is no sales data, and
   -- "first by sort_order" picks the oldest hood, not the one worth showing.
   -- Set in category-content.sql, which runs after products.sql — the FK is
@@ -112,6 +120,18 @@ CREATE TABLE product (
 );
 CREATE INDEX product_category_idx ON product(category_id, sort_order);
 CREATE INDEX product_variant_idx  ON product(variant_group);
+
+-- A product listed in a second category. product.category_id stays its home:
+-- breadcrumb, canonical, schema, the "back to" link and the comparison on its
+-- own page all read that and never this. A row here only adds the product to
+-- another category page's list. A category made only of such rows is a second
+-- view of a range, so it gets no card on the home or About page.
+CREATE TABLE product_extra_category (
+  product_id  INTEGER NOT NULL REFERENCES product(id) ON DELETE CASCADE,
+  category_id INTEGER NOT NULL REFERENCES product_category(id) ON DELETE CASCADE,
+  PRIMARY KEY (product_id, category_id)
+);
+CREATE INDEX product_extra_category_idx ON product_extra_category(category_id);
 
 -- The readout strip. One row per measured value, extracted from spec text at
 -- import — 72% of the numbers live in UNKEYED bullets ("Low noise level 53db"),
@@ -501,6 +521,7 @@ CREATE TABLE product_category_i18n (
   seo_title           TEXT NOT NULL,
   meta_description    TEXT NOT NULL,
   intro_md            TEXT NOT NULL,
+  overview_md         TEXT,            -- NULL renders nothing; English is not borrowed
   signature_image_alt TEXT,
   PRIMARY KEY (category_id, lang),
   UNIQUE (lang, slug)

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { LOCALES, NATIVE_NAME, SHORT_NAME, TAG, t, type Locale } from "@/i18n";
-import { categoryMenuImages, type MenuImage } from "@/lib/queries/category";
+import { categoryMenuImages, publishedOnly, type MenuImage } from "@/lib/queries/category";
 import { archiveHref, categoryHref, homeHref, sectionLabel, staticHref } from "@/lib/routes";
 import { CATALOGUE, LOGO_URL } from "@/lib/site";
 
@@ -247,7 +247,7 @@ export function SiteHeader({
   editions?: Editions;
 } = {}) {
   const nav = t(locale).nav;
-  const CATEGORIES = CATEGORY_SLUGS.map((slug) => ({
+  const CATEGORIES = publishedOnly(CATEGORY_SLUGS).map((slug) => ({
     slug,
     href: categoryHref(locale, slug),
     label: nav.categories[slug],
