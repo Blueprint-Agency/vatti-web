@@ -665,11 +665,11 @@ SELECT id, 1, 'banner', NULL, NULL,
   'The V919 against an image of the earth from orbit', 1040, 518
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
-INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
+-- No picture since 1 January 2027: v919-ultra-thin printed "270mm - 330mm", and the
+-- chimney alone is 315 mm deep (manual p.7). The file stays on R2.
+INSERT INTO product_feature (product_id, position, layout, title, body_md)
 SELECT id, 2, 'split', 'A slim body, in a cabinet',
-  'The body is 215mm deep, the chimney 315mm, and the open front panel reaches 330mm. Plan the cabinet for at least 330mm, not the 270mm in the picture. The depth is what decides whether a hood is a fitted appliance or a box hanging off the wall.',
-  'https://cdn.vattimalaysia.com/2026/08/v919-ultra-thin.webp',
-  'The V919 fitted into a cabinet', 1040, 533
+  'The body is 215mm deep, the chimney 315mm, and the open front panel reaches 330mm, so plan the cabinet for at least 330mm. The depth is what decides whether a hood is a fitted appliance or a box hanging off the wall.'
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)

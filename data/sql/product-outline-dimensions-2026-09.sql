@@ -40,12 +40,12 @@ INSERT INTO product_dimension (product_id, position, section, label, value, note
   (15, 1, 'product', 'Width', '896 mm', NULL, 'width', 896, 896),
   (15, 2, 'product', 'Height', '870 mm', 'body and chimney', NULL, NULL, NULL),
   (15, 3, 'product', 'Depth', '367 mm', 'including the mats', NULL, NULL, NULL),
-  (15, 4, 'product', 'Chimney', '420 mm wide', '305 mm deep', NULL, NULL, NULL),
+  (15, 4, 'product', 'Chimney', '420 mm wide', '305 mm deep; allow at least 330 mm of cabinet depth', NULL, NULL, NULL),
   (15, 5, 'product', 'Body height', '421 mm', NULL, NULL, NULL, NULL),
   (16, 1, 'product', 'Width', '896 mm', NULL, 'width', 896, 896),
   (16, 2, 'product', 'Height', '870 mm', 'body and chimney', NULL, NULL, NULL),
   (16, 3, 'product', 'Depth', '367 mm', 'including the mats', NULL, NULL, NULL),
-  (16, 4, 'product', 'Chimney', '420 mm wide', '305 mm deep', NULL, NULL, NULL),
+  (16, 4, 'product', 'Chimney', '420 mm wide', '305 mm deep; allow at least 330 mm of cabinet depth', NULL, NULL, NULL),
   (16, 5, 'product', 'Body height', '421 mm', NULL, NULL, NULL, NULL);
 UPDATE product_dimension SET position = position - 1000 + 5
   WHERE product_id IN (15, 16) AND position >= 1000;

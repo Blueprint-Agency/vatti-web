@@ -64,3 +64,8 @@ DELETE FROM product_image WHERE image_id IN (SELECT id FROM image WHERE url IN (
 DELETE FROM image WHERE url IN (
   'https://cdn.vattimalaysia.com/2023/11/V993-Kitchen-Hood-7.webp',
   'https://cdn.vattimalaysia.com/2024/04/Slide6.jpg');
+
+-- The V919's Slide4 prints "270mm - 330mm" for the cabinet, and the chimney alone is
+-- 315 mm deep (manual p.7). Its crop, v919-ultra-thin, left product-features.sql.
+DELETE FROM product_image WHERE image_id IN (SELECT id FROM image WHERE url = 'https://cdn.vattimalaysia.com/2024/04/Slide4.jpg');
+DELETE FROM image WHERE url = 'https://cdn.vattimalaysia.com/2024/04/Slide4.jpg';

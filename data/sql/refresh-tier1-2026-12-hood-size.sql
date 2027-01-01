@@ -105,7 +105,7 @@ Every VATTI hood is the same 90 cm size, so width does not separate them. Depth 
 | [V938](/vatti-hidden-series-range-hood-v938/) | 896 mm | 321 mm (362 mm with the canopy open) | 3,650 m³/h | 1,600 Pa |
 | [V929](/vatti-aetheris-series-cooker-hood-v929/) | 896 mm | 354 mm | 3,125 m³/h | 1,300 Pa |
 | [V997](/vatti-range-hood-v997/) | 896 mm | 360 mm | 2,800 m³/h | 1,200 Pa |
-| [V917](/vatti-cooker-hood-v917-carbon-grey/) | 896 mm | 367 mm | 2,250 m³/h | 900 Pa |
+| [V917](/vatti-cooker-hood-v917-carbon-grey/) | 896 mm | 367 mm (305 mm at the chimney; allow at least 330 mm of cabinet depth) | 2,250 m³/h | 900 Pa |
 | [V999](/athena-series-lifting-type-range-hood-v999/) | 895 mm | 400 mm | 2,500 m³/h | 1,000 Pa |
 | [V993](/athena-series-lifting-type-range-hood-v993/) | 896 mm | 420 mm | 2,500 m³/h | 850 Pa |
 | [V931](/artemis-series-t-type-range-hood-v931/) | 896 mm | 500 mm | 1,860 m³/h | 420 Pa |

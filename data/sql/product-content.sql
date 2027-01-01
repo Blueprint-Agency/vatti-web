@@ -194,9 +194,9 @@ SELECT id, 1, 'product', 'Width', '895 mm', NULL, 'width', 895, 895 FROM product
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 2, 'product', 'Depth', '400 mm', 'including the rubber mats behind it' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 3, 'product', 'Height', '734 mm', 'body and chimney, chimney closed' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
+SELECT id, 3, 'product', 'Height', '734 mm', 'to the top of the air outlet, without the chimney cover' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 4, 'product', 'Body height', '305 mm', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
+SELECT id, 4, 'product', 'Body height', '493 mm', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 5, 'product', 'Chimney cover', '420 mm wide', '310 mm deep, adjustable 450 to 790 mm' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 
@@ -215,7 +215,7 @@ SELECT id, 11, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outsid
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V999?',
-  '895 mm wide and 400 mm deep counting the rubber mats behind it. The body is 305 mm tall and the whole thing stands 734 mm with the chimney closed; the chimney cover is 420 mm wide and draws out between 450 and 790 mm. Built into a cabinet it needs a 910 mm opening with a removable shelf above.'
+  '895 mm wide and 400 mm deep counting the rubber mats behind it. The body is 493 mm tall, and the hood stands 734 mm to the top of its air outlet, without the chimney cover. The cover is 420 mm wide and draws out between 450 and 790 mm. Built into a cabinet it needs a 910 mm opening with a removable shelf above.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V999 be installed above the hob?',
@@ -350,7 +350,7 @@ SELECT id, 7, 'installation', 'Clearance above the hob', '650 mm minimum', 'from
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 8, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum', 'over an 850 mm counter, plus however far the pans stand above it' FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 9, 'installation', 'Cabinet opening', '910 mm', NULL, 'opening', 910, 910 FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
+SELECT id, 9, 'installation', 'Cabinet opening', '910 mm', 'with a removable shelf on top of the hood', 'opening', 910, 910 FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 10, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -362,7 +362,7 @@ SELECT id, 13, 'installation', 'Telescopic pipe above the false ceiling', '120 m
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V937?',
-  '896 mm wide, 500 mm deep, or 512 mm counting the back feet, and 620 mm tall, or 908 mm with the second chimney section. The chimney is 400 mm wide. Built into a cabinet it needs a 910 mm opening.'
+  '896 mm wide, 500 mm deep, or 512 mm counting the back feet, and 620 mm tall, or 908 mm with the second chimney section. The chimney is 400 mm wide. Built into a cabinet it needs a 910 mm opening with a removable shelf on top of the hood.'
   FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V937 be installed above the hob?',
@@ -934,6 +934,10 @@ SELECT id, 2, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 3, 'installation', 'Ducting hole', '200 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE variant_group = 'V917';
 
+INSERT INTO product_faq (product_id, position, question, answer_md)
+SELECT id, 0, 'What size is the VATTI V917?',
+  '896 mm wide, 367 mm deep counting the mats behind it, and 870 mm tall with the chimney. The chimney is 420 mm wide and 305 mm deep; allow at least 330 mm of cabinet depth.'
+  FROM product WHERE variant_group = 'V917';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'How high should the V917 be installed above the hob?',
   'At least 650 mm, measured from the surface the pans stand on to the lowest part of the hood. Over an 850 mm counter that is at least 1,500 mm off the floor, plus however far the pans stand above the counter. The manual gives a 650 mm minimum (page 2) and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill. VATTI''s dimension drawing and the drawing on page 11 of the manual both show a lower height. Do not use either.'
