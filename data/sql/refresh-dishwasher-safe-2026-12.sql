@@ -48,6 +48,8 @@
 -- Same day, approved by the owner: it told readers to "check the manual for how to
 -- end the cycle before drying". The drying in the wash cycle cannot be turned off
 -- on either model (DWID3 quick p.3, DWBB7 quick start guide p.7).
+-- It also sent readers to the DWBB7 manual for its auto menus' temperatures, which
+-- the manual does not print (quick start guide p.5).
 
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
   (9149, 'https://cdn.vattimalaysia.com/2026/12/dishwasher-safe-symbols-chart.webp', NULL,
@@ -121,7 +123,7 @@ A temperature mark is only useful if you know how hot each programme runs. VATTI
 Two things to know before you load a low-rated item:
 
 - **Drying runs hotter than washing.** The DWID3 dries with hot air at 105°C and the DWBB7 at 110°C. On both, the drying in the wash cycle cannot be turned off, so check with the item''s maker that it takes that heat as well. If it does not, or you cannot find out, wash it by hand.
-- **The DWBB7''s auto menus** include glass care, feeding bottle and toy among its eight, but VATTI does not publish their temperatures. Check the item''s mark against the DWBB7 manual before using them for anything heat-sensitive.
+- **The DWBB7''s auto menus** include glass care, feeding bottle and toy among its eight. The manual gives no temperatures for these menus, so do not rely on them for anything heat-sensitive.
 
 The DWID3''s Glass Care and Toy Care programmes run from the VATTI app. The six on its panel are AI, Intensive, Standard, Fruit, Eco and Disinfection. The manual gives no temperature for these, so keep anything marked below 75°C out of them.
 
