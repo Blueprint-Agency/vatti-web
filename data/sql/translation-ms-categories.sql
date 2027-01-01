@@ -380,6 +380,11 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    'Mesin basuh pinggan paling berbaloi dengan muatan penuh. Kikis sisa makanan ke dalam tong sampah dan tidak perlu membilas pinggan di bawah paip dahulu. Pada hari muatan penuh tidak berbaloi untuk ditunggu, kedua-dua mesin boleh menjalankan separuh muatan di bakul atas atau bawah sahaja. DWID3 juga menyukat detergennya sendiri, dari takungan yang tahan kira-kira dua minggu.',
    NULL, NULL);
 
+-- Dishwasher rows corrected 2027-01-01 on the owner's decision to use the panel
+-- names in the DWID3 manual: six programmes on the panel, three more in the app,
+-- none for baby bottles and none that only dries. AI Dispense doses at a level
+-- the user sets, and a little water at the end is normal. See the header of
+-- product-story-dwid3-2026-09.sql for the manual pages.
 INSERT INTO category_reason (category_id, lang, position, title, body_md, figure, figure_unit, icon) VALUES
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'ms-MY', 1,
    'Ruang untuk dua puluh',
@@ -387,7 +392,7 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    '20', 'tetapan tempat', 'clean'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'ms-MY', 2,
    'Membasuh pada 75°C, mengering sehingga 110°C',
-   'Cukup panas untuk menanggalkan minyak masakan dari pinggan, kemudian cukup panas untuk mengeringkannya tanpa kesan tuala. Kedua-dua mesin juga boleh mengering secara berasingan, jadi muatan yang dibasuh tangan atau sekumpulan botol boleh dikeringkan tanpa basuhan kedua.',
+   'Cukup panas untuk menanggalkan minyak masakan dari pinggan, kemudian cukup panas untuk mengeringkannya tanpa kesan tuala. DWBB7 juga boleh menjalankan pengeringan 110°C sahaja, untuk muatan yang dibasuh tangan. DWID3 ada Disinfection, bilasan suhu tinggi untuk pinggan yang sudah bersih.',
    '75', '°C', 'heat'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'ms-MY', 3,
    'Disteril, kemudian kekal steril',
@@ -398,12 +403,12 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    'Kedua-dua mesin menggunakan motor BLDC, yang mengekalkan tekanan semburan pada kelajuan lebih rendah. DWID3 menggunakannya untuk memacu pam tekanan boleh ubah sehingga 55,000 Pa melalui dua lengan semburan teleskopik yang sampai ke penjuru tab, bukan hanya bulatan di tengah.',
    '55,000', 'Pa', 'motor'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'ms-MY', 5,
-   'Program untuk buah, mainan dan botol',
-   'Selain kitaran harian, kedua-dua mesin mempunyai program untuk buah dan sayur, mainan kanak-kanak dan botol susu, serta kitaran pembersihan sendiri untuk mesin itu. DWBB7 mempunyai lapan kesemuanya; DWID3 mempunyai enam program utama dan empat lagi dalam aplikasi.',
+   'Program untuk buah dan mainan',
+   'Selain kitaran harian, kedua-dua mesin mempunyai program untuk buah dan sayur serta mainan kanak-kanak, dan kitaran pembersihan sendiri untuk mesin itu. Pada DWBB7, semuanya ada dalam menu lapan program, termasuk satu untuk botol susu. DWID3 mempunyai enam program pada panel (AI, Intensive, Standard, Fruit, Eco dan Disinfection) dan tiga lagi dalam aplikasi (Glass Care, Toy Care dan Self Clean).',
    NULL, NULL, 'water'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'ms-MY', 6,
    'DWID3 menjaga dirinya sendiri',
-   'Detergen disukat mengikut tahap kekotoran dari takungan dua minggu, saluran pembuangan yang mengedap sendiri apabila selesai, dua pam yang tidak meninggalkan air bertakung di dalam takungan, dan panel sentuh 23 inci dengan kawalan yang sama dalam aplikasi VATTI.',
+   'Detergen disukat secara automatik dari takungan dua minggu, pada aras yang anda tetapkan, saluran pembuangan yang mengedap sendiri apabila selesai, dua pam untuk membuang air basuhan, dan panel sentuh 23 inci dengan kawalan yang sama dalam aplikasi VATTI.',
    NULL, NULL, 'smart');
 
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
@@ -625,7 +630,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    'Mesin Basuh Pinggan VATTI DWBB7', 'Keluarga besar, periuk berminyak', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 'ms-MY',
    'Mesin Basuh Pinggan VATTI DWID3 (Kelabu AG)', 'Muatan besar, buah dan mainan',
-   'Mesin basuh pinggan bersepadu sepenuhnya selebar 60 cm untuk 20 tetapan tempat serta bakul buah, dipacu pam tekanan boleh ubah 55,000 Pa melalui dua lengan semburan teleskopik yang meliputi segi empat tab, bukan bulatan di dalamnya. Ia membasuh pada 75°C, mengering pada 105°C, mensteril dengan UVC dan memastikan muatan yang siap kekal segar selama tujuh hari. Detergen disukat secara automatik dari takungan dua minggu, dan ada program untuk buah, mainan dan botol bayi. Lebar 598 mm, untuk bukaan kabinet 600 x 780 x 580 mm. Kelabu AG atau Putih.'),
+   'Mesin basuh pinggan bersepadu sepenuhnya selebar 60 cm untuk 20 tetapan tempat serta bakul buah, dipacu pam tekanan boleh ubah 55,000 Pa melalui dua lengan semburan teleskopik yang meliputi segi empat tab, bukan bulatan di dalamnya. Ia membasuh pada 75°C, mengering pada 105°C, mensteril dengan UVC dan memastikan muatan yang siap kekal segar selama tujuh hari. Detergen disukat secara automatik dari takungan dua minggu, dan ada program untuk buah, untuk mainan dan untuk menyahkuman pinggan yang sudah bersih. Lebar 598 mm, untuk bukaan kabinet 600 x 780 x 580 mm. Kelabu AG atau Putih.'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-white'), 'ms-MY',
    'Mesin Basuh Pinggan VATTI DWID3 (Putih)', 'Muatan besar, buah dan mainan', NULL),
   -- penapis air
@@ -681,19 +686,19 @@ INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06'), 19, 'ms-MY', '2 fungsi pembersihan automatik: pembersihan stim dan pengeringan haba'),
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06'), 20, 'ms-MY', 'Sistem kawalan aplikasi pada varian AI App System'),
   -- DWID3 (AG Grey)
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 3, 'ms-MY', 'Basuhan Pintar, Basuhan Buah & Sayur, Pengeringan Berasingan, Basuhan Kuat, Basuhan Standard, Basuhan Eko'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 4, 'ms-MY', '4 program aplikasi: Penjagaan Kaca 60°C, Intensif 70°C (juga pada panel), Penjagaan Mainan 50°C, Pembersihan Sendiri 65°C'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 5, 'ms-MY', '6 fungsi tambahan: UV, Sukatan Pintar, Basuhan Tambahan, Separuh Muatan Atas, Separuh Muatan Bawah, tangguh 24 jam'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 3, 'ms-MY', 'Program pada panel: AI, Intensive, Standard, Fruit (buah), Eco, Disinfection (nyahkuman)'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 4, 'ms-MY', '3 program aplikasi: Glass Care (kaca) 60°C, Toy Care (mainan) 50°C, Self Clean (pembersihan sendiri) 65°C'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 5, 'ms-MY', '6 fungsi tambahan: AI Dispense, Storage (simpanan), Extra Rinse (bilasan tambahan), Separuh Muatan Atas, Separuh Muatan Bawah, tangguh 24 jam'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 6, 'ms-MY', 'Motor BLDC'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 7, 'ms-MY', 'Ruang 150 L, rak tiga tingkat dengan dulang kutleri tarik keluar'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 8, 'ms-MY', 'Dua lengan semburan teleskopik, basuhan liputan penuh segi empat'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 9, 'ms-MY', 'Basuhan suhu tinggi 75°C'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 10, 'ms-MY', 'Pengeringan udara panas berasingan 105°C'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 10, 'ms-MY', 'Pengeringan udara panas 105°C'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 11, 'ms-MY', 'Pensterilan UVC, sehingga 99.9%'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 12, 'ms-MY', 'Pengudaraan 168 jam, simpanan segar 7 hari'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 13, 'ms-MY', 'Sukatan detergen pintar, takungan 265 ml, kira-kira dua minggu setiap isian'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 14, 'ms-MY', 'Edaran udara 3 hala yang dipatenkan'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 15, 'ms-MY', 'Pam dwi yang dipatenkan, tiada air bertakung'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 15, 'ms-MY', 'Saliran pam dwi yang dipatenkan'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 16, 'ms-MY', 'Pengedap saluran pembuangan automatik'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 17, 'ms-MY', 'Penapis tiga lapis yang membersihkan sendiri'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 18, 'ms-MY', 'Paparan warna sentuh penuh 23 inci, dicondongkan 20°'),

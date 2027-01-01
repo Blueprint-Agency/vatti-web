@@ -58,7 +58,7 @@ Kari, nasi goreng dan bubur meninggalkan kotoran yang berbeza, dan setiap satu m
 | --- | --- | --- |
 | Kanji nasi dan bubur | Amilase, enzim yang memecahkan kanji | Standard. Kikis dahulu dan jangan biarkan kering |
 | Minyak rendang, kari dan mi goreng | Air panas, detergen beralkali dan lipase, enzim yang bertindak ke atas lemak | Intensive, atau Oil Intensive pada DWBB7 |
-| Warna kari, teh dan kopi | Bahan peluntur yang sudah ada dalam detergen, untuk kesan teh dan kopi, dan boleh dicuba untuk kesan kari. Jangan tambah peluntur pakaian | Intensive atau Auto |
+| Warna kari, teh dan kopi | Bahan peluntur yang sudah ada dalam detergen, untuk kesan teh dan kopi, dan boleh dicuba untuk kesan kari. Jangan tambah peluntur pakaian | Intensive atau Auto (AI pada DWID3) |
 | Telur | Protease, enzim yang memecahkan protein | Standard. Untuk telur kukus yang melekat, VATTI menyarankan basuh dengan tangan dahulu |
 | Gelas yang kurang kotor | Sukatan yang lebih sedikit | Glass Care, pada menu DWBB7 atau dalam aplikasi DWID3 |
 
@@ -98,7 +98,7 @@ Inilah sukatan serbuk dalam panduan ringkas bagi dua dishwasher VATTI.
 
 | Program | [DWBB7](/vatti-dishwasher-dwbb7/) | [DWID3](/vatti-dishwasher-dwid3-ag-grey/) |
 | --- | --- | --- |
-| Auto | 35 g | 35 g |
+| Auto (AI pada DWID3) | 35 g | 35 g |
 | Intensive | 35 g | 35 g |
 | Standard | 30 g | 30 g |
 | Eco | 31 g, tambah 5 g prabasuh | 25 g, tambah 3 g prabasuh |
@@ -107,7 +107,7 @@ Inilah sukatan serbuk dalam panduan ringkas bagi dua dishwasher VATTI.
 | Glass Care | 25 g | Program aplikasi, sukatan tidak dinyatakan |
 | Feeding Bottle (botol susu) | 20 g | Tiada pada model ini |
 | Rapid, 19 minit | 20 g | Tiada pada model ini |
-| Fruit (buah) atau Disinfect | Tanpa detergen | Tanpa detergen |
+| Fruit (buah) atau Disinfect (Disinfection pada DWID3) | Tanpa detergen | Tanpa detergen |
 
 Mulakan dengan sukatan bagi program anda. Manual arahan penuh kedua-dua model juga memberi angka umum 25 g untuk pinggan yang sangat berminyak, iaitu kurang daripada 35 g dalam jadual ini, dan turut merujuk kepada jadual program. Kedua-duanya angka VATTI, jadi jika ada serbuk putih tertinggal selepas basuhan 35 g, kurangkan ke arah 25 g. Manual DWBB7 menunjukkan petak yang bertanda 15 dan 25. Untuk sukatan lain, timbang serbuk sekali dengan penimbang dapur dan ingat parasnya di dalam petak.
 

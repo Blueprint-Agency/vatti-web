@@ -407,6 +407,11 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    '洗碗机要满载才最能发挥价值。把碗盘里的残渣刮进垃圾桶，不必先在水龙头下冲洗。遇到等不到满载的日子，两款都能只用上层或下层碗篮进行半载洗涤。DWID3 还会自动投放洗涤剂，储液盒加满一次约可用两星期。',
    NULL, NULL);
 
+-- Dishwasher rows corrected 2027-01-01 on the owner's decision to use the panel
+-- names in the DWID3 manual: six programmes on the panel, three more in the app,
+-- none for baby bottles and none that only dries. AI Dispense doses at a level
+-- the user sets, and a little water at the end is normal. See the header of
+-- product-story-dwid3-2026-09.sql for the manual pages.
 INSERT INTO category_reason (category_id, lang, position, title, body_md, figure, figure_unit, icon) VALUES
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'zh-MY', 1,
    '二十套餐具的容量',
@@ -414,7 +419,7 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    '20', '套餐具', 'clean'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'zh-MY', 2,
    '75°C 洗涤，最高 110°C 烘干',
-   '够热，能把烹饪油从碗盘上洗掉；也够热，能烘干而不留抹布痕迹。两款都有独立烘干，手洗过的碗盘或一批奶瓶也能直接烘干，不必再洗一次。',
+   '够热，能把烹饪油从碗盘上洗掉；也够热，能烘干而不留抹布痕迹。DWBB7 还可以单独运行 110°C 烘干，适合手洗过的碗盘。DWID3 则有 Disinfection（消毒）程序，用高温水冲洗已经干净的碗盘。',
    '75', '°C', 'heat'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'zh-MY', 3,
    '杀菌之后，持续保持',
@@ -425,12 +430,12 @@ INSERT INTO category_reason (category_id, lang, position, title, body_md, figure
    '两款都采用 BLDC 无刷电机，在较低转速下维持喷淋压力。DWID3 用它驱动最高 55,000 Pa 的变压水泵，通过两支伸缩喷臂洗到内胆的四个角落，而不只是中间的一圈。',
    '55,000', 'Pa', 'motor'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'zh-MY', 5,
-   '蔬果、玩具和奶瓶都有专属程序',
-   '除了日常程序，两款都有蔬果、儿童玩具和奶瓶专用程序，以及清洁机身本身的自洁程序。DWBB7 共有八个程序；DWID3 有六个主程序，App 里另有四个。',
+   '蔬果和玩具都有专属程序',
+   '除了日常程序，两款都有蔬果和儿童玩具专用程序，以及清洁机身本身的自洁程序。DWBB7 把它们放在八个程序的菜单里，其中一个专洗奶瓶。DWID3 面板上有六个程序：AI（智能）、Intensive（强力）、Standard（标准）、Fruit（蔬果）、Eco（节能）和 Disinfection（消毒）；App 里另有三个：Glass Care（玻璃护理）、Toy Care（玩具护理）和 Self Clean（自洁）。',
    NULL, NULL, 'water'),
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 'zh-MY', 6,
    'DWID3 会照顾自己',
-   '按脏污程度自动投放洗涤剂，储液盒可用两星期；排水完毕自动密封；两个水泵让底部不留积水；23 英寸触控面板，同样的操作也能在 VATTI App 上完成。',
+   '自动投放洗涤剂，投放档位由您设定，储液盒可用两星期；排水完毕自动密封；两个水泵负责排水；23 英寸触控面板，同样的操作也能在 VATTI App 上完成。',
    NULL, NULL, 'smart');
 
 INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALUES
@@ -655,7 +660,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    'VATTI 华帝洗碗机 DWBB7', '大家庭，油腻锅具', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 'zh-MY',
    'VATTI 华帝洗碗机 DWID3（AG 灰色）', '大容量，蔬果与玩具',
-   '一台 60 cm 全嵌入式洗碗机，容量 20 套餐具外加一个蔬果篮，由 55,000 Pa 变压水泵驱动两支伸缩喷臂，洗到内胆的整个方形范围，而不只是中间的一个圆。它以 75°C 洗涤、105°C 烘干，以 UVC 杀菌，洗好的碗盘可保鲜七天。洗涤剂从可用两星期的储液盒自动投放，并设有蔬果、玩具和奶瓶程序。机身宽 598 mm，适用 600 x 780 x 580 mm 的橱柜开孔。有 AG 灰色和白色可选。'),
+   '一台 60 cm 全嵌入式洗碗机，容量 20 套餐具外加一个蔬果篮，由 55,000 Pa 变压水泵驱动两支伸缩喷臂，洗到内胆的整个方形范围，而不只是中间的一个圆。它以 75°C 洗涤、105°C 烘干，以 UVC 杀菌，洗好的碗盘可保鲜七天。洗涤剂从可用两星期的储液盒自动投放，并设有蔬果程序、玩具程序，以及为干净碗盘消毒的程序。机身宽 598 mm，适用 600 x 780 x 580 mm 的橱柜开孔。有 AG 灰色和白色可选。'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-white'), 'zh-MY',
    'VATTI 华帝洗碗机 DWID3（白色）', '大容量，蔬果与玩具', NULL),
 
@@ -722,19 +727,19 @@ INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
 
 -- DWID3 (AG Grey)
 INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  3, 'zh-MY', '智能洗、蔬果洗、独立烘干、强力洗、标准洗、ECO 洗'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  4, 'zh-MY', '4 个 App 程序：玻璃护理 60°C、强力洗 70°C（面板上也有）、玩具护理 50°C、自洁 65°C'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  5, 'zh-MY', '6 项附加功能：UV 杀菌、智能投放、加强洗、上层半载、下层半载、24 小时预约'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  3, 'zh-MY', '面板程序：AI（智能）、Intensive（强力）、Standard（标准）、Fruit（蔬果）、Eco（节能）、Disinfection（消毒）'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  4, 'zh-MY', '3 个 App 程序：Glass Care（玻璃护理）60°C、Toy Care（玩具护理）50°C、Self Clean（自洁）65°C'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  5, 'zh-MY', '6 项附加功能：AI Dispense（自动投放）、Storage（存放）、Extra Rinse（加强漂洗）、上层半载、下层半载、24 小时预约'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  6, 'zh-MY', 'BLDC 无刷电机'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  7, 'zh-MY', '150 L 内胆，三层碗篮，附抽拉式餐具盘'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  8, 'zh-MY', '双伸缩喷臂，方形全覆盖洗涤'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  9, 'zh-MY', '75°C 高温洗涤'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 10, 'zh-MY', '105°C 独立热风烘干'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 10, 'zh-MY', '105°C 热风烘干'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 11, 'zh-MY', 'UVC 杀菌，高达 99.9%'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 12, 'zh-MY', '168 小时通风，7 天保鲜存放'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 13, 'zh-MY', '智能洗涤剂投放，265 ml 储液盒，加满一次约可用两星期'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 14, 'zh-MY', '专利 3 向空气循环'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 15, 'zh-MY', '专利双水泵，零残留积水'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 15, 'zh-MY', '专利双水泵排水'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 16, 'zh-MY', '排水自动密封'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 17, 'zh-MY', '自清洁三层滤网'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 18, 'zh-MY', '23 英寸全触控彩色显示屏，倾斜 20°'),

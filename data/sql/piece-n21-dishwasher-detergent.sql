@@ -29,6 +29,9 @@
 -- the page gives both. No claim is made about Malaysian water hardness: no source
 -- read supports one.
 --
+-- DWID3 programme names are the ones on its panel, by the owner's decision of
+-- 2027-01-01. Its programme table calls the AI key Auto (quick p.4).
+--
 -- No other brand, price, running cost or installation copy. Outside sources are
 -- in References at the foot of the page.
 --
@@ -85,7 +88,7 @@ Curry, fried rice and porridge each leave a different mess, and different ingred
 | --- | --- | --- |
 | Rice and porridge starch | Amylase, an enzyme that breaks down starch | Standard. Scrape first, and do not let it dry hard |
 | Oil from rendang, curry and fried noodles | Hot water, alkaline detergent and lipase, an enzyme that works on fat | Intensive, or Oil Intensive on the DWBB7 |
-| Colour from curry, tea and coffee | A bleaching ingredient already in the detergent, meant for tea and coffee stains and worth trying on curry. Never add household bleach | Intensive or Auto |
+| Colour from curry, tea and coffee | A bleaching ingredient already in the detergent, meant for tea and coffee stains and worth trying on curry. Never add household bleach | Intensive or Auto (AI on the DWID3) |
 | Egg | Protease, an enzyme that breaks down protein | Standard. For baked-on steamed egg, VATTI says wash by hand first |
 | Lightly used glasses | A smaller dose | Glass Care, on the DWBB7 menu or in the DWID3 app |
 
@@ -125,7 +128,7 @@ These are the powder amounts in the quick start guides for VATTI''s two dishwash
 
 | Programme | [DWBB7](/vatti-dishwasher-dwbb7/) | [DWID3](/vatti-dishwasher-dwid3-ag-grey/) |
 | --- | --- | --- |
-| Auto | 35 g | 35 g |
+| Auto (AI on the DWID3) | 35 g | 35 g |
 | Intensive | 35 g | 35 g |
 | Standard | 30 g | 30 g |
 | Eco | 31 g, plus 5 g pre-wash | 25 g, plus 3 g pre-wash |
@@ -134,7 +137,7 @@ These are the powder amounts in the quick start guides for VATTI''s two dishwash
 | Glass Care | 25 g | App programme, no amount published |
 | Feeding Bottle | 20 g | Not on this model |
 | Rapid, 19 minutes | 20 g | Not on this model |
-| Fruit, or Disinfect | No detergent | No detergent |
+| Fruit, or Disinfect (Disinfection on the DWID3) | No detergent | No detergent |
 
 Start with the amount for your programme. The full instruction manuals for both models also give a general figure of 25 g for very oily dishes, less than the 35 g in this table, and refer you to the programme table as well. Both figures are VATTI''s, so if you see white powder after a 35 g wash, go down towards 25 g. The DWBB7 manual shows the compartment marked at 15 and 25. For other amounts, weigh the powder once on a kitchen scale and note how high it sits.
 

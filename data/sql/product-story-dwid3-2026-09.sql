@@ -20,20 +20,36 @@
 -- Two figures disagree across the pack and were decided, not averaged:
 --   * capacity: the info sheet, the sales kit and the site all say 20+2; the
 --     user manual's spec table says 18. The owner's sheet wins, flagged 2026-09-14.
---   * main programmes: the info sheet lists Independent Dry as the sixth; the
---     sales kit lists Sanitize. The info sheet wins for the same reason.
+--   * main programmes: until 2027-01-01 the page used the info sheet's names
+--     (Smart, Fruit & Veg, Independent Dry, Power, Standard, Eco). See below.
 -- Corrected against the manuals on 2027-01-01, with the owner's approval
 -- ("quick" is the quick start guide, dwid3-user-manual.pdf; "full" is the
 -- instruction manual, dwid3-installation-manual.pdf):
 --   * the detergent reservoir is 265 ml, not the sales kit's 250 ml: it is
 --     printed on the dispenser (quick p.7 and p.11, full p.13).
---   * Intensive has its own key on the panel (quick p.2 and p.4), so it is no
---     longer described as an app-only programme.
 --   * bottles with narrow openings may not wash clean inside (full p.16).
+-- The owner's decision, later on 2027-01-01: use the programme names on the
+-- panel, as in the manual, and correct the other claims to match it.
+--   * Six on the panel (quick p.2 and p.4): AI, Intensive, Standard, Fruit, Eco
+--     and Disinfection. The programme table calls the AI key Auto. Three only in
+--     the app: Glass Care, Toy Care and Self Clean (info sheet).
+--   * Times (quick p.4): AI 2:05 to 3:04, Intensive 3:00, Standard 2:16, Fruit
+--     0:26, Eco 4:59, Disinfection 1:15. The manual prints no temperature for any
+--     of them, so the info sheet's 70°C for Intensive is not used.
+--   * Disinfection is a high-temperature rinse for tableware that is already
+--     clean or washed by hand, with no detergent. It is not a drying programme,
+--     and the manual lists no drying-only programme and none for baby bottles.
+--   * The additional functions are the manual's too (quick p.6).
+--   * AI Dispense doses at one of three levels the user sets, 2 by default
+--     (quick p.12). Nothing says it reads the soil. The AI programme does, to set
+--     the wash and its length.
+--   * A little water at the end of a programme is normal (full p.25), and solid
+--     residue collects in the filter (full p.19).
+--   * Left alone by the owner: 20+2 place settings and drying at 105°C.
 
 -- ── intro and best-for ───────────────────────────────────────────────────────
 UPDATE product SET intro_md =
-  'A fully integrated 60 cm dishwasher for 20 place settings plus a fruit basket, driven by a 55,000 Pa variable-pressure pump through two telescopic spray arms that cover the square of the tub rather than a circle inside it. It washes at 75°C, dries at 105°C, sterilises with UVC and keeps a finished load fresh for seven days. Detergent is dosed automatically from a two-week reservoir, and there are programmes for fruit, toys and baby bottles. 598 mm wide, into a 600 x 780 x 580 mm cabinet opening. AG Grey or White.'
+  'A fully integrated 60 cm dishwasher for 20 place settings plus a fruit basket, driven by a 55,000 Pa variable-pressure pump through two telescopic spray arms that cover the square of the tub rather than a circle inside it. It washes at 75°C, dries at 105°C, sterilises with UVC and keeps a finished load fresh for seven days. Detergent is dosed automatically from a two-week reservoir, and there are programmes for fruit, for toys and for disinfecting clean dishes. 598 mm wide, into a 600 x 780 x 580 mm cabinet opening. AG Grey or White.'
   WHERE variant_group = 'dwid3';
 
 UPDATE product SET best_for = 'Big loads, produce and toys'
@@ -62,19 +78,19 @@ SELECT p.id, s.pos, NULL, NULL, s.txt
   JOIN (SELECT 0 AS pos, '20+2 place settings, the +2 a fruit and vegetable basket' AS txt
   UNION ALL SELECT 1, '6 wash programs'
   UNION ALL SELECT 2, '55,000 Pa variable-pressure pump'
-  UNION ALL SELECT 3, 'Smart Wash, Fruit & Veg Wash, Independent Dry, Power Wash, Standard Wash, Eco Wash'
-  UNION ALL SELECT 4, '4 app programs: Glass Care 60°C, Intensive 70°C (also on the panel), Toy Care 50°C, Self Clean 65°C'
-  UNION ALL SELECT 5, '6 additional functions: UV, Smart Dosing, Extra Wash, Half Load Upper, Half Load Lower, 24-hour delay'
+  UNION ALL SELECT 3, 'Panel programs: AI, Intensive, Standard, Fruit, Eco, Disinfection'
+  UNION ALL SELECT 4, '3 app programs: Glass Care 60°C, Toy Care 50°C, Self Clean 65°C'
+  UNION ALL SELECT 5, '6 additional functions: AI Dispense, Storage, Extra Rinse, Half Load Upper, Half Load Lower, 24-hour delay'
   UNION ALL SELECT 6, 'BLDC motor'
   UNION ALL SELECT 7, '150 L cavity, three-level rack with pull-out cutlery tray'
   UNION ALL SELECT 8, 'Dual telescopic spray arms, square full-coverage wash'
   UNION ALL SELECT 9, '75°C high temperature washing'
-  UNION ALL SELECT 10, '105°C independent hot air drying'
+  UNION ALL SELECT 10, '105°C hot air drying'
   UNION ALL SELECT 11, 'UVC sterilisation, up to 99.9%'
   UNION ALL SELECT 12, '168 hours air ventilation, 7-day fresh storage'
   UNION ALL SELECT 13, 'Smart detergent dosing, 265 ml reservoir, about two weeks a fill'
   UNION ALL SELECT 14, 'Patented 3-way air circulation'
-  UNION ALL SELECT 15, 'Patented dual pump, zero residual water'
+  UNION ALL SELECT 15, 'Patented dual pump drainage'
   UNION ALL SELECT 16, 'Automatic drain seal'
   UNION ALL SELECT 17, 'Self-cleaning three-layer filter'
   UNION ALL SELECT 18, '23 inch full touch colour display, set at 20°'
@@ -130,8 +146,8 @@ SELECT p.id, d.pos, d.section, d.label, d.value, d.note, d.metric, d.lo, d.hi
 INSERT INTO product_download (product_id, position, label, url, kind)
 SELECT p.id, d.pos, d.label, d.url, d.kind
   FROM product p
-  JOIN (SELECT 0 AS pos, 'Installation guide' AS label, 'https://cdn.vattimalaysia.com/2026/09/dwid3-installation-manual.pdf' AS url, 'dimensions' AS kind
-  UNION ALL SELECT 1, 'Manual', 'https://cdn.vattimalaysia.com/2026/09/dwid3-user-manual.pdf', 'manual'
+  JOIN (SELECT 0 AS pos, 'Instruction manual' AS label, 'https://cdn.vattimalaysia.com/2026/09/dwid3-installation-manual.pdf' AS url, 'dimensions' AS kind
+  UNION ALL SELECT 1, 'Quick start guide', 'https://cdn.vattimalaysia.com/2026/09/dwid3-user-manual.pdf', 'manual'
   ) d
  WHERE p.variant_group = 'dwid3';
 
@@ -249,15 +265,15 @@ SELECT id, 11, 'split', 'Seven days of fresh air',
 -- p.21 and p.22: the dispenser.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 12, 'split', 'Smart detergent dosing, refilled every fortnight',
-  'A 265 ml reservoir of liquid detergent and another of rinse aid. Each wash is dosed to its soil level, so one fill lasts about two weeks of normal use, and the same dispenser still takes a tablet or powder for a single wash. Standard dishwasher detergent, nothing proprietary.',
+  'A 265 ml reservoir of liquid detergent and another of rinse aid. With AI Dispense on, the machine doses each wash itself, at one of three levels you set, and one fill lasts about two weeks of normal use. Switch it off and the same dispenser takes a tablet or powder for a single wash. Standard dishwasher detergent, nothing proprietary.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-smart-dosing.webp',
   'The DWID3 dispenser with its detergent and rinse-aid reservoirs', 970, 489
   FROM product WHERE variant_group = 'dwid3';
 
 -- p.25 and p.27: the produce wash and its figures.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 13, 'split', 'One-touch fruit and vegetable wash',
-  'A 26-minute soft-water programme that VATTI measures at 95% of pesticide residue removed and 92.7% of insecticide, without touching taste or nutrition. Grapes, strawberries, blueberries and cherries get a gentle rolling wash rather than a blast.',
+SELECT id, 13, 'split', 'One-touch Fruit programme',
+  'A 26-minute soft-water rinse for a small amount of fruit and vegetables, with no detergent. VATTI measures it at 95% of pesticide residue removed and 92.7% of insecticide, without touching taste or nutrition. Grapes, strawberries, blueberries and cherries get a gentle rolling wash rather than a blast.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-fruit-wash.webp',
   'A tomato, cherries and grapes dropping into water', 836, 894
   FROM product WHERE variant_group = 'dwid3';
@@ -290,8 +306,8 @@ SELECT id, 17, 'card', 'Clean rinse',
 
 -- p.31: the pump pair. The numbered callouts name the five stages.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 18, 'split', 'Two pumps, nothing left behind',
-  'Filtration, rinse, drainage, suction and an anti-odour trap: five stages that clear the residual water and the food debris a single pump leaves sitting in the sump. No standing water, no backflow, no smell, and nothing to scoop out by hand.',
+SELECT id, 18, 'split', 'Two pumps to clear the sump',
+  'Filtration, rinse, drainage, suction and an anti-odour trap: five stages that clear waste water and food debris from the sump. A little water left at the end of a programme is normal, and larger scraps collect in the filter, which lifts out for a rinse.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-dual-pump.webp',
   'The DWID3 sump and its two pumps, each stage numbered', 886, 649
   FROM product WHERE variant_group = 'dwid3';
@@ -307,7 +323,7 @@ SELECT id, 19, 'split', 'Automatic drain seal',
 -- p.34 for the words; the photograph is sales kit p.32, which carries none.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 20, 'split', 'A filter that rinses itself',
-  'Coarse, fine and flat micro filter, in three layers. During draining the stack is flushed automatically, so food residue does not sit in it between washes.',
+  'Coarse, fine and flat micro filter, in three layers. During draining the stack is flushed automatically. Larger scraps stay in the filter, so lift it out and rinse it every three days, or at least once a week.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-filter.webp',
   'The DWID3 filter seated in the floor of the tub', 1716, 1188
   FROM product WHERE variant_group = 'dwid3';
@@ -329,10 +345,10 @@ SELECT id, 22, 'card', 'Toy care, 50°C',
   'The DWID3 loaded with children''s toys', 293, 499
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 23, 'card', 'Independent drying',
-  'Dry a hand-washed load or a batch of baby bottles without running a wash first.',
+SELECT id, 23, 'card', 'Disinfection',
+  'A high-temperature rinse of 1 hour 15 minutes for dishes that are already clean or washed by hand. No detergent goes in.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-independent-dry.webp',
-  'The DWID3 drying a load under warm light', 468, 433
+  'The DWID3 loaded with clean dishes under warm light', 468, 433
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 24, 'card', 'Self-clean, 65°C',
@@ -362,7 +378,7 @@ SELECT id, 3, 'What is the difference between the AG Grey and the White DWID3?',
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Does the DWID3 dry properly, or come out damp?',
-  'It dries with heat, not with what is left in the cavity: far-infrared air at 105°C through two heating ducts, with an exhaust duct carrying the moisture out. Two pumps clear the sump so nothing is left standing under the baskets, and rinse aid is dosed automatically from its own reservoir. There is also an independent drying programme for a load washed by hand.'
+  'It dries with heat, not with what is left in the cavity: far-infrared air at 105°C through two heating ducts, with an exhaust duct carrying the moisture out. Two pumps clear the sump, though a little water at the end of a programme is normal, and rinse aid is dosed automatically from its own reservoir. Drying is part of the wash: the manual lists no programme that only dries. For dishes washed by hand there is Disinfection, a high-temperature rinse.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 5, 'Can dishes be left in it?',
@@ -370,19 +386,23 @@ SELECT id, 5, 'Can dishes be left in it?',
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 6, 'Can it wash fruit and vegetables, or toys?',
-  'Both. The fruit and vegetable programme runs 26 minutes in soft water in the supplied basket, and VATTI measures it at 95% of pesticide residue removed. Toy Care is a 50°C wash from the app for plastic and silicone toys; wooden, plush, paper and battery toys stay out. Baby bottles go in on a normal wash or the independent dry, but the manual warns that the spray may not reach inside a bottle with a narrow opening, so it may not come out clean.'
+  'Both. The Fruit programme runs 26 minutes in soft water in the supplied basket, and VATTI measures it at 95% of pesticide residue removed. Toy Care is a 50°C wash from the app for plastic and silicone toys; wooden, plush, paper and battery toys stay out.'
+  FROM product WHERE variant_group = 'dwid3';
+INSERT INTO product_faq (product_id, position, question, answer_md)
+SELECT id, 12, 'Does the DWID3 have a baby bottle programme?',
+  'No. The manual lists none. Disinfection is a high-temperature rinse of 1 hour 15 minutes for tableware that is already clean or washed by hand, so wash the bottles first and check that they are marked dishwasher safe. The manual also warns that the spray may not reach inside a bottle with a narrow opening, so it may not come out clean.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 7, 'How does the detergent dosing work?',
-  'Fill the 265 ml liquid detergent reservoir and the rinse-aid reservoir and the machine doses each wash by how dirty the load is, which comes to about two weeks of normal use per fill. It takes any standard dishwasher detergent. For a single wash you can still drop a tablet or powder in the dispenser instead; the two modes are not used together.'
+  'Fill the 265 ml liquid detergent reservoir and the rinse-aid reservoir, switch on AI Dispense, and the machine doses each wash itself. You set the level, from 1 to 3, and it comes set to 2: raise it if dishes come out dirty, lower it if detergent is left on them. One fill is about two weeks of normal use. The reservoir takes any liquid made for dishwashers. For a single wash you can switch AI Dispense off and put a tablet or powder in the dispenser instead; the two are not used together.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 8, 'What does the app add?',
-  'Three programmes that are not on the panel: Glass Care at 60°C, Toy Care at 50°C and Self Clean at 65°C. Intensive, at 70°C, is on the panel as well as in the app. The app also starts a wash remotely over Wi-Fi and sets the self-clean reminder at 30, 60 or 90 days.'
+  'Three programmes that are not on the panel: Glass Care at 60°C, Toy Care at 50°C and Self Clean at 65°C. It also starts a wash remotely over Wi-Fi and sets the self-clean reminder at 30, 60 or 90 days.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 9, 'How is the DWID3 itself cleaned?',
-  'The filter rinses itself every time the machine drains, and lifts out in three layers for a tap rinse when it needs one; VATTI suggests every three days. Self Clean runs 118 minutes at 65°C through the tub, the spray arms, the filter and the water channels, every one to two months. The drain seals itself after draining, so nothing comes back up.'
+  'The filter rinses itself every time the machine drains, and lifts out in three layers for a tap rinse when it needs one; VATTI suggests every three days. Self Clean runs 118 minutes at 65°C through the tub, the spray arms, the filter and the water channels, every one to two months. The drain seals itself after draining, to keep waste-water odour out.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 10, 'What warranty does the DWID3 carry?',

@@ -1308,8 +1308,8 @@ SELECT id, 8, 'split', '110°C independent drying',
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 9, 'split', 'Two pumps, no standing water',
-  'A main pump, a net discharge pump and a large-flow centrifugal pump between them clear both the water and the food waste, which is what actually makes a load dry rather than damp.',
+SELECT id, 9, 'split', 'Two pumps to drain the tub',
+  'Alongside the main pump, a net discharge pump and a large-flow centrifugal pump clear both the water and the food waste, which helps a load come out dry rather than damp. A little water at the end of a programme is normal.',
   'https://cdn.vattimalaysia.com/2026/08/dwbb7-pumps.webp',
   'The DWBB7 pump assembly, each pump labelled', 595, 619
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';

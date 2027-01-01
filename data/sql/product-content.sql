@@ -1010,7 +1010,7 @@ SELECT id, 2, 'How many dishes does 17 place settings actually hold?',
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'Does the DWBB7 dry properly, or come out damp?',
-  'It dries with heat rather than with what is left in the cavity: a 108 mm PTC infrared ceramic heater and a high-speed fan take the air to 110°C, and a hybrid condensation system pulls the steam out. Two drain pumps clear the water and the food waste so nothing is left standing under the baskets.'
+  'It dries with heat rather than with what is left in the cavity: a 108 mm PTC infrared ceramic heater and a high-speed fan take the air to 110°C, and a hybrid condensation system pulls the steam out. Two drain pumps clear the water and the food waste, though a little water at the end of a programme is normal.'
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Can dishes be left in it?',

@@ -68,7 +68,9 @@
 -- salt container (DWBB7 quick p.2, DWID3 quick p.1); the DWID3 reservoir is
 -- 265 ml; the vinegar goes into the tub 5 minutes into an Eco programme (DWBB7
 -- quick p.12, DWID3 quick p.13; DWID3 quick p.11 says 15 minutes). The claim
--- that much of Malaysia's piped water is soft had no source and is out.
+-- that much of Malaysia's piped water is soft had no source and is out. Citric
+-- acid no longer goes in the detergent cup: the manuals put descaler in the tub,
+-- and give no amount beyond "appropriate".
 -- modified_at is unchanged: corrected sentences are not a refresh.
 UPDATE article SET
   title = 'Dishwasher Salt Alternative: What to Use Instead of Salt',
@@ -112,7 +114,7 @@ Most machines with a salt compartment let you set the water hardness in the menu
 
 - **White vinegar:** With the machine empty, start the Eco programme. After 5 minutes, pause it, open the door slowly and pour in a cup of vinegar, then let the programme run to the end. Repeat if white scale remains. Use it occasionally, not every wash, because strong acid can wear rubber seals over time.
 
-- **Citric acid:** Works the same way as vinegar for descaling. A couple of spoonfuls in the detergent cup on an empty hot cycle is enough.
+- **Citric acid:** Also dissolves limescale. VATTI''s manuals ask for a food-grade descaler and add it the same way as vinegar: into the tub, 5 minutes into an Eco programme, not in the detergent cup. Use the amount on the pack, and run one more programme afterwards to rinse it out.
 
 Choosing where a new dishwasher should go? See our [5 key dishwasher placement tips](/tips-tricks/how-to-place-a-dishwasher-in-the-kitchen/).
 

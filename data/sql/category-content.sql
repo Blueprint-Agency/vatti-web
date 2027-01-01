@@ -1116,6 +1116,11 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
 -- Six, for the three-across grid. Each says which machine it is true of where
 -- the two differ; a reason that reads as true of both and is not is the kind
 -- of claim the comparison further down the product pages would contradict.
+-- Dishwasher rows corrected 2027-01-01 on the owner's decision to use the panel
+-- names in the DWID3 manual: six programmes on the panel, three more in the app,
+-- none for baby bottles and none that only dries. AI Dispense doses at a level
+-- the user sets, and a little water at the end is normal. See the header of
+-- product-story-dwid3-2026-09.sql for the manual pages.
 INSERT INTO category_reason (category_id, position, title, body_md, figure, figure_unit, icon) VALUES
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 1,
    'Room for twenty',
@@ -1124,7 +1129,7 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 2,
    'Washes at 75°C, dries at up to 110°C',
-   'Hot enough to lift cooking oil off a plate, then hot enough to dry it without a towel mark. Both machines also dry on their own, so a hand-washed load or a batch of bottles dries without a second wash.',
+   'Hot enough to lift cooking oil off a plate, then hot enough to dry it without a towel mark. The DWBB7 can also run its 110°C drying alone, for a load washed by hand. The DWID3 has Disinfection, a high-temperature rinse for dishes that are already clean.',
    '75', '°C', 'heat'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 3,
@@ -1138,13 +1143,13 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
    '55,000', 'Pa', 'motor'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 5,
-   'Programmes for fruit, toys and bottles',
-   'Beyond the everyday cycles, both machines have programmes for fruit and vegetables, children''s toys and feeding bottles, and a self-clean cycle for the machine itself. The DWBB7 has eight in all; the DWID3 has six main programmes and four more in the app.',
+   'Programmes for fruit and toys',
+   'Beyond the everyday cycles, both machines have programmes for fruit and vegetables and for children''s toys, and a self-clean cycle for the machine itself. The DWBB7 keeps them on a menu of eight, with one for feeding bottles. The DWID3 has six programmes on the panel (AI, Intensive, Standard, Fruit, Eco and Disinfection) and three more in the app (Glass Care, Toy Care and Self Clean).',
    NULL, NULL, 'water'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 6,
    'The DWID3 looks after itself',
-   'Detergent dosed to the soil level from a two-week reservoir, a drain that seals itself when it finishes, two pumps that leave no water standing in the sump, and a 23 inch touch panel with the same controls in the VATTI app.',
+   'Detergent dosed automatically from a two-week reservoir, at a level you set, a drain that seals itself when it finishes, two pumps to clear the sump, and a 23 inch touch panel with the same controls in the VATTI app.',
    NULL, NULL, 'smart');
 
 -- ── dishwasher: FAQ ────────────────────────────────────────────────────────

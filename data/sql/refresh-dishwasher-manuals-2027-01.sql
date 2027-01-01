@@ -10,17 +10,26 @@
 --     cup into the tub 5 minutes into an Eco programme and let it finish (DWBB7
 --     quick start guide p.12, DWID3 p.13; DWID3 p.11 says 15 minutes). They use
 --     it for white scale, not grease.
+--   * It never said to unplug the machine and turn off the water before cleaning
+--     by hand (full p.4 and p.21), or that the filter is hot just after a
+--     programme (full p.4).
 -- modified_at is unchanged: corrected sentences are not a refresh. English only;
 -- the article has no Malay or Chinese edition.
 --
 -- Every replace() matches the original text exactly, so a changed import would
 -- leave it undone; check the built page if articles.sql is ever regenerated.
 
-UPDATE article SET body_md = replace(replace(body_md,
+UPDATE article SET body_md = replace(replace(replace(replace(body_md,
+  '- Remove racks if needed and inspect corners',
+  '- Unplug the dishwasher and turn off its water tap before you clean it by hand. If it has just run, let it cool first, because the filter gets hot.' || char(10) || char(10) ||
+  '- Remove racks if needed and inspect corners'),
+  '### Step 6: Wipe Door Seals & Exterior' || char(10) || char(10),
+  '### Step 6: Wipe Door Seals & Exterior' || char(10) || char(10) ||
+  'Let the machine cool, then unplug it and turn off the water tap again.' || char(10) || char(10)),
   '- Place a cup of white vinegar on the top rack.' || char(10) || char(10) ||
   '- Run a **hot cycle** with an empty machine.' || char(10) || char(10) ||
   '- This dissolves grease and mineral deposits.',
-  '- With the machine empty, start the **Eco program**.' || char(10) || char(10) ||
+  '- Put the filter, spray arms and racks back, then turn the water and the power on. With the machine empty, start the **Eco program**.' || char(10) || char(10) ||
   '- After 5 minutes, pause it, open the door slowly and pour a cup of white vinegar into the tub.' || char(10) || char(10) ||
   '- Close the door and let the program run to the end.' || char(10) || char(10) ||
   '- This dissolves mineral deposits. Repeat if white scale remains.'),

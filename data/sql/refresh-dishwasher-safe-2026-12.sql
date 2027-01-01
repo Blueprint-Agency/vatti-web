@@ -38,10 +38,13 @@
 -- publish; the V919's oil screen. No price, running cost or installation copy.
 -- English only: the article has no translations.
 --
--- Corrected 2027-01-01: the DWID3's Intensive programme has its own key on the
--- panel (quick start guide p.2 and p.4), and both manuals warn that narrow
--- openings may not wash clean (full p.16). modified_at is unchanged: corrected
--- sentences are not a refresh.
+-- Corrected 2027-01-01, on the owner's decision to use the panel names in the
+-- DWID3 manual: AI, Intensive, Standard, Fruit, Eco and Disinfection on the panel
+-- (quick start guide p.2 and p.4), Glass Care, Toy Care and Self Clean in the app.
+-- The manual prints no temperature for the panel programmes, so the 70°C row for
+-- Intensive is out. It lists no bottle programme, and both manuals warn that
+-- narrow openings may not wash clean (full p.16). modified_at is unchanged:
+-- corrected sentences are not a refresh.
 
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
   (9149, 'https://cdn.vattimalaysia.com/2026/12/dishwasher-safe-symbols-chart.webp', NULL,
@@ -109,8 +112,7 @@ A temperature mark is only useful if you know how hot each programme runs. VATTI
 | The item''s mark | VATTI programme that stays within it |
 | --- | --- |
 | 50°C | Toy Care on the [DWID3](/vatti-dishwasher-dwid3-ag-grey/), 50°C, for plastic and silicone toys |
-| 60°C | Glass Care on the DWID3, 60°C |
-| 70°C | Intensive on the DWID3, 70°C |
+| 60°C to 70°C | Glass Care on the DWID3, 60°C |
 | 75°C or above | Any programme: both the DWID3 and the [DWBB7](/vatti-dishwasher-dwbb7/) wash at up to 75°C |
 
 Two things to know before you load a low-rated item:
@@ -118,7 +120,7 @@ Two things to know before you load a low-rated item:
 - **Drying runs hotter than washing.** The DWID3 dries with hot air at 105°C and the DWBB7 at 110°C. If an item''s mark is lower than that, keep it out of a cycle that dries, or check the manual for how to end the cycle before drying.
 - **The DWBB7''s auto menus** include glass care, feeding bottle and toy among its eight, but VATTI does not publish their temperatures. Check the item''s mark against the DWBB7 manual before using them for anything heat-sensitive.
 
-The DWID3''s Glass Care and Toy Care programmes run from the VATTI app. Intensive is on the panel, which also carries Smart, Fruit and Veg, Independent Dry, Power, Standard and Eco washes.
+The DWID3''s Glass Care and Toy Care programmes run from the VATTI app. The six on its panel are AI, Intensive, Standard, Fruit, Eco and Disinfection. The manual gives no temperature for these, so keep anything marked below 75°C out of them.
 
 [![VATTI DWID3 dishwasher](https://cdn.vattimalaysia.com/2026/08/vatti-dishwasher-dwid3-ag-grey-front.webp)](/vatti-dishwasher-dwid3-ag-grey/)
 [![VATTI DWBB7 dishwasher](https://cdn.vattimalaysia.com/2024/08/Vatti-DWBB7-Dishwasher-photo-2.webp)](/vatti-dishwasher-dwbb7/)
@@ -173,7 +175,7 @@ The same plates-or-glasses symbol, often with "top rack" or a temperature figure
 No. The wine glass and fork means the material is safe in contact with food. It says nothing about the dishwasher, so look for a separate dishwasher symbol.
 
 **Can baby bottles go in the dishwasher?**
-If the bottle is marked dishwasher safe, yes. On the VATTI DWID3 they go in on a normal wash or the independent dry, and the DWBB7 has a feeding bottle auto menu. Follow the temperature on the bottle itself. VATTI''s manuals also warn that the spray may not reach inside a bottle with a narrow opening, so it may not come out clean.
+If the bottle is marked dishwasher safe, yes. The VATTI DWBB7 has a feeding bottle programme on its auto menu. The DWID3 has none: its Disinfection programme is a high-temperature rinse for tableware that is already clean or washed by hand. Follow the temperature on the bottle itself. VATTI''s manuals also warn that the spray may not reach inside a bottle with a narrow opening, so it may not come out clean.
 
 **Can a kitchen hood filter go in the dishwasher?**
 Often, but check the hood''s manual. Stainless steel baffle filters usually can; aluminium mesh can turn dull. On the VATTI [V919](/vatti-magic-series-cooker-hood-v919/) the oil screen splits into two sections small enough for the dishwasher. Our guide to [cleaning a kitchen hood filter](/tips-tricks/how-to-clean-kitchen-hood-filter/) covers the rest.
