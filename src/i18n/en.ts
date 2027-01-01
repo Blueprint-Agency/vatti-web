@@ -231,6 +231,7 @@ export const en = {
       noise: "Quietest",
       burners: "Most burners",
       functions: "Most functions",
+      "Wash programs": "Most wash programs",
     } as Record<string, string>,
     peak: (label: string) => `Peak ${label.toLowerCase()}`,
     /** product_collection names, keyed on its slug. */

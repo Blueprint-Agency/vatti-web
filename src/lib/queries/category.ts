@@ -593,7 +593,9 @@ export function getRangeSummary(products: CategoryProduct[], locale: Locale = "e
       );
       return {
         facet,
-        label: f.superlative[facet] ?? f.peak(best.f.label),
+        // The label's own entry first: ovens and dishwashers share the
+        // `functions` facet, and a dishwasher counts wash programs.
+        label: f.superlative[best.f.label] ?? f.superlative[facet] ?? f.peak(best.f.label),
         value: best.f.value,
         unit: best.f.unit,
         model: best.model,

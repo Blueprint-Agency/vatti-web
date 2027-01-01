@@ -110,9 +110,9 @@ UPDATE product_category SET
 -- carry "dishwasher" and "Malaysia".
 UPDATE product_category SET
   meta_description =
-    'VATTI dishwashers in Malaysia for 17 and 20 place settings: a 75°C wash for oily cookware, UVC sterilisation and up to seven days of fresh storage.',
+    'VATTI dishwashers in Malaysia for 17 and 20 place settings: a 75°C wash for oily cookware, UVC sterilisation and fresh storage for 7 days or longer.',
   intro_md =
-    'Two dishwashers sized for a large household, at 17 and 20 place settings. Both wash at 75°C to lift cooking oil, sterilise with UVC, and keep a finished load dry for up to seven days in a humid kitchen.'
+    'Two dishwashers sized for a large household, at 17 and 20 place settings. Both wash at 75°C to lift cooking oil, sterilise with UVC, and keep a finished load dry in a humid kitchen: for up to seven days in the DWBB7, and for 7, 14, 21 or 28 days in the DWID3.'
   WHERE slug = 'dishwasher-in-malaysia';
 
 -- ── the oven page's meta description and hero intro ────────────────────────
@@ -1056,12 +1056,14 @@ UPDATE product SET best_for = CASE slug
 
 -- ── dishwasher: the measured figures ───────────────────────────────────────
 -- So the one card in the grid carries numbers rather than a blank where the
--- figures go. Both come straight off the spec sheet.
+-- figures go. Capacity is the spec sheet's. The programme count is the quick start
+-- guide's: seven programmes with their own key (p.4) and eight under MENU (p.5).
+-- It was the sheet's "8 Functions" until 2027-01-01.
 INSERT INTO product_facet (product_id, facet, value, unit, label, position, source_position)
 SELECT p.id, m.facet, m.value, m.unit, m.label, m.position, m.source
   FROM product p
   JOIN (SELECT 'capacity' AS facet, 17 AS value, '' AS unit, 'Place settings' AS label, 0 AS position, 0 AS source
-  UNION ALL SELECT 'functions', 8, '', 'Wash programs', 1, 1
+  UNION ALL SELECT 'functions', 15, '', 'Wash programs', 1, 1
   ) m
  WHERE p.slug = 'vatti-dishwasher-dwbb7';
 
@@ -1094,7 +1096,7 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 3,
    'Dry between washes, in a humid kitchen',
-   'A dishwasher left shut and damp is where the smell comes from, and a Malaysian kitchen gives it every chance. After the cycle both machines keep air moving through themselves for up to 168 hours. The DWID3 changes its air every three hours and runs its UVC lamp as it does, so a clean load left inside stays fresh for up to seven days with the door shut.',
+   'A dishwasher left shut and damp is where the smell comes from, and a Malaysian kitchen gives it every chance. After the cycle both machines keep air moving through themselves: for up to 168 hours in the DWBB7, and for 7, 14, 21 or 28 days in the DWID3, as you set it. The DWID3 changes its air every three hours and runs its UVC lamp as it does, so a clean load left inside stays fresh with the door shut.',
    '7', 'days'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 4,
@@ -1134,7 +1136,7 @@ INSERT INTO category_reason (category_id, position, title, body_md, figure, figu
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 3,
    'Sterilised, then kept that way',
-   'A high-temperature wash, a hot-air dry and a UVC lamp behind them both, which VATTI rates at up to 99.9% on the DWID3. Then up to 168 hours of ventilation, so a finished load waits dry rather than damp.',
+   'A high-temperature wash, a hot-air dry and a UVC lamp behind them both, which VATTI rates at up to 99.9% on the DWID3. Then 168 hours of ventilation, which the DWID3 can extend to 14, 21 or 28 days, so a finished load waits dry rather than damp.',
    '168', 'hours', 'safety'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 4,
@@ -1184,7 +1186,7 @@ INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 7,
    'Will a clean load smell if I leave it in the machine?',
-   'Not in these. After the cycle both machines keep air moving through themselves for up to 168 hours, and the DWID3 runs its UVC lamp on a timer, so a load left inside stays dry and fresh for up to seven days. Dirty dishes waiting for a night run are a different question: see [leaving dishes in the dishwasher overnight](/tips-tricks/dishes-in-the-dishwasher-overnight/).'),
+   'Not in these. After the cycle both machines keep air moving through themselves, and the DWID3 runs its UVC lamp on a timer, so a load left inside stays dry and fresh: for up to seven days in the DWBB7, and for 7, 14, 21 or 28 days in the DWID3, as you set it. Dirty dishes waiting for a night run are a different question: see [leaving dishes in the dishwasher overnight](/tips-tricks/dishes-in-the-dishwasher-overnight/).'),
 
   ((SELECT id FROM product_category WHERE slug = 'dishwasher-in-malaysia'), 8,
    'Is it fine to use a dishwasher every day?',

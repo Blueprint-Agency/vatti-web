@@ -220,6 +220,7 @@ export const zh: Dict = {
       noise: "最安静",
       burners: "最多炉头",
       functions: "最多功能",
+      洗涤程序: "最多洗涤程序",
     },
     peak: (label: string) => `最高${label}`,
     collections: {

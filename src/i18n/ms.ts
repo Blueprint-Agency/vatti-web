@@ -220,6 +220,7 @@ export const ms: Dict = {
       noise: "Paling senyap",
       burners: "Penunu terbanyak",
       functions: "Fungsi terbanyak",
+      "Program basuhan": "Program basuhan terbanyak",
     },
     peak: (label: string) => `${label} tertinggi`,
     collections: {

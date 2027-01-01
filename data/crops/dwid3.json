@@ -1,6 +1,6 @@
 {
   "product": "vatti-dishwasher-dwid3-ag-grey",
-  "note": "The 2026-09 DWID3 sales kit: 34 landscape panels (1672x941), heading and bullets on one side, render on the other. Sources are the same panels uploaded whole under 2026/09/dwid3-panel-NN.webp, so a box can be re-cut. The bare filter photograph (sales kit p.32) is not in the PNG set and was rendered from the PDF as 2026/09/dwid3-filter.webp; the basket shot is the 2026-09 product render, used whole.",
+  "note": "The 2026-09 DWID3 sales kit: 34 landscape panels (1672x941), heading and bullets on one side, render on the other. Sources are the same panels uploaded whole under 2026/09/dwid3-panel-NN.webp, so a box can be re-cut. The bare filter photograph (sales kit p.32) is not in the PNG set and was rendered from the PDF as 2026/09/dwid3-filter.webp; the basket shot is the 2026-09 product render, used whole. Since 2027-01-01 dwid3-dual-pump.webp and dwid3-touch-screen.webp are off the pages (wrong words in the picture); do not put them back.",
   "crops": [
     {
       "from": "2026/09/dwid3-panel-09.webp",

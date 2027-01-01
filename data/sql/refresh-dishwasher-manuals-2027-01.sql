@@ -54,3 +54,17 @@ WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwbb7'
 UPDATE product_download SET label = 'Quick start guide'
 WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwbb7')
   AND url LIKE '%/DWBB7-Dishwasher-instruction-manual.pdf';
+
+-- The DWBB7's programme count, approved by the owner on 2027-01-01. The page said
+-- "8 functions" in the description and on the card, and "seven core programmes,
+-- and twelve more" in the story. Its quick start guide lists seven programmes with
+-- their own key (p.4) and eight under MENU (p.5): 15. The card's figure is in
+-- category-content.sql and the story is in product-features.sql. The article
+-- below carried the same "8 functions".
+UPDATE product_spec SET raw_text = '15 wash programs: 7 on the panel, 8 in the menu'
+WHERE product_id = (SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwbb7')
+  AND raw_text = '8 Functions';
+UPDATE product SET meta_description = replace(meta_description, '8 functions', '15 wash programmes')
+WHERE slug = 'vatti-dishwasher-dwbb7';
+UPDATE article SET body_md = replace(body_md, '**8 different functions** ,', '**15 wash programmes**,')
+WHERE path = 'buying-guide/is-a-dishwasher-necessary' AND lang = 'en-MY';

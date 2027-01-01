@@ -56,12 +56,12 @@ WHERE slug = 'artemis-series-t-type-range-hood-v931';
 -- the figures are now on the page, so the description can name them.
 UPDATE product SET
   seo_title = 'VATTI Dishwasher DWID3 (AG Grey) | 20+2 Place Settings, 55,000 Pa',
-  meta_description = 'The VATTI DWID3 built-in dishwasher in AG Grey: 20+2 place settings, a 55,000 Pa variable-pressure pump, 75°C wash, 105°C drying, UVC and 7-day fresh storage. Specs, dimensions and authorised dealers in Malaysia.'
+  meta_description = 'The VATTI DWID3 built-in dishwasher in AG Grey: 20+2 place settings, a 55,000 Pa variable-pressure pump, 75°C wash, 105°C drying, UVC and storage for 7 to 28 days. Specs, dimensions and authorised dealers in Malaysia.'
 WHERE slug = 'vatti-dishwasher-dwid3-ag-grey';
 
 UPDATE product SET
   seo_title = 'VATTI Dishwasher DWID3 (White) | 20+2 Place Settings, 55,000 Pa',
-  meta_description = 'The VATTI DWID3 built-in dishwasher in White: 20+2 place settings, a 55,000 Pa variable-pressure pump, 75°C wash, 105°C drying, UVC and 7-day fresh storage. Specs, dimensions and authorised dealers in Malaysia.'
+  meta_description = 'The VATTI DWID3 built-in dishwasher in White: 20+2 place settings, a 55,000 Pa variable-pressure pump, 75°C wash, 105°C drying, UVC and storage for 7 to 28 days. Specs, dimensions and authorised dealers in Malaysia.'
 WHERE slug = 'vatti-dishwasher-dwid3-white';
 
 -- The V959 is the one model on the site with a published instruction manual

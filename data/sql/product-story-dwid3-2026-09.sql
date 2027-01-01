@@ -46,10 +46,20 @@
 --   * A little water at the end of a programme is normal (full p.25), and solid
 --     residue collects in the filter (full p.19).
 --   * Left alone by the owner: 20+2 place settings and drying at 105°C.
+-- Approved by the owner on 2027-01-01 as well:
+--   * The open door extends 620 mm OUTWARD (full p.6, a note under the drawing).
+--     The page said 620 mm "from the back". The drawing does not mark the 620,
+--     and the manual gives no figure for clear floor in front.
+--   * Storage runs for 7, 14, 21 or 28 days, 7 by default (quick p.13); the sales
+--     kit's 168 hours is that default. Fruit and Disinfection have none (quick p.3).
+--   * Two pictures are off the page, their text kept: dwid3-dual-pump.webp says
+--     the pumps drain "residues completely" and dwid3-touch-screen.webp has
+--     garbled key names. Both stay on R2 and in data/crops/dwid3.json. Do not put
+--     them back.
 
 -- ── intro and best-for ───────────────────────────────────────────────────────
 UPDATE product SET intro_md =
-  'A fully integrated 60 cm dishwasher for 20 place settings plus a fruit basket, driven by a 55,000 Pa variable-pressure pump through two telescopic spray arms that cover the square of the tub rather than a circle inside it. It washes at 75°C, dries at 105°C, sterilises with UVC and keeps a finished load fresh for seven days. Detergent is dosed automatically from a two-week reservoir, and there are programmes for fruit, for toys and for disinfecting clean dishes. 598 mm wide, into a 600 x 780 x 580 mm cabinet opening. AG Grey or White.'
+  'A fully integrated 60 cm dishwasher for 20 place settings plus a fruit basket, driven by a 55,000 Pa variable-pressure pump through two telescopic spray arms that cover the square of the tub rather than a circle inside it. It washes at 75°C, dries at 105°C, sterilises with UVC and stores a finished load for 7, 14, 21 or 28 days. Detergent is dosed automatically from a two-week reservoir, and there are programmes for fruit, for toys and for disinfecting clean dishes. 598 mm wide, into a 600 x 780 x 580 mm cabinet opening. AG Grey or White.'
   WHERE variant_group = 'dwid3';
 
 UPDATE product SET best_for = 'Big loads, produce and toys'
@@ -87,7 +97,7 @@ SELECT p.id, s.pos, NULL, NULL, s.txt
   UNION ALL SELECT 9, '75°C high temperature washing'
   UNION ALL SELECT 10, '105°C hot air drying'
   UNION ALL SELECT 11, 'UVC sterilisation, up to 99.9%'
-  UNION ALL SELECT 12, '168 hours air ventilation, 7-day fresh storage'
+  UNION ALL SELECT 12, 'Ventilated storage for 7, 14, 21 or 28 days, set to 7 days (168 hours) by default'
   UNION ALL SELECT 13, 'Smart detergent dosing, 265 ml reservoir, about two weeks a fill'
   UNION ALL SELECT 14, 'Patented 3-way air circulation'
   UNION ALL SELECT 15, 'Patented dual pump drainage'
@@ -122,7 +132,7 @@ SELECT p.id, d.pos, d.section, d.label, d.value, d.note, d.metric, d.lo, d.hi
   FROM product p
   JOIN (SELECT 1 AS pos, 'product' AS section, 'Width' AS label, '598 mm' AS value, NULL AS note, 'width' AS metric, 598 AS lo, 598 AS hi
   UNION ALL SELECT 2, 'product', 'Height', '775 mm', '675 mm of door over a 100 mm plinth; the feet adjust 0 to 40 mm', NULL, NULL, NULL
-  UNION ALL SELECT 3, 'product', 'Depth', '570 mm', 'the door reaches 620 mm from the back when open to 90°', NULL, NULL, NULL
+  UNION ALL SELECT 3, 'product', 'Depth', '570 mm', 'the door extends 620 mm outward when open to 90°', NULL, NULL, NULL
   UNION ALL SELECT 4, 'product', 'Capacity', '20+2 place settings', 'the +2 is the fruit and vegetable basket', NULL, NULL, NULL
   UNION ALL SELECT 5, 'product', 'Cavity', '150 L', NULL, NULL, NULL, NULL
   UNION ALL SELECT 6, 'product', 'Power', '1,750 W', '220 to 240 V, 50 to 60 Hz', NULL, NULL, NULL
@@ -249,15 +259,15 @@ SELECT id, 9, 'split', '105°C hot-air drying',
 -- p.18: step four.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 10, 'split', 'UVC sterilisation, up to 99.9%',
-  'A UVC lamp breaks down bacterial DNA and RNA after the wash, and in storage mode it comes on periodically for up to 168 hours. Physical sterilisation with no chemical residue, from a lamp rated for over 10,000 hours.',
+  'A UVC lamp breaks down bacterial DNA and RNA after the wash, and in storage mode it comes on periodically. Physical sterilisation with no chemical residue, from a lamp rated for over 10,000 hours.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-uvc.webp',
   'The DWID3 cavity under the UVC lamp', 351, 555
   FROM product WHERE variant_group = 'dwid3';
 
 -- p.19 and p.20: step five, and the comparison with a door that pops open.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 11, 'split', 'Seven days of fresh air',
-  'After the cycle the machine changes its air every three hours, removes the moisture and runs the UVC lamp, so a load left inside stays hygienically fresh for up to seven days with the door shut. A door that opens itself to dry lets the kitchen in: dust, damp, and whatever crawls.',
+SELECT id, 11, 'split', 'Fresh air for 7, 14, 21 or 28 days',
+  'After the cycle the machine changes its air every three hours, removes the moisture and runs the UVC lamp, so a load left inside stays hygienically fresh with the door shut. You set how long storage runs: 7, 14, 21 or 28 days. It comes set to 7. A door that opens itself to dry lets the kitchen in: dust, damp, and whatever crawls.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-fresh-air.webp',
   'Air circulating through the closed DWID3', 602, 706
   FROM product WHERE variant_group = 'dwid3';
@@ -304,12 +314,11 @@ SELECT id, 17, 'card', 'Clean rinse',
   'Broccoli, lettuce and peppers rinsed in a bowl', 385, 339
   FROM product WHERE variant_group = 'dwid3';
 
--- p.31: the pump pair. The numbered callouts name the five stages.
+-- p.31: the pump pair, as words only (see the header).
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 18, 'split', 'Two pumps to clear the sump',
   'Filtration, rinse, drainage, suction and an anti-odour trap: five stages that clear waste water and food debris from the sump. A little water left at the end of a programme is normal, and larger scraps collect in the filter, which lifts out for a rinse.',
-  'https://cdn.vattimalaysia.com/2026/09/dwid3-dual-pump.webp',
-  'The DWID3 sump and its two pumps, each stage numbered', 886, 649
+  NULL, NULL, NULL, NULL
   FROM product WHERE variant_group = 'dwid3';
 
 -- p.33: the seal.
@@ -328,12 +337,11 @@ SELECT id, 20, 'split', 'A filter that rinses itself',
   'The DWID3 filter seated in the floor of the tub', 1716, 1188
   FROM product WHERE variant_group = 'dwid3';
 
--- p.35: the panel.
+-- p.35: the panel, as words only (see the header).
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 21, 'split', '23 inch touch screen, set at 20°',
   'A full-width colour touch panel in abrasion-resistant IMD, angled at 20° so it reads without bending down. Programmes, functions and the timer on one surface, and the same controls from the VATTI app over Wi-Fi.',
-  'https://cdn.vattimalaysia.com/2026/09/dwid3-touch-screen.webp',
-  'A hand on the DWID3 touch panel', 903, 602
+  NULL, NULL, NULL, NULL
   FROM product WHERE variant_group = 'dwid3';
 
 -- p.28, p.29, p.30 and the basket: the four things it washes or dries that are
@@ -366,7 +374,7 @@ SELECT id, 25, 'card', 'Fruit and vegetable basket',
 -- ── questions ───────────────────────────────────────────────────────────────
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size cabinet opening does the DWID3 need?',
-  'The machine is 598 mm wide, 775 mm tall and 570 mm deep, and the manual specifies a built-in opening of 600 x 780 x 580 mm, the standard 60 cm slot. Leave a 70 x 70 mm hole in the base of the cabinet beside it for the hoses and the cord, and put the socket in that neighbouring cabinet, not behind the machine. The feet adjust 0 to 40 mm to meet the counter.'
+  'The machine is 598 mm wide, 775 mm tall and 570 mm deep, and the manual specifies a built-in opening of 600 x 780 x 580 mm, the standard 60 cm slot. Leave a 70 x 70 mm hole in the base of the cabinet beside it for the hoses and the cord, and put the socket in that neighbouring cabinet, not behind the machine. The feet adjust 0 to 40 mm to meet the counter. Opened to 90°, the door extends 620 mm outward, so keep that floor clear and allow extra room to stand and load. The manual gives no figure for the extra room.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How much does 20+2 place settings actually hold?',
@@ -382,7 +390,7 @@ SELECT id, 4, 'Does the DWID3 dry properly, or come out damp?',
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 5, 'Can dishes be left in it?',
-  'Up to seven days. In storage mode the machine changes its air every three hours, keeps the cavity dry and runs the UVC lamp periodically, all with the door shut. That is what the 168 hours on the spec sheet means.'
+  'Yes, for 7, 14, 21 or 28 days. You choose the length in the settings, and it comes set to 7 days, or 168 hours. In storage mode the machine changes its air every three hours, keeps the cavity dry and runs the UVC lamp periodically, all with the door shut. The Fruit and Disinfection programmes have no storage stage, so unload those when they finish.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 6, 'Can it wash fruit and vegetables, or toys?',

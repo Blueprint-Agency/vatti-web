@@ -1332,8 +1332,11 @@ SELECT id, 11, 'split', 'It looks at the load first',
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 12, 'split', 'Seven core programmes, and twelve more',
-  'Seven core programmes, five additional ones and eight auto menus, which covers everything from a rinse to a pot cycle without reading the manual each time.',
+-- Counted from the quick start guide, 2027-01-01: seven programmes (p.4), eight
+-- MENU programmes P1 to P8 (p.5), nine additional functions (six on p.4, three
+-- on p.5). The poster's "five additional ones" matched neither.
+SELECT id, 12, 'split', 'Fifteen programmes: seven on the panel, eight in the menu',
+  'Seven programmes have their own key: Auto, Intensive, Standard, Normal, Rapid, Pre-rinse and Eco. Eight more are under the MENU key: Disinfect, Glass Care, Oil Intensive, Fruit, Feeding Bottle, Toy, Big Object and Cavity Clean. There are also nine additional functions, including half load, extra rinse and a delayed start of 1 to 24 hours.',
   'https://cdn.vattimalaysia.com/2026/08/dwbb7-programme-tiles.webp',
   'The DWBB7 programme tiles laid out above the machine', 595, 530
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';

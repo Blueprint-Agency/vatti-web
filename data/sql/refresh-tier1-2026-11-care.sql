@@ -221,7 +221,7 @@ None of that is dangerous. The dishwasher washes at temperatures that hands cann
 
 Clean dishes are a different case. Once the cycle has washed and dried them, they are as clean as dishes get, and the only thing that can change that is moisture. Two situations:
 
-**The cycle dried them properly.** Leave them. Open the door a few centimetres when the cycle ends so the last steam escapes, and the dishes stay dry and fresh for days. In a machine with a ventilation stage, which keeps air moving through the tub after drying, they stay fresh for a week with the door closed. The [VATTI DWID3](/vatti-dishwasher-dwid3-ag-grey/) dries with hot air at 105°C and then ventilates the tub for up to 168 hours, which its spec sheet lists as 7-day fresh storage. The [VATTI DWBB7](/vatti-dishwasher-dwbb7/) dries at 110°C and has the same 168 hours of air ventilation.
+**The cycle dried them properly.** Leave them. Open the door a few centimetres when the cycle ends so the last steam escapes, and the dishes stay dry and fresh for days. In a machine with a ventilation stage, which keeps air moving through the tub after drying, they stay fresh for a week with the door closed. The [VATTI DWID3](/vatti-dishwasher-dwid3-ag-grey/) dries with hot air at 105°C and then ventilates the tub for 7, 14, 21 or 28 days, as you set it. It comes set to 7. The [VATTI DWBB7](/vatti-dishwasher-dwbb7/) dries at 110°C and has 168 hours of air ventilation, which is 7 days.
 
 [![VATTI DWID3 dishwasher](https://cdn.vattimalaysia.com/2026/08/vatti-dishwasher-dwid3-ag-grey-front.webp)](/vatti-dishwasher-dwid3-ag-grey/)
 [![VATTI DWBB7 dishwasher](https://cdn.vattimalaysia.com/2024/08/Vatti-DWBB7-Dishwasher-photo-2.webp)](/vatti-dishwasher-dwbb7/)
@@ -269,7 +269,7 @@ Food scraps in the filter, a tub that was closed while damp, or a drain hose tha
 
 ## Final thoughts
 
-Leaving dishes in the dishwasher overnight is fine when you do it on purpose: scrape, delay the start, and open the door when it finishes. If your machine finishes wet or smells by morning, that is a drying problem, not a reason to stop using it. The [VATTI dishwashers](/dishwasher-in-malaysia/) wash at 75°C, dry with hot air at 105°C or 110°C depending on the model, sterilise with UVC and ventilate the tub for up to 168 hours afterwards, which is how a clean load stays fresh for a week without touching it.
+Leaving dishes in the dishwasher overnight is fine when you do it on purpose: scrape, delay the start, and open the door when it finishes. If your machine finishes wet or smells by morning, that is a drying problem, not a reason to stop using it. The [VATTI dishwashers](/dishwasher-in-malaysia/) wash at 75°C, dry with hot air at 105°C or 110°C depending on the model, sterilise with UVC and ventilate the tub afterwards, for up to 7 days in the DWBB7 and up to 28 in the DWID3, which is how a clean load stays fresh without touching it.
 
 [Explore VATTI Dishwasher](/dishwasher-in-malaysia/)',
   word_count = 1230,

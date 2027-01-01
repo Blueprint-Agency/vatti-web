@@ -16,7 +16,8 @@ import type { Feature } from "@/lib/queries/product";
  *
  *   banner  the in-kitchen shot, full column width, no argument attached
  *   card    one panel of a highlights composite; consecutive cards share a grid
- *   split   a studio detail beside its heading, alternating side down the page
+ *   split   a studio detail beside its heading, alternating side down the page;
+ *           without a picture, the heading stands beside its own text instead
  *
  * The alternation is computed here rather than stored, because it is a property
  * of the sequence: insert a block at the top and every side below it flips, and
@@ -43,6 +44,12 @@ export function ProductFeatures({ features, name }: { features: Feature[]; name:
 
     if (f.layout === "banner") {
       blocks.push(<Banner key={i} feature={f} name={name} />);
+      continue;
+    }
+
+    // A split without a picture has no side, so it does not take a turn.
+    if (!f.image_url) {
+      blocks.push(<TextSplit key={i} feature={f} />);
       continue;
     }
 
@@ -114,6 +121,20 @@ function Split({
         )}
         {feature.body_md && <Body md={feature.body_md} />}
       </div>
+    </div>
+  );
+}
+
+/** The picture's column holds the heading, so the row has no empty half. */
+function TextSplit({ feature }: { feature: Feature }) {
+  return (
+    <div className="grid border-t border-line pt-7 lg:grid-cols-2 lg:gap-14">
+      {feature.title && (
+        <h3 className="text-balance text-[clamp(1.25rem,1.05rem+0.7vw,1.75rem)] font-semibold leading-tight tracking-[-0.03em]">
+          {feature.title}
+        </h3>
+      )}
+      {feature.body_md && <Body md={feature.body_md} className="max-w-[54ch] lg:mt-0" />}
     </div>
   );
 }

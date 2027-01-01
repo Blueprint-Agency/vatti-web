@@ -314,7 +314,7 @@ SELECT p.id, (SELECT max(position) + 1 FROM product_spec WHERE product_id = p.id
 -- ── dishwasher ─────────────────────────────────────────────────────────────
 -- DWBB7, page 17
 INSERT INTO product_spec (product_id, position, spec_key, spec_value, raw_text)
-SELECT p.id, (SELECT max(position) + 1 FROM product_spec WHERE product_id = p.id), NULL, NULL, '8 auto menus: disinfect, glass care, oil intensive, fruit, feeding bottle, toy, big object, self clean' FROM product p WHERE slug = 'vatti-dishwasher-dwbb7';
+SELECT p.id, (SELECT max(position) + 1 FROM product_spec WHERE product_id = p.id), NULL, NULL, '8 auto menus: disinfect, glass care, oil intensive, fruit, feeding bottle, toy, big object, cavity clean' FROM product p WHERE slug = 'vatti-dishwasher-dwbb7';
 INSERT INTO product_spec (product_id, position, spec_key, spec_value, raw_text)
 SELECT p.id, (SELECT max(position) + 1 FROM product_spec WHERE product_id = p.id), NULL, NULL, 'Washing time display' FROM product p WHERE slug = 'vatti-dishwasher-dwbb7';
 

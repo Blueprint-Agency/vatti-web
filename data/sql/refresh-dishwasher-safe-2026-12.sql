@@ -45,6 +45,9 @@
 -- Intensive is out. It lists no bottle programme, and both manuals warn that
 -- narrow openings may not wash clean (full p.16). modified_at is unchanged:
 -- corrected sentences are not a refresh.
+-- Same day, approved by the owner: it told readers to "check the manual for how to
+-- end the cycle before drying". The drying in the wash cycle cannot be turned off
+-- on either model (DWID3 quick p.3, DWBB7 quick start guide p.7).
 
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES
   (9149, 'https://cdn.vattimalaysia.com/2026/12/dishwasher-safe-symbols-chart.webp', NULL,
@@ -109,7 +112,7 @@ Thin takeaway containers rarely carry a dishwasher mark at all. Wash them, and a
 
 A temperature mark is only useful if you know how hot each programme runs. VATTI publishes these figures for its two dishwashers:
 
-| The item''s mark | VATTI programme that stays within it |
+| The item''s mark | VATTI programme that washes within it |
 | --- | --- |
 | 50°C | Toy Care on the [DWID3](/vatti-dishwasher-dwid3-ag-grey/), 50°C, for plastic and silicone toys |
 | 60°C to 70°C | Glass Care on the DWID3, 60°C |
@@ -117,7 +120,7 @@ A temperature mark is only useful if you know how hot each programme runs. VATTI
 
 Two things to know before you load a low-rated item:
 
-- **Drying runs hotter than washing.** The DWID3 dries with hot air at 105°C and the DWBB7 at 110°C. If an item''s mark is lower than that, keep it out of a cycle that dries, or check the manual for how to end the cycle before drying.
+- **Drying runs hotter than washing.** The DWID3 dries with hot air at 105°C and the DWBB7 at 110°C. On both, the drying in the wash cycle cannot be turned off, so check with the item''s maker that it takes that heat as well. If it does not, or you cannot find out, wash it by hand.
 - **The DWBB7''s auto menus** include glass care, feeding bottle and toy among its eight, but VATTI does not publish their temperatures. Check the item''s mark against the DWBB7 manual before using them for anything heat-sensitive.
 
 The DWID3''s Glass Care and Toy Care programmes run from the VATTI app. The six on its panel are AI, Intensive, Standard, Fruit, Eco and Disinfection. The manual gives no temperature for these, so keep anything marked below 75°C out of them.
@@ -185,7 +188,7 @@ Toughened glass bakeware is often marked dishwasher safe on the base, and that m
 
 ## Reading the dishwasher safe symbol, then choosing the wash
 
-Find the mark, and if it carries a temperature, choose a programme at or below it, and keep anything rated below the drying heat out of a cycle that dries. If there is no mark, wash by hand. To see which VATTI dishwasher suits your kitchen and the way you cook, compare the [VATTI dishwashers](/dishwasher-in-malaysia/), or send us what you need to wash and we will point you at one.
+Find the mark, and if it carries a temperature, choose a programme at or below it and check that the item takes the drying heat too. The drying in the wash cycle cannot be turned off on either VATTI model, so wash anything that cannot take that heat by hand. If there is no mark, wash by hand. To see which VATTI dishwasher suits your kitchen and the way you cook, compare the [VATTI dishwashers](/dishwasher-in-malaysia/), or send us what you need to wash and we will point you at one.
 
 [Ask us which dishwasher suits your kitchen](https://wa.me/60123366082)
 
