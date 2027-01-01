@@ -26,10 +26,11 @@
 -- unpublished articles, so a later rewrite can republish one with its card.
 --
 -- The archive shows 8 a page (PER_PAGE in src/lib/queries/article.ts), so 16
--- recipes fill exactly pages 1 and 2. /category/recipe/page/3/ and /page/4/ are
--- in the legacy URL inventory and would 404, so they 301 to the archive.
--- WHEN THE ARCHIVE PASSES 16 ENGLISH RECIPES, DELETE THE PAGE 3 REDIRECT (and
--- page 4 past 24): a redirect runs before routing and would hide the real page.
+-- recipes filled exactly pages 1 and 2. The legacy URL inventory also has pages 3
+-- and 4. Page 3 became real on 2027-01-01 with the 17th and 18th recipes (N23,
+-- N24), so its redirect is gone. Page 4 would still 404, so it 301s to the archive.
+-- WHEN THE ARCHIVE PASSES 24 ENGLISH RECIPES, DELETE THE PAGE 4 REDIRECT: a
+-- redirect runs before routing and would hide the real page.
 --
 -- Body links from pages that stay are taken off the pruned ones: the granola
 -- serving line, and the Asian soup page's RELATED line, which was labelled
@@ -75,8 +76,7 @@ INSERT INTO redirect (from_path, to_path, code) VALUES
   ('/recipe/keto-chicken-recipes-for-weight-loss/', '/category/recipe/', 301),
   ('/recipe/sweet-potato-breakfast-hash-with-black-bean-recipes/', '/category/recipe/', 301),
   ('/recipe/tofu-scramble-best-vegan-recipes/', '/category/recipe/', 301),
-  -- archive pages that no longer exist (see the note above)
-  ('/category/recipe/page/3/', '/category/recipe/', 301),
+  -- an archive page that no longer exists (see the note above)
   ('/category/recipe/page/4/', '/category/recipe/', 301);
 
 UPDATE article SET body_md = replace(body_md,

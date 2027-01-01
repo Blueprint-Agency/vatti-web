@@ -328,6 +328,31 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
    'Unmeasured: Ubersuggest MY zh returns no figure for 洗碗机清洁剂, 洗碗机洗涤剂, 洗碗块 or 洗碗粉. 洗碗机清洁剂 has the richest autocomplete (推荐, 使用方法, 怎么用, 残留, 有毒吗, 成分). It can also mean a cleaner for the machine itself, so the opening sentence defines it as the detergent for dishes.');
 
+-- N23, kuih seri muka (content schedule, January 2027). The Malay edition leads.
+-- English target, recorded in the article header too: `kuih seri muka recipe` 590
+-- (SD 25), seri muka recipe 880 (SD 26), kuih salat 320 (SD 19), Ubersuggest MY
+-- en, 2027-01-01. Search Console has no seri muka query: nothing competes.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:kuih-seri-muka-recipe', 'ms-MY', 'resepi kuih seri muka', 'resepi kuih seri muka sukatan cawan; seri muka pandan; kuih seri muka gula merah', 720, 'volume',
+   'Ubersuggest MY ms', '2027-01-01',
+   'SD 26. resepi kuih seri muka sukatan cawan 590 (SD 21), so every gram figure has its cup measure. kuih seri muka 9,900 (SD 19) mixes buying and picture searches; the page leads with resepi. seri muka pandan 880, kuih seri muka gula merah 140. Searches that name a cook are not targeted.'),
+  ('article:kuih-seri-muka-recipe', 'zh-MY', '班兰糯米糕食谱', '班兰糯米糕做法; 香兰糯米糕; Kuih Seri Muka', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured: 香兰糯米糕, 糯米班兰糕 and 香兰糯米糕食谱 return no figure. Autocomplete offers 班兰糯米糕食谱 and 班兰糯米糕做法, and Malaysian Chinese pages and videos title the dish 班兰糯米糕 beside Kuih Seri Muka, so the title carries both.');
+
+-- N24, Japanese cheesecake (content schedule, January 2027). English target,
+-- recorded in the article header too: `japanese cheesecake` 1,600 (SD 35 in the
+-- English data, 41 in the Malay), japanese cheesecake recipe 390 (SD 38), cotton
+-- japanese cheesecake 390 (SD 29), Ubersuggest MY, 2027-01-01. cheesecake oven
+-- setting stays with /tips-tricks/baking-cake-oven-setting/, which this links to.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:japanese-cheesecake-recipe', 'ms-MY', 'resepi japanese cotton cheesecake', 'resepi japanese cheesecake; japanese cotton cheesecake sukatan cawan', 260, 'volume',
+   'Ubersuggest MY ms', '2027-01-01',
+   'SD 25. resepi japanese cheesecake 140 (SD 26). Malay searches keep the English name: resepi kek keju jepun returns no figure. Autocomplete adds sukatan cawan, so the recipe card gives cups beside grams.'),
+  ('article:japanese-cheesecake-recipe', 'zh-MY', '日式芝士蛋糕食谱', '日式芝士蛋糕做法; 轻乳酪蛋糕', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured: 日式芝士蛋糕, 日本芝士蛋糕 and 日式轻乳酪蛋糕 return no figure. Autocomplete opens on 日式芝士蛋糕食谱, then 6吋, 8吋, 裂 and 做法. Malaysian Chinese writes 芝士, not 乳酪 or 起司, so 轻乳酪蛋糕 is a secondary only.');
+
 -- The kitchen visualiser (/kitchen-visualiser/, 2026-12-10). A tool, not a
 -- guide: nobody in Malaysia searches for "kitchen visualiser" in any language
 -- (Ubersuggest MY returns no figure in en or ms), so each edition targets the
