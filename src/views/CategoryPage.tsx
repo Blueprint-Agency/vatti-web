@@ -51,6 +51,7 @@ export const CATEGORY_GUIDE: Record<string, string> = {
   "combi-and-steam-oven-in-malaysia": "buying-guide/what-is-a-combi-oven",
   "dishwasher-in-malaysia": "buying-guide/is-a-dishwasher-necessary",
   "one-tap-purifier-in-malaysia": "buying-guide/how-water-filters-work",
+  "electric-hob-in-malaysia": "buying-guide/difference-between-induction-and-electric-cooker",
 };
 
 function guideFor(locale: Locale, enSlug: string): { teaser: ArticleTeaser; href: string } | undefined {
