@@ -219,6 +219,17 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh', '2026-12-05',
    'SD 54. Pulled 2 Dec, confirmed 5 Dec. Page one is an AI Overview, a Taiwanese guide in Traditional characters and two Baidu Zhidao answers: no Malaysian page. The secondary is a FAQ question, not a measured term.');
 
+-- Improvement 34, induction or electric cooker (January 2027). English target,
+-- recorded in refresh-induction-vs-electric-2027-01.sql too: `induction vs
+-- electric cooker` 260 (SD 25), Ubersuggest MY en, 2027-01-01.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:difference-between-induction-and-electric-cooker', 'ms-MY', 'beza dapur elektrik dan induction', 'beza induction cooker dan electric cooker', 10, 'volume',
+   'Ubersuggest MY ms', '2027-01-01',
+   'SD 8, 30 in December 2025; the only Malay phrasing that measures. induction vs electric cooker is 260 (SD 35) in the Malay data, and beza induction cooker dan electric cooker is in autocomplete. dapur elektrik alone (1,300, SD 19) is a shopping term and is not targeted here.'),
+  ('article:difference-between-induction-and-electric-cooker', 'zh-MY', '电炉和电磁炉的区别', '电炉种类; 电炉用什么锅', 70, 'volume',
+   'Ubersuggest MY zh', '2027-01-01',
+   'SD 62, 110 in July and November. 电磁炉和电陶炉的区别 is a ceramic question and belongs to the induction or ceramic guide if it gets a Chinese edition; Ubersuggest returned an error for it on three tries.');
+
 -- N17, hood and hob: how to match a cooker hood to your hob (content schedule,
 -- December). English target, recorded in the article header too (see
 -- piece-n17-hood-and-hob.sql): `hood and hob` 1,900 (SD 11) and `kitchen hood
