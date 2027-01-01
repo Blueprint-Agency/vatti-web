@@ -258,6 +258,19 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2026-12-31',
    'Unmeasured: Ubersuggest MY zh returns no figure for 电磁炉, 电磁炉锅具, 电磁炉适用锅 or the question itself. It is the first autocomplete question for Malaysia, followed by 电磁炉适用锅具, 电磁炉锅标志, 电磁炉锅子大小 and 电磁炉可以用瓦煲吗, and Malaysian and mainland results answer it in those words. The title leads with the question.');
 
+-- N22, how to clean an oven (content schedule, January 2027). English target,
+-- recorded in the article header too (see piece-n22-how-to-clean-an-oven.sql):
+-- `clean oven` 260 (SD 28), Ubersuggest MY en, 2027-01-01; clean oven with
+-- baking soda 260 (SD 33), oven cleaner 260 (SD 12, a section only). Rust
+-- queries stay with the electric stove rust article.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:how-to-clean-an-oven', 'ms-MY', 'cara bersihkan oven', 'cara cuci oven; cara bersihkan oven dengan baking soda; kerak oven', NULL, 'competitor',
+   'Ubersuggest MY ms (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured: cara bersihkan oven, cara cuci oven and cuci oven return no figure. Autocomplete for cara bersihkan oven is the richer of the two (yang kotor, dengan baking soda, kaca oven, kerak oven), and the ranking Malay posts and videos use both, so cara cuci oven is carried in the headings. Oven rather than ketuhar: that is what the results write. The category page keeps ketuhar terbina dalam.'),
+  ('article:how-to-clean-an-oven', 'zh-MY', '清洗烤箱的方法', '烤箱清洁; 烤箱怎么清洗; 烤箱清洁 小苏打', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured: 烤箱清洁, 烤箱怎么清洗 and 清洗烤箱 return no figure. 清洗烤箱的方法 is an autocomplete phrase for the how-to intent; 烤箱清洁 also completes to cleaning products (烤箱清洁剂推荐), so it is carried in the body and not led with.');
+
 -- The kitchen visualiser (/kitchen-visualiser/, 2026-12-10). A tool, not a
 -- guide: nobody in Malaysia searches for "kitchen visualiser" in any language
 -- (Ubersuggest MY returns no figure in en or ms), so each edition targets the
