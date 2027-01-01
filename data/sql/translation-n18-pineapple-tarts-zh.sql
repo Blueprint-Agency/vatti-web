@@ -126,6 +126,8 @@ VALUES (164, 'pineapple-tart-recipe', 'recipe/pineapple-tart-recipe', 'recipe',
 
 ## 更多适合 VATTI 烤箱的食谱
 
+过年想做蒸的糕点，可以试试我们的[发糕食谱](/zh/recipe/huat-kueh-recipe/)。
+
 - [卡仕达奶油泡芙](/zh/recipe/cream-puff-with-custard-filing-recipe/)
 - [湿润巧克力蒸蛋糕](/zh/recipe/moist-chocolate-steamed-cake/)
 - [鸡肉千层面](/zh/recipe/simple-chicken-lasagna-recipe/)

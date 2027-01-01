@@ -62,7 +62,7 @@ Telur kukus yang licin bergantung pada haba yang lembut dan stabil, dan tiada ai
 
 ### Pau, dim sum dan kuih
 
-Pau, siu mai, har gow, kuih seri muka, kuih talam dan kek kukus semuanya memerlukan wap yang sekata untuk masa yang ditetapkan. Dengan beberapa dulang dalam satu ruang, satu kelompok penuh masak serentak dan bukan bergilir-gilir di pengukus bertingkat, dan tingkat bawah tidak terlebih masak sementara tingkat atas menunggu. [Resepi kek kukus coklat moist](/ms/resipi/resepi-kek-kukus-coklat-moist/) kami sesuai untuk permulaan.
+Pau, siu mai, har gow, kuih seri muka, kuih talam dan kek kukus semuanya memerlukan wap yang sekata untuk masa yang ditetapkan. Dengan beberapa dulang dalam satu ruang, satu kelompok penuh masak serentak dan bukan bergilir-gilir di pengukus bertingkat, dan tingkat bawah tidak terlebih masak sementara tingkat atas menunggu. [Resepi kek kukus coklat moist](/ms/resipi/resepi-kek-kukus-coklat-moist/) kami sesuai untuk permulaan. Untuk Tahun Baru Cina, [huat kuih](/ms/resipi/resepi-huat-kuih/) pula memerlukan wap paling kuat supaya bahagian atasnya merekah.
 
 ### Nasi dan pulut
 

@@ -84,7 +84,7 @@ A smooth Chinese steamed egg (蒸蛋) is mostly about gentle, steady heat and no
 
 ### Pau, dim sum and kuih
 
-Pau, siu mai, har gow, kuih seri muka, kuih talam and steamed cake (kek kukus) all need even steam for a set time. With several trays in one cavity, a whole batch cooks at once instead of in rounds on a stacked steamer, and the bottom tier does not overcook while the top one catches up. Our [moist chocolate steamed cake](/recipe/moist-chocolate-steamed-cake/) is a good first bake.
+Pau, siu mai, har gow, kuih seri muka, kuih talam and steamed cake (kek kukus) all need even steam for a set time. With several trays in one cavity, a whole batch cooks at once instead of in rounds on a stacked steamer, and the bottom tier does not overcook while the top one catches up. Our [moist chocolate steamed cake](/recipe/moist-chocolate-steamed-cake/) is a good first bake. For Chinese New Year, [huat kueh](/recipe/huat-kueh-recipe/) needs the strongest steam, so that the tops split.
 
 ### Rice and glutinous rice
 

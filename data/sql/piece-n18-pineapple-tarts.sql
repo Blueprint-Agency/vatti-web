@@ -145,6 +145,8 @@ A few at a time, at about 150°C for 12 to 15 minutes, watching closely, since a
 
 ## More recipes for a VATTI oven
 
+For a steamed cake at Chinese New Year, try our [huat kueh recipe](/recipe/huat-kueh-recipe/).
+
 - [Cream puffs with custard filling](/recipe/cream-puff-with-custard-filing-recipe/)
 - [Crunchy homemade granola](/recipe/how-to-prepare-granola/)
 - [Kek kukus coklat moist, moist chocolate steamed cake](/recipe/moist-chocolate-steamed-cake/)

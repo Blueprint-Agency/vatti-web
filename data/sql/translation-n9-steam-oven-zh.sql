@@ -63,7 +63,7 @@ VALUES (126, 'what-is-a-steam-oven', 'buying-guide/what-is-a-steam-oven', 'buyin
 
 ### 包子、点心和娘惹糕
 
-包子、烧卖、虾饺、kuih seri muka、kuih talam 和蒸蛋糕，都要在固定时间里有均匀的蒸汽。一个箱体放几层托盘，一整批一起蒸好，不必用叠起来的蒸笼一轮一轮地蒸，下层也不会在等上层的时候蒸过头。想先试试，可以从我们的[巧克力蒸蛋糕](/zh/recipe/moist-chocolate-steamed-cake/)开始。
+包子、烧卖、虾饺、kuih seri muka、kuih talam 和蒸蛋糕，都要在固定时间里有均匀的蒸汽。一个箱体放几层托盘，一整批一起蒸好，不必用叠起来的蒸笼一轮一轮地蒸，下层也不会在等上层的时候蒸过头。想先试试，可以从我们的[巧克力蒸蛋糕](/zh/recipe/moist-chocolate-steamed-cake/)开始。过年蒸[发糕](/zh/recipe/huat-kueh-recipe/)，就要用最强的蒸汽，表面才会开花。
 
 ### 米饭和糯米饭
 

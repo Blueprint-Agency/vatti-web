@@ -278,6 +278,22 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
    'Ubersuggest MY zh', '2026-12-05',
    'SD 60; 3,600 in January 2026. 黄梨饼做法 110 (590 in January). The schedule''s 黄梨挞 measures 20 and 黄梨塔 40, and Google''s results page for 黄梨挞 opens on a knowledge panel titled 黄梨饼, so the page leads with 黄梨饼 and carries 黄梨挞 in the recipe keywords. 凤梨酥 (880) is the Taiwanese pineapple cake, a different bake, and is not targeted.');
 
+-- N19, huat kueh in a steam oven (content schedule, January 2027). English
+-- target, recorded in the article header too (see piece-n19-huat-kueh.sql):
+-- `huat kueh` 390 (SD 21), Ubersuggest MY en, 2026-12-31. The spelling `huat
+-- kuih` and `huat kueh recipe` return no figure in the English data, but the
+-- same pages rank for both, so the page carries both. `gula melaka huat kueh
+-- recipe` and `pandan huat kueh recipe` 10 each. Search Console (sc-domain, 1
+-- Oct 2025 to 30 Dec 2026) has no query containing huat, 发糕 or apam: nothing
+-- on the site competes for the dish.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:huat-kueh-recipe', 'ms-MY', 'huat kuih', 'apam cina', 390, 'volume',
+   'Ubersuggest MY ms', '2026-12-31',
+   'SD 20. The Malay data measures the Hokkien name spelt the Malay way; page one (collected 2026-12-07) is recipe blogs, videos and a rice flour maker, almost all in English. Malay video titles write Huat Kuih (Apam Nasi) and Apam Cina; apam cina is in autocomplete (resepi apam cina, apam cina sembahyang) with no figure, so the title carries it in brackets. Not targeted: apam beras (2,900, SD 23) and kuih apam (2,400, SD 26), a different yeast-raised kuih that is not meant to split, and kuih mangkuk (90, SD 25). resepi apam kukus sukatan cawan measures 110, so every gram figure carries its cup measure. Slug and title spell it resepi, as searched.'),
+  ('article:huat-kueh-recipe', 'zh-MY', '发糕', '发糕食谱; 发糕做法', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2026-12-31',
+   'Unmeasured: Ubersuggest MY zh returns no figure for 发糕, 发糕食谱, 发糕做法 or 發糕. Google autocomplete for Malaysia opens on 发糕食谱 and 发糕做法, then 发糕蒸多久, 发糕不发的原因, 发糕保存 and 发糕食谱 自发粉, and every Malaysian Chinese result titles the dish 发糕. The title leads with 发糕食谱. 发粿 and 發粄 are the Taiwanese names and are not targeted.');
+
 -- N20, induction cookware (content schedule, January 2027). English target,
 -- recorded in the article header too (see piece-n20-induction-cookware.sql):
 -- `induction cookware` 720 (SD 22), Ubersuggest MY en, 2026-12-31; induction pot

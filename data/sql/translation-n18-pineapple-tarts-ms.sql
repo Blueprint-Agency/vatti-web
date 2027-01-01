@@ -127,6 +127,8 @@ Boleh, sedikit demi sedikit, pada kira-kira 150°C selama 12 hingga 15 minit, sa
 
 ## Lagi resepi untuk ketuhar VATTI
 
+Untuk kuih kukus Tahun Baru Cina, cuba [resepi huat kuih](/ms/resipi/resepi-huat-kuih/) kami.
+
 - [Cream puff inti kastard](/ms/resipi/resepi-cream-puff-kastard/)
 - [Kek kukus coklat moist, sukatan cawan](/ms/resipi/resepi-kek-kukus-coklat-moist/)
 - [Lasagna ayam mudah](/ms/resipi/resepi-lasagna-ayam/)
