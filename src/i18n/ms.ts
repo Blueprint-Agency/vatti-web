@@ -36,6 +36,7 @@ export const ms: Dict = {
     categories: {
       "kitchen-hood-in-malaysia": "Hood Dapur",
       "cooker-hob-in-malaysia": "Dapur Gas",
+      "electric-hob-in-malaysia": "Dapur Elektrik",
       "combi-and-steam-oven-in-malaysia": "Ketuhar Terbina Dalam",
       "dishwasher-in-malaysia": "Mesin Pencuci Pinggan",
       "one-tap-purifier-in-malaysia": "Penapis Air One Tap",
@@ -105,6 +106,7 @@ export const ms: Dict = {
     categories: {
       "kitchen-hood-in-malaysia": "Hood Dapur",
       "cooker-hob-in-malaysia": "Dapur Gas",
+      "electric-hob-in-malaysia": "Dapur Elektrik",
       "combi-and-steam-oven-in-malaysia": "Ketuhar Terbina Dalam",
       "dishwasher-in-malaysia": "Mesin Pencuci Pinggan",
       "one-tap-purifier-in-malaysia": "Penapis Air One Tap",

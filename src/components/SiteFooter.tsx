@@ -44,6 +44,7 @@ export const SOCIALS = [
 const CATEGORY_SLUGS = [
   "kitchen-hood-in-malaysia",
   "cooker-hob-in-malaysia",
+  "electric-hob-in-malaysia",
   "combi-and-steam-oven-in-malaysia",
   "dishwasher-in-malaysia",
   "one-tap-purifier-in-malaysia",

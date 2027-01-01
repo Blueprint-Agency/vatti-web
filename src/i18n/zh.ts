@@ -36,6 +36,7 @@ export const zh: Dict = {
     categories: {
       "kitchen-hood-in-malaysia": "抽油烟机",
       "cooker-hob-in-malaysia": "煤气炉",
+      "electric-hob-in-malaysia": "电炉",
       "combi-and-steam-oven-in-malaysia": "蒸烤箱",
       "dishwasher-in-malaysia": "洗碗机",
       "one-tap-purifier-in-malaysia": "净水器",
@@ -105,6 +106,7 @@ export const zh: Dict = {
     categories: {
       "kitchen-hood-in-malaysia": "抽油烟机",
       "cooker-hob-in-malaysia": "煤气炉",
+      "electric-hob-in-malaysia": "电炉",
       "combi-and-steam-oven-in-malaysia": "蒸烤箱",
       "dishwasher-in-malaysia": "洗碗机",
       "one-tap-purifier-in-malaysia": "净水器",

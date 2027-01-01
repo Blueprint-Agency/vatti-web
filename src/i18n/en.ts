@@ -41,6 +41,7 @@ export const en = {
     categories: {
       "kitchen-hood-in-malaysia": "Kitchen Hood",
       "cooker-hob-in-malaysia": "Cooker Hob",
+      "electric-hob-in-malaysia": "Electric Hob",
       "combi-and-steam-oven-in-malaysia": "Combi Oven",
       "dishwasher-in-malaysia": "Dishwasher",
       "one-tap-purifier-in-malaysia": "One Tap Water Purifier",
@@ -113,6 +114,7 @@ export const en = {
     categories: {
       "kitchen-hood-in-malaysia": "Kitchen Hood",
       "cooker-hob-in-malaysia": "Cooker Hob",
+      "electric-hob-in-malaysia": "Electric Hob",
       "combi-and-steam-oven-in-malaysia": "Combi & Steam Oven",
       "dishwasher-in-malaysia": "Dishwasher",
       "one-tap-purifier-in-malaysia": "One Tap Water Purifier",
