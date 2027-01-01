@@ -151,7 +151,7 @@ Tidak. Hood menyedut asap dari mana-mana hob di bawahnya. Satu-satunya perkara y
 Lebih kuat dapur gas, lebih banyak aliran udara yang diperlukan hood. Tungku paling kuat dapur gas VATTI dari 4.5 hingga 6.0 kW, dan setiap hood VATTI menyedut sekurang-kurangnya 1,860 m³/h; untuk menumis dengan kuali setiap hari pada 5 kW atau lebih, V960 (3,690 m³/h), V938 (3,650 m³/h) dan V919 (3,050 m³/h) mendahului rangkaian.
 
 **Berapa tinggi hood perlu dipasang di atas hob?**
-Ia berbeza dari satu hood ke hood yang lain, jadi gunakan ketinggian yang diberikan dalam manual hood yang anda beli.
+Sekurang-kurangnya 650 mm untuk mana-mana hood VATTI, diukur dari permukaan tempat periuk diletakkan hingga ke bahagian paling bawah hood. Setiap manual hood VATTI menetapkan jarak minimum ini, dan meminta anda mengikut keperluan ketinggian hob jika jaraknya lebih besar. Sahkan ketinggian dengan pengedar anda sebelum menebuk dinding.
 
 **Bolehkah hood tanpa saluran dipasang di atas dapur gas?**
 Boleh. Setiap hood VATTI boleh berfungsi secara kitar semula melalui penapis sarang lebah, yang membuang minyak dan bau, tetapi ia mengembalikan haba dan wap ke dalam dapur. Untuk menumis dengan kuali setiap hari di atas dapur gas yang kuat, saluran lebih baik jika bangunan membenarkannya.

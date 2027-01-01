@@ -68,7 +68,7 @@ Jika kuali di atas api besar hampir setiap hari, minyak ialah musuh jangka panja
 
 [![Hood dapur VATTI V997](https://cdn.vattimalaysia.com/2026/08/vatti-range-hood-v997-front.webp)](/vatti-range-hood-v997/)
 
-Hood sedutan atas lebih jauh daripada kuali; hood sedutan sisi menangkap asap dari bawah tetapi sebahagiannya terlepas di tepi. [V997](/vatti-range-hood-v997/) menggabungkan kedua-duanya, dengan 2,800 m³/h pada 1,200 Pa dan 48 dB, serta kawalan sedutan automatik pintar. Ia juga ada sensor tangan dan pembersihan automatik turbo wash.
+Hood sedutan atas menyedut asap dari atas; hood sedutan sisi menyedut dari belakang kuali, tetapi sebahagian asap terlepas di tepi. [V997](/vatti-range-hood-v997/) menggabungkan kedua-duanya, dengan 2,800 m³/h pada 1,200 Pa dan 48 dB, serta kawalan sedutan automatik pintar. Ia juga ada sensor tangan dan pembersihan automatik turbo wash.
 
 ### Untuk dapur gas yang lebar: V937
 
@@ -81,7 +81,7 @@ Asap dari tungku di hujung terlepas daripada hood yang hanya menyedut di tengah.
 [![Hood dapur VATTI V993](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![Hood dapur VATTI V999](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-Dengan saluran yang pendek dan terus, tekanan kurang penting dan penyedutan dekat kuali lebih penting. Pada V993, hood jenis angkat, bukaan sedutan turun ke arah dapur gas, kira-kira 350 mm di atas periuk berbanding lebih kurang 580 mm untuk hood jenis T. V999 pula ialah hood sedutan sisi, jadi bukaan sedutannya kekal di tempatnya. [V993](/athena-series-lifting-type-range-hood-v993/) dan [V999](/athena-series-lifting-type-range-hood-v999/) sama-sama menyedut 2,500 m³/h; V999 menambah sensor tangan.
+Dengan saluran yang pendek dan terus, tekanan kurang penting. Pada V993, hood jenis angkat, bukaan sedutan turun 150 mm apabila hood dihidupkan dan naik semula apabila dimatikan. V999 pula ialah hood sedutan sisi, jadi bukaan sedutannya kekal di tempatnya. [V993](/athena-series-lifting-type-range-hood-v993/) dan [V999](/athena-series-lifting-type-range-hood-v999/) sama-sama menyedut 2,500 m³/h; V999 menambah sensor tangan.
 
 ### Untuk dapur kecil: V995
 
@@ -130,7 +130,7 @@ Untuk dapur biasa, kira-kira 650 hingga 800 m³/h sudah memberi sepuluh pertukar
 Untuk masakan ringan, ya. Untuk menumis dengan kuali setiap hari, saluran lebih baik, kerana hood tanpa saluran mengembalikan haba dan wap ke dalam dapur. Semua hood VATTI boleh berfungsi dengan kedua-dua cara.
 
 **Patutkah saya pilih hood jenis T atau jenis angkat?**
-Hood jenis T ialah bentuk klasik dengan kanopi rata dan cerobong. Hood jenis angkat membawa bukaan sedutan lebih dekat ke kuali, jadi asap ditangkap lebih awal. Panduan kami tentang [jenis-jenis hood dapur](/ms/panduan-membeli/hood-dapur/) membandingkan kedua-duanya.
+Hood jenis T ialah bentuk klasik dengan kanopi rata dan cerobong. Hood jenis angkat mempunyai bukaan sedutan yang turun apabila dihidupkan dan naik semula apabila dimatikan. Panduan kami tentang [jenis-jenis hood dapur](/ms/panduan-membeli/hood-dapur/) membandingkan kedua-duanya.
 
 ## Kesimpulan
 

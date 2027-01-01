@@ -67,7 +67,7 @@ VALUES (114, 'best-kitchen-hood-malaysia', 'buying-guide/best-kitchen-hood-malay
 
 [![VATTI V997 抽油烟机](https://cdn.vattimalaysia.com/2026/08/vatti-range-hood-v997-front.webp)](/vatti-range-hood-v997/)
 
-顶吸式离锅较远；侧吸式从低处吸烟，但部分油烟会从边缘跑掉。[V997](/vatti-range-hood-v997/) 两者兼备，风量 2,800 m³/h，静压 1,200 Pa，噪音 48 dB，并有智能自动调节吸力，另设手势感应和 Turbo Wash 自动清洗。
+顶吸式从上方吸烟；侧吸式从锅的后方吸烟，但部分油烟会从边缘跑掉。[V997](/vatti-range-hood-v997/) 两者兼备，风量 2,800 m³/h，静压 1,200 Pa，噪音 48 dB，并有智能自动调节吸力，另设手势感应和 Turbo Wash 自动清洗。
 
 ### 煤气炉较宽：V937
 
@@ -80,7 +80,7 @@ VALUES (114, 'best-kitchen-hood-malaysia', 'buying-guide/best-kitchen-hood-malay
 [![VATTI V993 抽油烟机](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![VATTI V999 抽油烟机](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-烟管短而直，静压就没那么重要，在锅边把油烟吸走才是关键。升降式的 V993，吸烟腔会降向煤气炉，离锅具约 350 mm，T 型机约为 580 mm。V999 是侧吸式，吸烟口位置不变。[V993](/athena-series-lifting-type-range-hood-v993/) 和 [V999](/athena-series-lifting-type-range-hood-v999/) 的风量都是 2,500 m³/h；V999 多了手势感应。
+烟管短而直，静压就没那么重要。升降式的 V993，开机时吸烟腔下降 150 mm，关机后再升回去。V999 是侧吸式，吸烟口位置不变。[V993](/athena-series-lifting-type-range-hood-v993/) 和 [V999](/athena-series-lifting-type-range-hood-v999/) 的风量都是 2,500 m³/h；V999 多了手势感应。
 
 ### 小厨房：V995
 
@@ -132,7 +132,7 @@ VATTI 系列中是 V929，只有 46.5 dB，风量仍有 3,125 m³/h。
 煮食清淡的话，够用。天天猛火爆炒就最好接排烟管，因为内循环油烟机会把热气和水汽送回厨房。每一款 VATTI 抽油烟机两种方式都适用。
 
 **T 型还是升降式抽油烟机好？**
-T 型是经典的平板机身加烟囱；升降式把吸烟口降到更靠近锅具的位置，油烟一冒起就被吸走。两者的比较请看[抽油烟机怎么选](/zh/buying-guide/types-of-range-hoods/)。
+T 型是经典的平板机身加烟囱；升降式的吸烟口会在开机时下降，关机后再升回去。两者的比较请看[抽油烟机怎么选](/zh/buying-guide/types-of-range-hoods/)。
 
 ## 总结
 

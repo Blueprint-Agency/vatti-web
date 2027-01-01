@@ -27,8 +27,8 @@
 -- with the C836G, from the V929's own page (product_feature and product_faq);
 -- every other linked pair is left to the reader to ask about. No relation
 -- between hob kW and hood m³/h is claimed, because VATTI publishes none. No
--- price, running cost or installation copy: no mounting height, duct run or
--- clearance; the height FAQ points at the hood's manual.
+-- price, running cost or installation copy, except one height: since 1 January
+-- 2027 the FAQ gives the 650 mm minimum that all 13 hood manuals print (p.2).
 --
 -- Featured image: the V929 Smart Auto Link picture, already on R2 as a
 -- product_feature image on the V929 page, given an image row (9140) so an
@@ -170,7 +170,7 @@ No. A hood vents whatever hob sits under it. The one thing that needs a matching
 The stronger the hob, the more airflow the hood needs. The strongest burners on VATTI gas hobs run from 4.5 to 6.0 kW, and every VATTI hood moves at least 1,860 m³/h; for daily wok frying on 5 kW or more, the V960 (3,690 m³/h), V938 (3,650 m³/h) and V919 (3,050 m³/h) lead the range.
 
 **How high should the hood be above the hob?**
-It differs from one hood to another, so use the height given in the manual of the hood you buy.
+At least 650 mm for any VATTI hood, measured from the surface the pans stand on to the lowest part of the hood. Every VATTI hood manual gives that minimum and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill.
 
 **Can a ductless hood go over a gas hob?**
 Yes. Every VATTI hood can run recycled through a honeycomb filter, which removes oil and smell, but it returns the heat and steam to the kitchen. For daily wok frying on a strong gas hob, a duct is better wherever the building allows one.

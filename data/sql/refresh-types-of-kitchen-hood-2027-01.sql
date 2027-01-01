@@ -35,8 +35,8 @@
 -- Corrected against VATTI's data:
 --   * "sliding hoods are ideal for kitchen islands": VATTI's lifting hoods hang
 --     on a wall, and it makes no island hood.
---   * one mounting height, 60 to 75 cm, for every hood: the drawings run from
---     300 mm (V929) to 700 mm (V931, V937).
+--   * one mounting height, 60 to 75 cm, for every hood. Corrected again the same
+--     day: see "Heights" below.
 --   * "up to 2500 m3/h and 50 dB": the range is 1,860 to 3,690 m3/h and 46.5 to
 --     54 dB.
 --   * Malay: oil capture was given as 92% for most hoods without the 85% of the
@@ -54,7 +54,12 @@
 -- V998), hidden (V938) and slant or side (V917, V929, V997, V999) hoods. The
 -- V919, V959 and V960 are placed by their pictures and drawings.
 -- TO CONFIRM WITH VATTI: this page's grouping of the V999, V919, V959 and V960.
--- Heights are product_dimension "Clearance above the hob". The V959 has none.
+-- Heights, corrected 1 January 2027 on the owner's decision ("The manuals are
+-- right, change the heights"): this page first gave 300 to 700 mm by type, from
+-- VATTI's dimension sheets, and recommended slanted and lifting hoods for frying
+-- because they hung low. All 13 manuals (p.2) give a 650 mm minimum, so height no
+-- longer separates the types. They are compared by where they take in smoke,
+-- airflow, pressure, oil capture (product_facet) and how they fit the cabinets.
 
 -- The cover (399) stays. The other ten body pictures go; their files stay on R2.
 -- The ventilation diagram (406) goes too: its black labels vanish in dark mode.
@@ -68,42 +73,43 @@ DELETE FROM article_link WHERE article_id = (SELECT id FROM article WHERE path =
 UPDATE article SET
   title = 'Types of Kitchen Hood: Which Suits a Malaysian Kitchen?',
   h1 = 'Types of Kitchen Hood: Six Kinds Compared for Malaysian Cooking',
-  meta_description = 'Six types of kitchen hood compared: T-type, slanted, lifting, slim, hidden and island. Heights, suction and which one suits Malaysian frying, from VATTI''s data.',
+  meta_description = 'Six types of kitchen hood compared: T-type, slanted, lifting, slim, hidden and island. Suction, oil capture, cabinet fit and the safe height above the hob.',
   word_count = 1892,
   reading_minutes = 8,
   modified_at = '2027-01-01T12:25:00+08:00',
-  body_md = 'There are six types of kitchen hood: T-type, slanted, lifting, slim, hidden and island. The first five hang on a wall. An island hood hangs from the ceiling. For daily frying in a Malaysian kitchen, a slanted or lifting hood suits most homes, because its intake sits closer to the wok. A slim or hidden hood saves space, and a T-type gives more headroom.
+  body_md = 'There are six types of kitchen hood: T-type, slanted, lifting, slim, hidden and island. The first five hang on a wall. An island hood hangs from the ceiling. For daily frying in a Malaysian kitchen, compare airflow, air pressure and oil capture first, because the strongest VATTI hoods are not all one type. Then choose the type that fits your cabinets.
 
 "Kitchen hood", "cooker hood" and "range hood" all mean the same appliance.
 
 ### Quick answer
 
-- **Daily wok frying:** a slanted hood, such as the [V929](/vatti-aetheris-series-cooker-hood-v929/) or [V997](/vatti-range-hood-v997/). It hangs about 300 to 380 mm above the hob.
-- **Room to stand and lift tall pots:** a T-type hood, 650 to 700 mm above the hob.
+- **Daily wok frying:** choose by the figures. The hidden [V960](/vatti-stellar-series-cooker-hood-v960/) moves the most air, 3,690 m³/h at 1,700 Pa. The slanted [V959](/vatti-cooker-hood-v959/) holds back the most oil, up to 95%.
+- **Cover over a wide hob:** a T-type hood, with a canopy 500 mm deep.
 - **Small kitchen:** a slim hood, with a front edge only 136 mm deep.
 - **Unbroken cabinets:** a hidden hood, where only the front panel shows.
 - **Hob on an island:** an island hood. VATTI does not make one, and its hoods are designed for a wall.
+- **Height above the hob:** at least 650 mm for every VATTI hood, whatever the type.
 
 [Ask us which type fits your kitchen](https://wa.me/60123366082)
 
 ## Types of kitchen hood compared
 
-The heights come from VATTI''s own drawings and are measured from the hob to the bottom of the hood.
+The figures are the lowest and highest among VATTI''s models of each type.
 
-| Type | Where it takes in smoke | Height above the hob | VATTI models | Suits |
-| --- | --- | --- | --- | --- |
-| T-type | A flat canopy overhead | 650 to 700 mm | [V931](/artemis-series-t-type-range-hood-v931/), [V937](/triple-intake-series-t-type-cooker-hood-v937/) | Tall pots, wide hobs |
-| Slanted | A leaning panel behind the pan | 300 to 500 mm | [V929](/vatti-aetheris-series-cooker-hood-v929/), [V997](/vatti-range-hood-v997/), [V919](/vatti-magic-series-cooker-hood-v919/), [V917](/vatti-cooker-hood-v917-carbon-grey/), [V959](/vatti-cooker-hood-v959/), [V999](/athena-series-lifting-type-range-hood-v999/) | Daily wok frying |
-| Lifting | An inlet that lowers when it runs | 500 to 600 mm | [V993](/athena-series-lifting-type-range-hood-v993/) | Frying, with more headroom when it is off |
-| Slim | Behind a thin front panel | 300 to 460 mm | [V995](/slim-series-type-range-hood-v995/), [V998](/vatti-smart-oxygen-range-hood-v998/) | Small kitchens, wall cabinets |
-| Hidden | A panel that drops open below the cabinet | 550 to 650 mm | [V938](/vatti-hidden-series-range-hood-v938/), [V960](/vatti-stellar-series-cooker-hood-v960/) | Open kitchens, clean cabinet lines |
-| Island | A canopy hung from the ceiling | Not applicable | None | A hob in the middle of the room |
+| Type | Where it takes in smoke | Airflow and pressure | Oil capture | VATTI models | Suits |
+| --- | --- | --- | --- | --- | --- |
+| T-type | A flat canopy overhead | 1,860 to 2,500 m³/h, 420 to 1,050 Pa | 85% | [V931](/artemis-series-t-type-range-hood-v931/), [V937](/triple-intake-series-t-type-cooker-hood-v937/) | Wide hobs, several pots at once |
+| Slanted | A leaning panel behind the pan | 2,250 to 3,125 m³/h, 900 to 1,300 Pa | 85 to 95% | [V929](/vatti-aetheris-series-cooker-hood-v929/), [V997](/vatti-range-hood-v997/), [V919](/vatti-magic-series-cooker-hood-v919/), [V917](/vatti-cooker-hood-v917-carbon-grey/), [V959](/vatti-cooker-hood-v959/), [V999](/athena-series-lifting-type-range-hood-v999/) | Daily frying, with the V959 or V929 |
+| Lifting | An inlet that lowers when it runs | 2,500 m³/h, 850 Pa | 85% | [V993](/athena-series-lifting-type-range-hood-v993/) | Everyday cooking, with more space when it is off |
+| Slim | Behind a thin front panel | 2,050 to 2,850 m³/h, 450 to 1,250 Pa | 92% | [V995](/slim-series-type-range-hood-v995/), [V998](/vatti-smart-oxygen-range-hood-v998/) | Small kitchens, wall cabinets |
+| Hidden | A panel that drops open below the cabinet | 3,650 to 3,690 m³/h, 1,600 to 1,700 Pa | 92% | [V938](/vatti-hidden-series-range-hood-v938/), [V960](/vatti-stellar-series-cooker-hood-v960/) | Heavy frying, long ducts, clean cabinet lines |
+| Island | A canopy hung from the ceiling | Not applicable | Not applicable | None | A hob in the middle of the room |
 
-VATTI has not published a height for the V959, so ask before you plan around it.
+**The height is the same for every type.** The manuals of all 13 VATTI hoods give a 650 mm minimum, measured from the surface the pans stand on to the lowest part of the hood, and say to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill. VATTI''s separate dimension drawings, and the drawing on page 11 of most manuals, show a lower height. Use the 650 mm on page 2.
 
 ## T-type hoods
 
-A T-type hood has a wide, flat canopy with a chimney rising from the middle, like a letter T. The chimney hides the duct, so this type is often called a chimney hood. It hangs high, which leaves space to stand and lift a tall stockpot, but the smoke has further to rise before it is caught.
+A T-type hood has a wide, flat canopy with a chimney rising from the middle, like a letter T. The chimney hides the duct, so this type is often called a chimney hood. Both VATTI models have a canopy 500 mm deep, the deepest in the range, so it covers more of the hob than the other types.
 
 The [V931](/artemis-series-t-type-range-hood-v931/) is the simpler of VATTI''s two, at 1,860 m³/h and 420 Pa. It suits a short, direct duct. The [V937](/triple-intake-series-t-type-cooker-hood-v937/) pulls through three intakes instead of one, so the outer burners are covered as well, at 2,500 m³/h and 1,050 Pa. Our guide to the [T-shape hood](/tips-tricks/what-is-t-shape-hood/) goes further.
 
@@ -112,7 +118,7 @@ The [V931](/artemis-series-t-type-range-hood-v931/) is the simpler of VATTI''s t
 
 ## Slanted hoods, also called side-suction hoods
 
-A slanted hood has a front panel that slopes in toward the wall, and it takes in smoke low down, behind the pan. That is its strength for frying: the smoke is caught before it spreads. The lower edge sits back from your face, but it hangs low, so check it against your tallest pot.
+A slanted hood has a front panel that slopes in toward the wall, and it takes in smoke behind the pan instead of from a canopy overhead. The lower edge sits back from your face, so there is less hood in front of you while you cook. The six models differ a lot, so compare their figures:
 
 - **[V929](/vatti-aetheris-series-cooker-hood-v929/):** 3,125 m³/h, 1,300 Pa and 46.5 dB, the quietest VATTI hood.
 - **[V997](/vatti-range-hood-v997/):** draws from above and from the side, at 2,800 m³/h and 1,200 Pa.
@@ -127,7 +133,7 @@ A slanted hood has a front panel that slopes in toward the wall, and it takes in
 
 ## Lifting hoods
 
-A lifting hood has an inlet that comes down toward the hob when it runs and goes back up when it stops. You get low capture while frying and more space the rest of the time. On the [V993](/athena-series-lifting-type-range-hood-v993/), VATTI''s drawing shows the body growing from 325 mm to 475 mm as the inlet lowers, which brings it 150 mm closer to the wok.
+A lifting hood has an inlet that comes down toward the hob when it runs and goes back up when it stops. The intake comes down while you cook and is out of the way the rest of the time. On the [V993](/athena-series-lifting-type-range-hood-v993/), VATTI''s drawing shows the body growing from 325 mm to 475 mm as the inlet lowers, a drop of 150 mm. Measure the 650 mm minimum with the inlet lowered.
 
 The V993 moves 2,500 m³/h at 850 Pa and runs at 50 dB. Its data sheet gives an oil capture of up to 85%, against 92% for most VATTI hoods.
 
@@ -135,7 +141,7 @@ The V993 moves 2,500 m³/h at 850 Pa and runs at 50 dB. Its data sheet gives an 
 
 ## Slim hoods
 
-A slim hood keeps its body shallow so it can sit in line with wall cabinets. Both VATTI slim hoods are 136 mm deep at the front edge. They take in smoke low, like a slanted hood, so slim does not have to mean weak.
+A slim hood keeps its body shallow so it can sit in line with wall cabinets. Both VATTI slim hoods are 136 mm deep at the front edge. They take in smoke behind the front panel, and slim does not have to mean weak.
 
 The [V995](/slim-series-type-range-hood-v995/) is for lighter cooking and a short duct, at 2,050 m³/h and 450 Pa. The [V998](/vatti-smart-oxygen-range-hood-v998/) is the stronger one, at 2,850 m³/h and 1,250 Pa, and also works in a high-rise unit with a long duct.
 
@@ -146,7 +152,7 @@ The [V995](/slim-series-type-range-hood-v995/) is for lighter cooking and a shor
 
 A hidden hood sits up in the wall cabinet with only its front panel showing. When you switch it on, the panel opens downward and forward to guide smoke in. When you switch it off, the cabinet line closes again.
 
-VATTI''s two strongest hoods are this type. The [V938](/vatti-hidden-series-range-hood-v938/) moves 3,650 m³/h at 1,600 Pa and the [V960](/vatti-stellar-series-cooker-hood-v960/) moves 3,690 m³/h at 1,700 Pa. Plan the space in front of them: the open panel reaches 362 mm forward on the V938 and 350 mm on the V960.
+VATTI''s two strongest hoods are this type. The [V938](/vatti-hidden-series-range-hood-v938/) moves 3,650 m³/h at 1,600 Pa and the [V960](/vatti-stellar-series-cooker-hood-v960/) moves 3,690 m³/h at 1,700 Pa. Plan the space in front of them: the open panel reaches 362 mm forward on the V938 and 350 mm on the V960. Measure the 650 mm minimum above the hob with the panel open, because it drops when the hood runs.
 
 [![VATTI V938 hidden cooker hood](https://cdn.vattimalaysia.com/2026/08/vatti-hidden-series-range-hood-v938-front.webp)](/vatti-hidden-series-range-hood-v938/)
 [![VATTI V960 cooker hood](https://cdn.vattimalaysia.com/2026/08/vatti-stellar-series-cooker-hood-v960-front.webp)](/vatti-stellar-series-cooker-hood-v960/)
@@ -178,7 +184,7 @@ Four figures matter once you know the type.
 - **Airflow, in m³/h.** How much air the hood moves. VATTI''s hoods run from 1,860 to 3,690 m³/h.
 - **Air pressure, in Pa.** How well the hood pushes air through a long or bent duct. The range runs from 420 to 1,700 Pa. For a high-rise unit with a shared duct, start at 1,000 Pa.
 - **Noise, in dB.** From 46.5 to 54 dB across the range.
-- **Height above the hob.** Follow the drawing for the exact model. A figure that suits a T-type is far too high for a slanted hood.
+- **Height above the hob.** At least 650 mm for every VATTI hood, or the hob''s own requirement if that is larger. Do not go much higher than you need to: the manuals list a hood mounted too high as a cause of weak suction.
 
 Width is simple: the hood should be at least as wide as the hob. Every VATTI hood is 895 to 898 mm wide. Our guide to [matching a hood and hob](/buying-guide/hood-and-hob/) has the hob sizes.
 
@@ -186,11 +192,11 @@ Width is simple: the hood should be at least as wide as the hob. Every VATTI hoo
 
 | How you cook and where | Type to look at | VATTI models |
 | --- | --- | --- |
-| Wok on high heat most days | Slanted | V929, V997, V959 |
+| Wok on high heat most days | Hidden or slanted, by airflow and oil capture | V960, V938, V959, V929 |
 | Frying in a high-rise unit with a long duct | Hidden or slanted, 1,000 Pa or more | V960, V938, V929 |
-| Big pots of soup, curry or rendang | T-type | V937 |
+| Several pots across a wide hob | T-type | V937 |
 | Everyday cooking in a landed house | Lifting | V993 |
-| Small kitchen or low wall cabinets | Slim | V998, V995 |
+| Small kitchen | Slim | V998, V995 |
 | Open kitchen, where noise carries | Slanted, the quietest model | V929 at 46.5 dB |
 
 For one pick per kitchen with every figure side by side, read our [best kitchen hood guide](/buying-guide/best-kitchen-hood-malaysia/).
@@ -201,13 +207,13 @@ For one pick per kitchen with every figure side by side, read our [best kitchen 
 T-type, slanted, lifting, slim, hidden and island. The first five are fixed to a wall or wall cabinet, and an island hood hangs from the ceiling. Each type can be ducted or recirculating.
 
 **Which type of kitchen hood is best for heavy frying?**
-One that takes in smoke low, close to the wok. Slanted and lifting hoods do that. Then compare oil capture: up to 95% on the V959, 92% on most VATTI hoods, and 85% on the V993 and V999. A duct to the outside matters too, because it also takes the heat and steam away.
+No single type. Compare airflow, air pressure and oil capture. The hidden V960 and V938 move the most air, and the V929 is the strongest slanted hood. Oil capture is up to 95% on the V959, 92% on most VATTI hoods, and 85% on the V931, V937, V993 and V999. A duct to the outside matters too, because it also takes the heat and steam away.
 
 **What is the difference between a chimney hood and a slim hood?**
-A chimney hood has a visible canopy and a tall chimney, and hangs 650 to 700 mm above the hob in VATTI''s T-types. A slim hood is shallow at the front and hangs lower, 300 to 460 mm. The slim hood takes less space, and the chimney hood leaves more headroom.
+A chimney hood has a visible canopy and a tall chimney. The canopy is 500 mm deep on VATTI''s T-types. A slim hood is only 136 mm deep at the front edge. The slim hood takes less space, and the chimney hood covers more of the hob. Both need at least 650 mm above the hob.
 
 **How high should a kitchen hood be above the hob?**
-It depends on the model, not on one rule. VATTI''s drawings range from 300 mm for the V929 to 700 mm for the V931 and V937. Check the drawing before the cabinets are made.
+At least 650 mm for any VATTI hood, from the surface the pans stand on to the lowest part of the hood. Every VATTI hood manual gives that minimum and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill, and before the cabinets are made.
 
 **Can I put a VATTI hood over a kitchen island?**
 No. VATTI''s hoods are drawn for a wall or a wall cabinet, and it does not make an island model. If you want a VATTI hood, plan the hob against a wall.
@@ -220,13 +226,13 @@ No. Any VATTI hood can recirculate through a filter instead. It catches oil and 
 
 ## Final thoughts
 
-Start with where your hob is, then how you cook. A hob on a wall gives you five types to choose from. Daily frying points to a slanted or lifting hood, a small kitchen to a slim one, and a clean cabinet line to a hidden one. Then check the air pressure against your duct and the height against the drawing. You can compare all the models on the [VATTI kitchen hood page](/kitchen-hood-in-malaysia/).
+Start with where your hob is, then how you cook. A hob on a wall gives you five types to choose from. Daily frying points to high airflow and oil capture, a small kitchen to a slim hood, and a clean cabinet line to a hidden one. Then check the air pressure against your duct and the height against the manual. You can compare all the models on the [VATTI kitchen hood page](/kitchen-hood-in-malaysia/).
 
 [Compare VATTI kitchen hoods](/kitchen-hood-in-malaysia/)
 
 ## References
 
-- VATTI, dimension drawings and manuals, linked under Documents on each hood''s product page: heights, widths, panel reach and burner distance. The V959 has none yet.
+- VATTI, dimension drawings and manuals, linked under Documents on each hood''s product page: the 650 mm minimum height (manuals, p.2), widths, panel reach and burner distance.
 - VATTI, Kitchen Solutions Catalog 2026, hood pages and drawings: airflow, air pressure, noise and oil capture.
 '
 WHERE path = 'buying-guide/types-of-range-hoods' AND lang = 'en-MY';
@@ -251,28 +257,28 @@ Masakan Barat banyak menggunakan ketuhar. Masakan Malaysia menumis dan menggoren
 
 ## Jenis-jenis hood dapur
 
-Ada enam jenis hood dapur: jenis T, condong, angkat, nipis, tersembunyi dan pulau (island). Lima yang pertama dipasang pada dinding. Hood pulau digantung dari siling. Ketinggian dalam jadual ini diambil dari lukisan VATTI, diukur dari permukaan dapur gas hingga ke bahagian bawah hood.
+Ada enam jenis hood dapur: jenis T, condong, angkat, nipis, tersembunyi dan pulau (island). Lima yang pertama dipasang pada dinding. Hood pulau digantung dari siling. Angka dalam jadual ini ialah yang paling rendah dan paling tinggi antara model VATTI bagi setiap jenis.
 
-| Jenis | Cara menyedut asap | Ketinggian di atas dapur gas | Model VATTI | Sesuai untuk |
-| --- | --- | --- | --- | --- |
-| Jenis T | Kanopi rata di atas | 650 hingga 700 mm | [V931](/artemis-series-t-type-range-hood-v931/), [V937](/triple-intake-series-t-type-cooker-hood-v937/) | Periuk tinggi, dapur gas yang lebar |
-| Condong | Panel condong di belakang kuali | 300 hingga 500 mm | [V929](/vatti-aetheris-series-cooker-hood-v929/), [V997](/vatti-range-hood-v997/), [V919](/vatti-magic-series-cooker-hood-v919/), [V917](/vatti-cooker-hood-v917-carbon-grey/), [V959](/vatti-cooker-hood-v959/), [V999](/athena-series-lifting-type-range-hood-v999/) | Menumis dan menggoreng setiap hari |
-| Angkat (lifting) | Ruang sedutan turun apabila dihidupkan | 500 hingga 600 mm | [V993](/athena-series-lifting-type-range-hood-v993/) | Menggoreng, dengan lebih ruang kepala apabila ditutup |
-| Nipis (slim) | Di belakang panel hadapan yang nipis | 300 hingga 460 mm | [V995](/slim-series-type-range-hood-v995/), [V998](/vatti-smart-oxygen-range-hood-v998/) | Dapur kecil, sebaris dengan kabinet dinding |
-| Tersembunyi | Panel terbuka di bawah kabinet | 550 hingga 650 mm | [V938](/vatti-hidden-series-range-hood-v938/), [V960](/vatti-stellar-series-cooker-hood-v960/) | Dapur terbuka, barisan kabinet yang kemas |
-| Pulau (island) | Kanopi dari siling | Tidak berkenaan | Tiada | Dapur masak di tengah ruang |
+| Jenis | Cara menyedut asap | Aliran udara dan tekanan | Tapisan minyak | Model VATTI | Sesuai untuk |
+| --- | --- | --- | --- | --- | --- |
+| Jenis T | Kanopi rata di atas | 1,860 hingga 2,500 m³/jam, 420 hingga 1,050 Pa | 85% | [V931](/artemis-series-t-type-range-hood-v931/), [V937](/triple-intake-series-t-type-cooker-hood-v937/) | Dapur gas yang lebar, beberapa periuk serentak |
+| Condong | Panel condong di belakang kuali | 2,250 hingga 3,125 m³/jam, 900 hingga 1,300 Pa | 85 hingga 95% | [V929](/vatti-aetheris-series-cooker-hood-v929/), [V997](/vatti-range-hood-v997/), [V919](/vatti-magic-series-cooker-hood-v919/), [V917](/vatti-cooker-hood-v917-carbon-grey/), [V959](/vatti-cooker-hood-v959/), [V999](/athena-series-lifting-type-range-hood-v999/) | Menggoreng setiap hari, dengan V959 atau V929 |
+| Angkat (lifting) | Ruang sedutan turun apabila dihidupkan | 2,500 m³/jam, 850 Pa | 85% | [V993](/athena-series-lifting-type-range-hood-v993/) | Masakan harian, dengan lebih ruang apabila dimatikan |
+| Nipis (slim) | Di belakang panel hadapan yang nipis | 2,050 hingga 2,850 m³/jam, 450 hingga 1,250 Pa | 92% | [V995](/slim-series-type-range-hood-v995/), [V998](/vatti-smart-oxygen-range-hood-v998/) | Dapur kecil, sebaris dengan kabinet dinding |
+| Tersembunyi | Panel terbuka di bawah kabinet | 3,650 hingga 3,690 m³/jam, 1,600 hingga 1,700 Pa | 92% | [V938](/vatti-hidden-series-range-hood-v938/), [V960](/vatti-stellar-series-cooker-hood-v960/) | Kerap menggoreng, saluran panjang, barisan kabinet yang kemas |
+| Pulau (island) | Kanopi dari siling | Tidak berkenaan | Tidak berkenaan | Tiada | Dapur masak di tengah ruang |
 
-VATTI belum menerbitkan ketinggian untuk V959, jadi tanya dahulu sebelum merancang.
+**Ketinggian pemasangan sama untuk semua jenis.** Manual kesemua 13 hood VATTI menetapkan sekurang-kurangnya 650 mm, diukur dari permukaan tempat periuk diletakkan hingga ke bahagian paling bawah hood. Jika manual dapur gas atau hob anda menetapkan jarak yang lebih besar, ikut jarak itu. Sahkan ketinggian dengan pengedar anda sebelum menebuk dinding. Lukisan dimensi VATTI, dan lukisan pada halaman 11 kebanyakan manual, menunjukkan ketinggian yang lebih rendah. Gunakan angka 650 mm pada halaman 2.
 
-**Hood jenis T (cerobong).** Badan rata di atas dapur gas dengan cerobong menegak ke siling. Ia tergantung tinggi, jadi ada ruang untuk berdiri dan mengangkat periuk besar. V931 sesuai untuk saluran yang pendek. V937 menyedut melalui tiga ruang, jadi tungku di tepi turut diliputi.
+**Hood jenis T (cerobong).** Badan rata di atas dapur gas dengan cerobong menegak ke siling. Kanopinya sedalam 500 mm, paling dalam dalam rangkaian VATTI, jadi ia meliputi lebih banyak bahagian dapur gas. V931 sesuai untuk saluran yang pendek. V937 menyedut melalui tiga ruang, jadi tungku di tepi turut diliputi.
 
-**Hood condong.** Panelnya condong ke arah dinding dan menyedut asap di aras rendah, dekat dengan kuali, sebelum asap merebak. Inilah jenis yang sesuai untuk masakan kuali setiap hari. V929 ialah hood VATTI yang paling senyap, 46.5 dB, dan V959 menapis sehingga 95% minyak. Dalam foto VATTI, panel hadapan V999 terbuka dan ruang sedutannya kekal di tempatnya, jadi di sini kami mengumpulkannya bersama hood condong (sedutan sisi).
+**Hood condong.** Panelnya condong ke arah dinding dan menyedut asap dari belakang kuali, bukan dari kanopi di atas. Untuk masakan kuali setiap hari, bandingkan aliran udara dan tapisan minyak setiap model. V929 ialah hood VATTI yang paling senyap, 46.5 dB, dan V959 menapis sehingga 95% minyak. Dalam foto VATTI, panel hadapan V999 terbuka dan ruang sedutannya kekal di tempatnya, jadi di sini kami mengumpulkannya bersama hood condong (sedutan sisi).
 
-**Hood angkat (lifting type).** Ruang sedutannya turun ke arah dapur gas, kira-kira 350 mm di atas periuk berbanding kira-kira 580 mm bagi hood jenis T, jadi asap disedut sebelum sempat merebak ke seluruh dapur. Contohnya V993.
+**Hood angkat (lifting type).** Ruang sedutannya turun 150 mm ke arah dapur gas apabila hood dihidupkan dan naik semula apabila dimatikan. Ukur jarak 650 mm itu semasa ruang sedutan diturunkan. Contohnya V993.
 
 **Hood nipis (slim).** Badannya cetek, jadi ia sebaris dengan kabinet dinding dan sesuai untuk dapur kecil. Bahagian hadapannya hanya sedalam 136 mm. V995 untuk masakan ringan, dan V998 untuk saluran yang lebih panjang, pada 1,250 Pa.
 
-**Hood tersembunyi.** Badan hood diletakkan di dalam kabinet dinding, dan dari dapur anda hanya nampak panel hadapan. V938 dan V960 ialah dua hood VATTI yang paling kuat. Badan V938 sedalam 325 mm dan panelnya turun 105 mm untuk membuka ruang sedutan apabila ia berjalan.
+**Hood tersembunyi.** Badan hood diletakkan di dalam kabinet dinding, dan dari dapur anda hanya nampak panel hadapan. V938 dan V960 ialah dua hood VATTI yang paling kuat. Badan V938 sedalam 325 mm dan panelnya turun 105 mm untuk membuka ruang sedutan apabila ia berjalan. Ukur jarak 650 mm dari permukaan tempat periuk diletakkan semasa panel terbuka.
 
 ### Hood dinding atau hood pulau?
 
@@ -362,28 +368,28 @@ UPDATE article SET
 
 ## 抽油烟机的种类
 
-抽油烟机有六种：T 型、斜吸式（侧吸式）、升降式、纤薄型、隐藏式和岛式。前五种装在墙上，岛式从天花板吊下来。下表的高度来自 VATTI 的尺寸图，从炉面量到抽油烟机底部。
+抽油烟机有六种：T 型、斜吸式（侧吸式）、升降式、纤薄型、隐藏式和岛式。前五种装在墙上，岛式从天花板吊下来。下表的数字是每一种 VATTI 型号中的最低值和最高值。
 
-| 种类 | 从哪里吸油烟 | 离炉面高度 | VATTI 型号 | 适合 |
-| --- | --- | --- | --- | --- |
-| T 型 | 上方的平板集烟罩 | 650 至 700 mm | [V931](/artemis-series-t-type-range-hood-v931/)、[V937](/triple-intake-series-t-type-cooker-hood-v937/) | 高身汤锅、宽炉面 |
-| 斜吸式 | 锅后方的斜面板 | 300 至 500 mm | [V929](/vatti-aetheris-series-cooker-hood-v929/)、[V997](/vatti-range-hood-v997/)、[V919](/vatti-magic-series-cooker-hood-v919/)、[V917](/vatti-cooker-hood-v917-carbon-grey/)、[V959](/vatti-cooker-hood-v959/)、[V999](/athena-series-lifting-type-range-hood-v999/) | 每天爆炒煎炸 |
-| 升降式 | 开机时吸烟腔下降 | 500 至 600 mm | [V993](/athena-series-lifting-type-range-hood-v993/) | 常煎炸，又想关机时头顶空间大一点 |
-| 纤薄型 | 薄面板后方 | 300 至 460 mm | [V995](/slim-series-type-range-hood-v995/)、[V998](/vatti-smart-oxygen-range-hood-v998/) | 小厨房、与吊柜齐平 |
-| 隐藏式 | 吊柜下方打开的面板 | 550 至 650 mm | [V938](/vatti-hidden-series-range-hood-v938/)、[V960](/vatti-stellar-series-cooker-hood-v960/) | 开放式厨房、整齐的橱柜线条 |
-| 岛式 | 从天花板吊下的集烟罩 | 不适用 | 没有 | 炉具在厨房中间 |
+| 种类 | 从哪里吸油烟 | 风量和静压 | 油脂分离率 | VATTI 型号 | 适合 |
+| --- | --- | --- | --- | --- | --- |
+| T 型 | 上方的平板集烟罩 | 1,860 至 2,500 m³/h，420 至 1,050 Pa | 85% | [V931](/artemis-series-t-type-range-hood-v931/)、[V937](/triple-intake-series-t-type-cooker-hood-v937/) | 宽炉面、几个锅同时煮 |
+| 斜吸式 | 锅后方的斜面板 | 2,250 至 3,125 m³/h，900 至 1,300 Pa | 85% 至 95% | [V929](/vatti-aetheris-series-cooker-hood-v929/)、[V997](/vatti-range-hood-v997/)、[V919](/vatti-magic-series-cooker-hood-v919/)、[V917](/vatti-cooker-hood-v917-carbon-grey/)、[V959](/vatti-cooker-hood-v959/)、[V999](/athena-series-lifting-type-range-hood-v999/) | 每天煎炸，选 V959 或 V929 |
+| 升降式 | 开机时吸烟腔下降 | 2,500 m³/h，850 Pa | 85% | [V993](/athena-series-lifting-type-range-hood-v993/) | 日常煮食，又想关机时空间大一点 |
+| 纤薄型 | 薄面板后方 | 2,050 至 2,850 m³/h，450 至 1,250 Pa | 92% | [V995](/slim-series-type-range-hood-v995/)、[V998](/vatti-smart-oxygen-range-hood-v998/) | 小厨房、与吊柜齐平 |
+| 隐藏式 | 吊柜下方打开的面板 | 3,650 至 3,690 m³/h，1,600 至 1,700 Pa | 92% | [V938](/vatti-hidden-series-range-hood-v938/)、[V960](/vatti-stellar-series-cooker-hood-v960/) | 常煎炸、烟管长、整齐的橱柜线条 |
+| 岛式 | 从天花板吊下的集烟罩 | 不适用 | 不适用 | 没有 | 炉具在厨房中间 |
 
-V959 的安装高度 VATTI 还没有公布，规划前请先问一问。
+**安装高度，每一种都一样。** VATTI 全部 13 款抽油烟机的说明书都规定，从放锅的表面量到抽油烟机的最低处，至少要有 650 mm。如果炉具说明书要求的距离更大，就按炉具的要求。钻孔前，请先向经销商确认高度。VATTI 另外提供的尺寸图，以及多数说明书第 11 页的安装图，标的高度都比较低，请以第 2 页的 650 mm 为准。
 
-**T 型（烟囱式）抽油烟机。** 平板机身装在煤气炉上方，烟囱直通天花板。它挂得高，方便站着煮，也容易提起大汤锅。V931 适合短烟管；V937 有三个吸烟腔，两边的炉头也照顾得到。
+**T 型（烟囱式）抽油烟机。** 平板机身装在煤气炉上方，烟囱直通天花板。集烟罩深 500 mm，是 VATTI 系列中最深的，能盖住更多炉面。V931 适合短烟管；V937 有三个吸烟腔，两边的炉头也照顾得到。
 
-**斜吸式（侧吸式）抽油烟机。** 面板向墙面倾斜，在靠近锅的低处吸烟，油烟还没散开就被吸走，适合每天爆炒的家庭。V929 是 VATTI 最安静的一款，46.5 dB；V959 的油脂分离率最高，达 95%。从 VATTI 的产品图看，V999 打开的是前面板，吸烟口位置不变，所以本文把它归在侧吸式。
+**斜吸式（侧吸式）抽油烟机。** 面板向墙面倾斜，从锅的后方吸烟，而不是靠上方的集烟罩。每天爆炒的家庭，要比较各型号的风量和油脂分离率。V929 是 VATTI 最安静的一款，46.5 dB；V959 的油脂分离率最高，达 95%。从 VATTI 的产品图看，V999 打开的是前面板，吸烟口位置不变，所以本文把它归在侧吸式。
 
-**升降式抽油烟机。** 吸烟腔会降向煤气炉，离锅具约 350 mm，T 型机约为 580 mm，所以油烟还没扩散到整个厨房就被吸走。例如 V993。
+**升降式抽油烟机。** 开机时，吸烟腔会向煤气炉下降 150 mm，关机后再升回去。650 mm 的距离，要在吸烟腔降下来时量。例如 V993。
 
 **纤薄型抽油烟机。** 机身浅，可以和吊柜齐平，适合小厨房。前缘只有 136 mm 深。V995 适合煮得清淡的家庭；V998 静压 1,250 Pa，烟管较长也用得上。
 
-**隐藏式抽油烟机。** 机身藏在吊柜里，从厨房只看得到前面板。V938 和 V960 是 VATTI 吸力最强的两款。V938 机身深 325 mm，运转时面板下降 105 mm，打开吸烟口。
+**隐藏式抽油烟机。** 机身藏在吊柜里，从厨房只看得到前面板。V938 和 V960 是 VATTI 吸力最强的两款。V938 机身深 325 mm，运转时面板下降 105 mm，打开吸烟口。从放锅的表面量起的 650 mm，要在面板打开时量。
 
 ### 墙式还是岛式？
 

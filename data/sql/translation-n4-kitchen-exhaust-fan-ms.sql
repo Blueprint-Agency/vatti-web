@@ -52,7 +52,7 @@ Hood juga dibina untuk jumlah asap yang dihasilkan oleh kuali. Rangkaian VATTI m
 
 ## Kenapa masakan kuali perlukan hood
 
-Masakan Malaysia menghasilkan lebih banyak asap dan minyak dalam beberapa minit berbanding kebanyakan dapur lain dalam satu malam. Menumis dengan api besar menghasilkan kepulan wap minyak yang naik dengan cepat dan luas. Exhaust fan di hujung bilik tidak dapat menarik kepulan itu ke tepi dengan cukup pantas; hood, yang duduk tidak jauh di atas kuali, berada betul-betul di laluannya.
+Masakan Malaysia menghasilkan lebih banyak asap dan minyak dalam beberapa minit berbanding kebanyakan dapur lain dalam satu malam. Menumis dengan api besar menghasilkan kepulan wap minyak yang naik dengan cepat dan luas. Exhaust fan di hujung bilik tidak dapat menarik kepulan itu ke tepi dengan cukup pantas; hood, yang dipasang terus di atas dapur gas, berada betul-betul di laluannya.
 
 Minyak lebih penting daripada bau. Bau hilang apabila tingkap dibuka. Minyak tidak: ia menjadi lapisan melekit di pintu kabinet, kesan kuning di siling dan kotoran dalam kipas yang sudah berjalan setahun. Hood dengan penapis minyak mengumpulkannya di satu tempat yang boleh anda bersihkan. Panduan kami tentang [cara membersihkan penapis minyak](/tips-tricks/how-to-clean-grease-filter/) menerangkan bahagian itu.
 

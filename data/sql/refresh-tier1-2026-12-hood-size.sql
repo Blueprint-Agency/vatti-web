@@ -87,7 +87,7 @@ Measure the **full width of the hob**, from outer edge to outer edge, with a tap
 1. **Measure the hob.** Edge to edge across its top, in millimetres.
 2. **Measure the wall.** The width free above the hob, between any wall cabinets, windows or corners either side.
 3. **Check the depth.** How far the hood may come out from the wall without crowding the cabinets beside it or the person cooking.
-4. **Compare with the drawing.** Every VATTI hood page gives the model''s own width and depth, and most give the height above the hob it is drawn for; for a model without it, ask us.
+4. **Compare with the product page.** Every VATTI hood page gives the model''s own width and depth, and the minimum height above the hob from its manual: 650 mm, or the hob''s own requirement if that is larger. Confirm the height with your dealer before you drill.
 
 VATTI''s twelve hobs run from 580 mm (the [ER3601T](/ceramic-cooker-hob-er3601t/)) to 900 mm (the [C830G](/vatti-3-burner-gas-hob-c830g/) and [ER5902T](/ceramic-cooker-hob-er5902t/)). Every one is the 90 cm size or smaller, so each suits a 90 cm VATTI hood; against the two 900 mm hobs the hood is 2 to 5 mm narrower, within the same nominal size. Our guide to [matching a hood and hob](/buying-guide/hood-and-hob/) lists each hob''s width against the hood.
 
@@ -98,7 +98,7 @@ Every VATTI hood is the same 90 cm size, so width does not separate them. Depth 
 | Hood | Width | Depth | Airflow | Air pressure |
 | --- | --- | --- | --- | --- |
 | [V919](/vatti-magic-series-cooker-hood-v919/) | 896 mm | 215 mm | 3,050 m³/h | 1,300 Pa |
-| [V960](/vatti-stellar-series-cooker-hood-v960/) | 896 mm | 225 mm (350 mm with the canopy open) | 3,690 m³/h | 1,700 Pa |
+| [V960](/vatti-stellar-series-cooker-hood-v960/) | 896 mm | 320 mm at the chimney (225 mm front body, 350 mm with the panel open) | 3,690 m³/h | 1,700 Pa |
 | [V959](/vatti-cooker-hood-v959/) | 896 mm | 313 mm | 2,825 m³/h | 1,100 Pa |
 | [V995](/slim-series-type-range-hood-v995/) | 898 mm | 315 mm | 2,050 m³/h | 450 Pa |
 | [V998](/vatti-smart-oxygen-range-hood-v998/) | 898 mm | 320 mm | 2,850 m³/h | 1,250 Pa |
@@ -186,7 +186,7 @@ Even with the right size and figures on paper, a hood''s real performance depend
 
 - **Filter type and condition:** Baffle filters let air through more freely than mesh, but both clog with oil, and a grease-loaded filter can halve the real suction.
 
-- **Distance from the pan:** The further the hood sits above the hob, the more smoke escapes before it is caught, whatever the motor''s rating. Most VATTI hood drawings give the height above the hob the hood is designed for.
+- **Distance from the pan:** The further the hood sits above the hob, the more smoke escapes before it is caught, whatever the motor''s rating. Every VATTI hood manual sets a 650 mm minimum, so do not go lower than that, or much higher than you need to.
 
 - **Hood width against hob width:** A 60 cm hood over a 90 cm hob lets smoke escape at the sides, which is why size comes first in this guide.
 
@@ -206,7 +206,7 @@ A 90 cm hood at the least. Every VATTI hood is 895 to 898 mm wide. The two wides
 No. A hood wider than the hob is the right way round, as long as the wall between your cabinets fits it. Over the 580 mm [ER3601T](/ceramic-cooker-hob-er3601t/), a VATTI hood reaches about 16 cm past each side.
 
 **How high should a kitchen hood be above the hob?**
-It depends on the model, so use the figure on that hood''s own drawing or manual, not a general rule. Most VATTI hood pages give it with the dimensions; for a model without it, ask us.
+At least 650 mm for any VATTI hood, measured from the surface the pans stand on to the lowest part of the hood. Every VATTI hood manual gives that minimum and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill.
 
 **What is a good suction power for a kitchen hood in Malaysia?**
 For average family wok cooking, aim for 1,000 to 1,500 m³/h. For heavy daily frying, 1,500 m³/h and above. In a high-rise condo with a long shared duct, look for 1,000 Pa of air pressure or more as well.

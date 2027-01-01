@@ -85,7 +85,7 @@ If the wok is on high heat most days, oil is the long-term enemy. The [V959](/va
 
 [![VATTI V997 cooker hood](https://cdn.vattimalaysia.com/2026/08/vatti-range-hood-v997-front.webp)](/vatti-range-hood-v997/)
 
-A top-suction hood sits further from the pan; a side-suction hood catches smoke low but lets some past its edges. The [V997](/vatti-range-hood-v997/) does both, with 2,800 m³/h at 1,200 Pa and 48 dB, and intelligent auto suction control. It also has a hand sensor and turbo wash auto-clean.
+A top-suction hood takes in smoke from above; a side-suction hood takes it in from behind the pan but lets some past its edges. The [V997](/vatti-range-hood-v997/) does both, with 2,800 m³/h at 1,200 Pa and 48 dB, and intelligent auto suction control. It also has a hand sensor and turbo wash auto-clean.
 
 ### For a wide hob: V937
 
@@ -98,7 +98,7 @@ Smoke from the outer burners escapes a hood that only pulls from the middle. The
 [![VATTI V993 cooker hood](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![VATTI V999 cooker hood](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-With a short, direct duct, pressure matters less and capture at the pan matters more. On the lifting-type V993 the intake drops toward the hob, about 350 mm above the pot against roughly 580 mm for a T-type hood. The V999 is a side-suction hood, so its intake stays in place. The [V993](/athena-series-lifting-type-range-hood-v993/) and [V999](/athena-series-lifting-type-range-hood-v999/) both move 2,500 m³/h; the V999 adds a hand sensor.
+With a short, direct duct, pressure matters less. On the lifting-type V993 the intake comes down 150 mm when it runs and goes back up when it stops. The V999 is a side-suction hood, so its intake stays in place. The [V993](/athena-series-lifting-type-range-hood-v993/) and [V999](/athena-series-lifting-type-range-hood-v999/) both move 2,500 m³/h; the V999 adds a hand sensor.
 
 ### For a small kitchen: V995
 
@@ -147,7 +147,7 @@ For an ordinary kitchen, about 650 to 800 m³/h gives ten air changes an hour, a
 For light cooking, yes. For daily wok frying a duct is better, because a ductless hood returns heat and steam to the room. Every VATTI hood can run either way.
 
 **Should I choose a T-type or a lifting-type hood?**
-A T-type is the classic flat canopy and chimney. A lifting-type brings the intake down closer to the pan, which catches smoke earlier. Our guide to the [types of range hoods](/buying-guide/types-of-range-hoods/) compares them.
+A T-type is the classic flat canopy and chimney. A lifting-type has an intake that comes down when it runs and goes back up when it stops. Our guide to the [types of range hoods](/buying-guide/types-of-range-hoods/) compares them.
 
 ## Final thoughts
 

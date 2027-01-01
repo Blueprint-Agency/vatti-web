@@ -62,7 +62,7 @@ It is also built for the volume of smoke a wok makes. The VATTI range moves betw
 
 ## Why wok cooking needs a hood
 
-Malaysian cooking puts out more smoke and oil in a few minutes than most kitchens see in an evening elsewhere. High-heat stir-frying throws up a plume of oil mist that rises fast and wide. An exhaust fan across the room cannot pull that plume sideways quickly enough; the hood, sitting a short distance above the wok, is in its path.
+Malaysian cooking puts out more smoke and oil in a few minutes than most kitchens see in an evening elsewhere. High-heat stir-frying throws up a plume of oil mist that rises fast and wide. An exhaust fan across the room cannot pull that plume sideways quickly enough; the hood, directly above the hob, is in its path.
 
 The oil matters more than the smell. Smell fades when the window is open. Oil does not: it builds into the sticky film on cabinet doors, the yellowing on the ceiling and the grime in a fan that has run for a year. A hood with a grease filter keeps it in one place you can clean. Our guide to [how to clean a grease filter](/tips-tricks/how-to-clean-grease-filter/) covers that part.
 
