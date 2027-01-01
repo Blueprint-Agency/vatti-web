@@ -584,7 +584,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
 INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
   -- kitchen hood
   ((SELECT id FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993'), 'zh-MY',
-   'Athena 系列升降式抽油烟机 V993', '日常家庭烹饪', NULL),
+   'Athena 系列升降式抽油烟机 V993', '日常家庭烹饪，挥手感应', NULL),
   ((SELECT id FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999'), 'zh-MY',
    'Athena 系列升降式抽油烟机 V999', '日常烹饪，挥手感应', NULL),
   ((SELECT id FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991'), 'zh-MY',

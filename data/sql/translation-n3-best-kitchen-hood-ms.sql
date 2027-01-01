@@ -81,7 +81,7 @@ Asap dari tungku di hujung terlepas daripada hood yang hanya menyedut di tengah.
 [![Hood dapur VATTI V993](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![Hood dapur VATTI V999](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-Dengan saluran yang pendek dan terus, tekanan kurang penting. Pada V993, hood jenis angkat, bukaan sedutan turun 150 mm apabila hood dihidupkan dan naik semula apabila dimatikan. V999 pula ialah hood sedutan sisi, jadi bukaan sedutannya kekal di tempatnya. [V993](/athena-series-lifting-type-range-hood-v993/) dan [V999](/athena-series-lifting-type-range-hood-v999/) sama-sama menyedut 2,500 m³/h; V999 menambah sensor tangan.
+Dengan saluran yang pendek dan terus, tekanan kurang penting. Pada V993, hood jenis angkat, bukaan sedutan turun 150 mm apabila hood dihidupkan dan naik semula apabila dimatikan. V999 pula ialah hood sedutan sisi, jadi bukaan sedutannya kekal di tempatnya. [V993](/athena-series-lifting-type-range-hood-v993/) dan [V999](/athena-series-lifting-type-range-hood-v999/) sama-sama menyedut 2,500 m³/h dan kedua-duanya ada sensor tangan. Tekanan V999 lebih tinggi, 1,000 Pa berbanding 850 Pa.
 
 ### Untuk dapur kecil: V995
 
@@ -105,7 +105,7 @@ Semua hood VATTI boleh berfungsi **bersaluran atau kitar semula**: tanpa saluran
 | [V959](/vatti-cooker-hood-v959/) | 2,825 | 1,100 | 51 | Menggoreng, tapisan minyak |
 | [V997](/vatti-range-hood-v997/) | 2,800 | 1,200 | 48 | Masakan intensif |
 | [V937](/triple-intake-series-t-type-cooker-hood-v937/) | 2,500 | 1,050 | 50 | Dapur gas lebar |
-| [V993](/athena-series-lifting-type-range-hood-v993/) | 2,500 | 850 | 50 | Rumah teres, masakan harian |
+| [V993](/athena-series-lifting-type-range-hood-v993/) | 2,500 | 850 | 50 | Rumah teres, masakan harian, sensor tangan |
 | [V999](/athena-series-lifting-type-range-hood-v999/) | 2,500 | 1,000 | 50 | Masakan harian, sensor tangan |
 | [V917](/vatti-cooker-hood-v917-carbon-grey/) | 2,250 | 900 | 48 | Kuasa seimbang, badan nipis |
 | [V995](/slim-series-type-range-hood-v995/) | 2,050 | 450 | 52 | Dapur kecil |

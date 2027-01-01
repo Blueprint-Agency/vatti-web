@@ -561,7 +561,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
   ((SELECT id FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991'), 'ms-MY',
    'Hood Dapur Siri Athena Jenis Angkat V991', 'Saluran pendek, masakan ringan', NULL),
   ((SELECT id FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993'), 'ms-MY',
-   'Hood Dapur Siri Athena Jenis Angkat V993', 'Masakan keluarga setiap hari', NULL),
+   'Hood Dapur Siri Athena Jenis Angkat V993', 'Masakan keluarga setiap hari, sensor tangan', NULL),
   ((SELECT id FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999'), 'ms-MY',
    'Hood Dapur Siri Athena Jenis Angkat V999', 'Masakan harian, sensor tangan', NULL),
   ((SELECT id FROM product WHERE slug = 'slim-series-type-range-hood-v995'), 'ms-MY',

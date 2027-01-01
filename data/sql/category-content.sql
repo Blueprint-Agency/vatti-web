@@ -581,7 +581,7 @@ UPDATE product SET best_for = CASE slug
   WHEN 'vatti-smart-oxygen-range-hood-v998'          THEN 'Smart controls, modern kitchens'
   WHEN 'vatti-range-hood-v997'                       THEN 'Intensive cooking, auto suction'
   WHEN 'triple-intake-series-t-type-cooker-hood-v937' THEN 'Even pull across a wide hob'
-  WHEN 'athena-series-lifting-type-range-hood-v993'  THEN 'Everyday family cooking'
+  WHEN 'athena-series-lifting-type-range-hood-v993'  THEN 'Everyday family cooking, hand sensor'
   WHEN 'athena-series-lifting-type-range-hood-v999'  THEN 'Everyday cooking, hand sensor'
   WHEN 'athena-series-lifting-type-range-hood-v936'  THEN 'Short ducts, moderate cooking'
   WHEN 'athena-series-lifting-type-range-hood-v991'  THEN 'Short ducts, lighter cooking'

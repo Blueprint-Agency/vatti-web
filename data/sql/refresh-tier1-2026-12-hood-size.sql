@@ -60,7 +60,7 @@ Showrooms sell hoods on **big suction numbers**: 1,500 m³/h, 2,500 m³/h, somet
 
 - **Hood size:** At least as wide as the hob, and a little wider is better. Every VATTI hood is 895 to 898 mm wide; VATTI hobs are 580 to 900 mm.
 
-- **Hood depth:** VATTI hoods come out 215 mm (V919) to 500 mm (V931 and V937) from the wall, so check the space between your wall cabinets.
+- **Hood depth:** VATTI hoods come out 315 mm (V995) to 500 mm (V931 and V937) from the wall, so check the space between your wall cabinets.
 
 - **What suction power means:** Two figures together: airflow in m³/h (how much air the hood moves) and air pressure in Pa (how hard it pushes that air through filters and ducting).
 
@@ -97,9 +97,9 @@ Every VATTI hood is the same 90 cm size, so width does not separate them. Depth 
 
 | Hood | Width | Depth | Airflow | Air pressure |
 | --- | --- | --- | --- | --- |
-| [V919](/vatti-magic-series-cooker-hood-v919/) | 896 mm | 215 mm | 3,050 m³/h | 1,300 Pa |
+| [V919](/vatti-magic-series-cooker-hood-v919/) | 896 mm | 330 mm with the front panel open (315 mm at the chimney, 215 mm body) | 3,050 m³/h | 1,300 Pa |
 | [V960](/vatti-stellar-series-cooker-hood-v960/) | 896 mm | 320 mm at the chimney (225 mm front body, 350 mm with the panel open) | 3,690 m³/h | 1,700 Pa |
-| [V959](/vatti-cooker-hood-v959/) | 896 mm | 313 mm | 2,825 m³/h | 1,100 Pa |
+| [V959](/vatti-cooker-hood-v959/) | 896 mm | 324 mm | 2,825 m³/h | 1,100 Pa |
 | [V995](/slim-series-type-range-hood-v995/) | 898 mm | 315 mm | 2,050 m³/h | 450 Pa |
 | [V998](/vatti-smart-oxygen-range-hood-v998/) | 898 mm | 320 mm | 2,850 m³/h | 1,250 Pa |
 | [V938](/vatti-hidden-series-range-hood-v938/) | 896 mm | 321 mm (362 mm with the canopy open) | 3,650 m³/h | 1,600 Pa |

@@ -80,7 +80,7 @@ VALUES (114, 'best-kitchen-hood-malaysia', 'buying-guide/best-kitchen-hood-malay
 [![VATTI V993 抽油烟机](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![VATTI V999 抽油烟机](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-烟管短而直，静压就没那么重要。升降式的 V993，开机时吸烟腔下降 150 mm，关机后再升回去。V999 是侧吸式，吸烟口位置不变。[V993](/athena-series-lifting-type-range-hood-v993/) 和 [V999](/athena-series-lifting-type-range-hood-v999/) 的风量都是 2,500 m³/h；V999 多了手势感应。
+烟管短而直，静压就没那么重要。升降式的 V993，开机时吸烟腔下降 150 mm，关机后再升回去。V999 是侧吸式，吸烟口位置不变。[V993](/athena-series-lifting-type-range-hood-v993/) 和 [V999](/athena-series-lifting-type-range-hood-v999/) 的风量都是 2,500 m³/h，也都有手势感应。V999 的静压更高，是 1,000 Pa，V993 是 850 Pa。
 
 ### 小厨房：V995
 
@@ -104,7 +104,7 @@ VALUES (114, 'best-kitchen-hood-malaysia', 'buying-guide/best-kitchen-hood-malay
 | [V959](/vatti-cooker-hood-v959/) | 2,825 | 1,100 | 51 | 常油炸、油脂分离率高 |
 | [V997](/vatti-range-hood-v997/) | 2,800 | 1,200 | 48 | 重度煮食 |
 | [V937](/triple-intake-series-t-type-cooker-hood-v937/) | 2,500 | 1,050 | 50 | 较宽的煤气炉 |
-| [V993](/athena-series-lifting-type-range-hood-v993/) | 2,500 | 850 | 50 | 排屋、日常煮食 |
+| [V993](/athena-series-lifting-type-range-hood-v993/) | 2,500 | 850 | 50 | 排屋、日常煮食、手势感应 |
 | [V999](/athena-series-lifting-type-range-hood-v999/) | 2,500 | 1,000 | 50 | 日常煮食、手势感应 |
 | [V917](/vatti-cooker-hood-v917-carbon-grey/) | 2,250 | 900 | 48 | 动力均衡、机身纤薄 |
 | [V995](/slim-series-type-range-hood-v995/) | 2,050 | 450 | 52 | 小厨房 |

@@ -33,7 +33,9 @@ SELECT id, 1, 'banner', NULL, NULL,
   1920, 900
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 
--- The four panels of V993-Kitchen-Hood-7. Its heading named the China-market
+-- Three of the four panels of V993-Kitchen-Hood-7. The second showed the hood at
+-- 350 mm above a pot, below the manual's 650 mm minimum, so since 1 January 2027
+-- its card carries the product shot with the inlet lowered. Its heading named the China-market
 -- model (J663BH), which is not what this page sells, so it is dropped rather
 -- than transcribed. The turbo figures were burnt into the fourth panel and are
 -- now the sentence under it.
@@ -47,10 +49,10 @@ SELECT id, 2, 'card', 'Lifting type air inlet',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'card', 'An inlet that lowers',
-  'The inlet comes down 150mm when the hood runs, then goes back up when it stops. The distances in the picture are an older comparison, not an installation height: the manual''s minimum is 650mm from the hob to the lowest part of the hood, so measure it with the inlet lowered.',
-  'https://cdn.vattimalaysia.com/2026/08/v993-highlight-inlet-height.webp',
-  'A T-type hood at 580mm beside the V993 at 350mm above the same pot',
-  344, 355
+  'The inlet comes down 150mm when the hood runs, then goes back up when it stops. The manual''s minimum is 650mm from the hob to the lowest part of the hood, so measure it with the inlet lowered.',
+  'https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front-open.webp',
+  'The V993 from the front with its inlet lowered',
+  1013, 1073
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
@@ -665,9 +667,9 @@ SELECT id, 1, 'banner', NULL, NULL,
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 2, 'split', 'A slim body, in a cabinet',
-  'Between 270mm and 330mm deep, so it goes into a cabinet run and stops there. The depth is what decides whether a hood is a fitted appliance or a box hanging off the wall.',
+  'The body is 215mm deep, the chimney 315mm, and the open front panel reaches 330mm. Plan the cabinet for at least 330mm, not the 270mm in the picture. The depth is what decides whether a hood is a fitted appliance or a box hanging off the wall.',
   'https://cdn.vattimalaysia.com/2026/08/v919-ultra-thin.webp',
-  'The V919 fitted into a cabinet, its depth marked 270 to 330mm', 1040, 533
+  'The V919 fitted into a cabinet', 1040, 533
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
@@ -691,11 +693,11 @@ SELECT id, 5, 'split', 'It reads the duct while you cook',
   'The V919 control electronics', 1040, 418
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
-INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
+-- No picture since 1 January 2027: v919-negative-pressure marked 513 mm from the
+-- intake to the hob, below the manual's 650 mm minimum. The file stays on R2.
+INSERT INTO product_feature (product_id, position, layout, title, body_md)
 SELECT id, 6, 'split', 'A closed negative pressure bottom',
-  'The underside is closed rather than open, so the low-pressure pocket forms under the whole canopy instead of leaking out at the edges. The 513mm in the picture is not an installation height: the manual''s minimum is 650mm from the hob to the lowest part of the hood.',
-  'https://cdn.vattimalaysia.com/2026/08/v919-negative-pressure.webp',
-  'The closed underside of the V919 over a pan', 1040, 576
+  'The underside is closed rather than open, so the low-pressure pocket forms under the whole canopy instead of leaking out at the edges.'
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)

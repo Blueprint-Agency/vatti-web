@@ -31,9 +31,17 @@ UPDATE product SET space_note_md =
 WHERE kind = 'range hood' AND model_code IN
   ('V917','V919','V929','V931','V937','V938','V959','V960','V993','V995','V997','V998','V999');
 
-UPDATE product_download SET label = 'Dimensions (mount at 650 mm or more, whatever the drawing shows)'
+-- Retired, kept correct so the old heights cannot come back with them.
+UPDATE product SET space_note_md =
+  'The manual gives a 650 mm minimum (page 3) and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill. The installation drawing on page 12 works out lower, so do not use it for the height.'
+WHERE model_code = 'V991';
+UPDATE product SET space_note_md =
+  'The manual gives a 650 mm minimum (page 2) and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill. The installation drawing on page 11 shows a lower height, so do not use it.'
+WHERE model_code = 'V996';
+
+UPDATE product_download SET label = 'Dimensions (mount at 650 mm or more and cut the hole to the size on this page, whatever the drawing shows)'
 WHERE kind = 'dimensions' AND product_id IN (SELECT id FROM product WHERE model_code IN
-  ('V917','V919','V929','V937','V938','V960','V993','V995','V997','V998','V999'));
+  ('V917','V919','V929','V937','V938','V991','V996','V960','V993','V995','V997','V998','V999'));
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 5, 'installation', 'Clearance above the hob', '650 mm minimum', 'from the surface the pans stand on to the lowest part of the hood', 'clearance', 650, NULL FROM product WHERE slug = 'vatti-cooker-hood-v959';
@@ -44,5 +52,15 @@ SELECT id, 7, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s a
 
 -- The V931 sheet does say 650 to 700 mm, but from the counter ("table top"), which
 -- is short of the manual's minimum by the height of the pan supports.
-UPDATE product_download SET label = 'Dimensions (measure the 650 mm from where the pans stand, not from the counter)'
+UPDATE product_download SET label = 'Dimensions (measure the 650 mm from where the pans stand, not from the counter, and cut the hole to the size on this page)'
 WHERE kind = 'dimensions' AND product_id = (SELECT id FROM product WHERE model_code = 'V931');
+
+-- Two old composites print a height below the minimum: V993-Kitchen-Hood-7 (350 mm
+-- above a pot) and the V919's Slide6 (513 mm to the hob). Neither page shows them
+-- now; without these rows nothing can bring them back. The files stay on R2.
+DELETE FROM product_image WHERE image_id IN (SELECT id FROM image WHERE url IN (
+  'https://cdn.vattimalaysia.com/2023/11/V993-Kitchen-Hood-7.webp',
+  'https://cdn.vattimalaysia.com/2024/04/Slide6.jpg'));
+DELETE FROM image WHERE url IN (
+  'https://cdn.vattimalaysia.com/2023/11/V993-Kitchen-Hood-7.webp',
+  'https://cdn.vattimalaysia.com/2024/04/Slide6.jpg');

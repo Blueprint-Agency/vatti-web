@@ -98,7 +98,7 @@ Smoke from the outer burners escapes a hood that only pulls from the middle. The
 [![VATTI V993 cooker hood](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![VATTI V999 cooker hood](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-With a short, direct duct, pressure matters less. On the lifting-type V993 the intake comes down 150 mm when it runs and goes back up when it stops. The V999 is a side-suction hood, so its intake stays in place. The [V993](/athena-series-lifting-type-range-hood-v993/) and [V999](/athena-series-lifting-type-range-hood-v999/) both move 2,500 m³/h; the V999 adds a hand sensor.
+With a short, direct duct, pressure matters less. On the lifting-type V993 the intake comes down 150 mm when it runs and goes back up when it stops. The V999 is a side-suction hood, so its intake stays in place. The [V993](/athena-series-lifting-type-range-hood-v993/) and [V999](/athena-series-lifting-type-range-hood-v999/) both move 2,500 m³/h and both have a hand sensor. The V999 has more pressure, 1,000 Pa against 850 Pa.
 
 ### For a small kitchen: V995
 
@@ -122,7 +122,7 @@ Every VATTI hood can run **ducted or recycled**: without a duct it uses a honeyc
 | [V959](/vatti-cooker-hood-v959/) | 2,825 | 1,100 | 51 | Heavy frying, oil capture |
 | [V997](/vatti-range-hood-v997/) | 2,800 | 1,200 | 48 | Intensive cooking |
 | [V937](/triple-intake-series-t-type-cooker-hood-v937/) | 2,500 | 1,050 | 50 | Wide hob |
-| [V993](/athena-series-lifting-type-range-hood-v993/) | 2,500 | 850 | 50 | Landed house, everyday cooking |
+| [V993](/athena-series-lifting-type-range-hood-v993/) | 2,500 | 850 | 50 | Landed house, everyday cooking, hand sensor |
 | [V999](/athena-series-lifting-type-range-hood-v999/) | 2,500 | 1,000 | 50 | Everyday cooking, hand sensor |
 | [V917](/vatti-cooker-hood-v917-carbon-grey/) | 2,250 | 900 | 48 | Balanced power, slim body |
 | [V995](/slim-series-type-range-hood-v995/) | 2,050 | 450 | 52 | Small kitchen |

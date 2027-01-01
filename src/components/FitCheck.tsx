@@ -57,7 +57,7 @@ export function FitCheck({ model, metrics }: { model: string; metrics: FitMetric
       : opening >= metrics.width
         ? {
             tone: "tight" as const,
-            text: `Tight. The ${model} is ${mm(metrics.width)} wide, so it goes in, but it is ${mm(metrics.opening - opening)} short of the ${mm(metrics.opening)} the installer wants to work in.`,
+            text: `Too tight. The ${model} is ${mm(metrics.width)} wide and needs ${mm(metrics.opening)} of clear opening. Yours is ${mm(metrics.opening - opening)} short.`,
           }
         : {
             tone: "no" as const,

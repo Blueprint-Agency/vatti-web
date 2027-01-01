@@ -72,7 +72,7 @@ DELETE FROM product_dimension WHERE product_id = 9;
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm) VALUES
   (9,  1, 'product', 'Width', '896 mm', NULL, 'width', 896, 896),
   (9,  2, 'product', 'Height', '976 mm', 'body and chimney', NULL, NULL, NULL),
-  (9,  3, 'product', 'Depth', '215 mm', 'including the mats; 330 mm with the chimney cover fitted', NULL, NULL, NULL),
+  (9,  3, 'product', 'Depth', '215 mm', 'including the mats; 330 mm with the front panel open, 315 mm at the chimney', NULL, NULL, NULL),
   (9,  4, 'product', 'Chimney', '400 mm wide', '315 mm deep', NULL, NULL, NULL),
   (9,  5, 'product', 'Body height', '421 mm', NULL, NULL, NULL, NULL),
   (9,  6, 'product', 'Chimney cover', '340 mm', 'optional, fitted over the chimney', NULL, NULL, NULL),

@@ -81,7 +81,7 @@ SELECT id, 0, 'product', 'Width', '896 mm', NULL, 'width', 896, 896 FROM product
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 1, 'product', 'Height', '902 to 942 mm', 'body and chimney; the catalogue drawing marks both figures on the overall height', NULL, NULL, NULL FROM product WHERE slug = 'vatti-cooker-hood-v959';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 2, 'product', 'Depth', '313 mm', 'including the mat', NULL, NULL, NULL FROM product WHERE slug = 'vatti-cooker-hood-v959';
+SELECT id, 2, 'product', 'Depth', '324 mm', 'at the chimney, including the mat; 313 mm at the front panel when open', NULL, NULL, NULL FROM product WHERE slug = 'vatti-cooker-hood-v959';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 3, 'product', 'Body height', '362 mm', NULL, NULL, NULL, NULL FROM product WHERE slug = 'vatti-cooker-hood-v959';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)

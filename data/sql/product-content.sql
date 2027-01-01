@@ -54,7 +54,7 @@ SELECT id, 12, 'installation', 'Hood outlet', '200 mm diameter', NULL FROM produ
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 13, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 14, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
+SELECT id, 14, 'installation', 'Telescopic pipe above the false ceiling', '120 mm minimum', 'from the ceiling up to the centre of the pipe' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 
 -- FAQ. Seven questions, and the first four are the ones Search Console shows
 -- nobody currently asks this page because it could not answer them: size,
@@ -71,7 +71,7 @@ SELECT id, 2, 'How high should the V993 be installed above the hob?',
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V993 need?',
-  'A 7 inch run. The hood outlet is 200 mm across and the supplied hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 200 mm across. The manual puts it 200 to 300 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side, and the telescopic pipe wants at least 120 mm of clearance to the ceiling.'
+  'A 7 inch run. The hood outlet is 200 mm across and the supplied hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 200 mm across. The manual puts it 200 to 300 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side. Above a false ceiling, the centre of the telescopic pipe needs to run at least 120 mm above it.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v993';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Is 2,500 m³/h enough for wok cooking in a condominium?',
@@ -136,9 +136,9 @@ SELECT id, 7, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 8, 'installation', 'Ducting hole', '200 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 9, 'installation', 'Ventilation hose', '190 mm', NULL FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
+SELECT id, 9, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 10, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
+SELECT id, 10, 'installation', 'Telescopic pipe above the false ceiling', '120 mm minimum', 'from the ceiling up to the centre of the pipe' FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 11, 'installation', 'Burner centre from the wall', '280 mm maximum', 'past that and the panel stops catching the pan' FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 
@@ -156,7 +156,7 @@ SELECT id, 2, 'How high should the V929 be installed above the hob?',
   FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V929 need?',
-  'A 7 inch run with a 190 mm hose. The wall hole needs to be at least 190 mm across. The manual puts it 200 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side, and the telescopic pipe needs at least 120 mm of clearance to the ceiling. Keep the centre of the nearest burner within 280 mm of the wall.'
+  'A 7 inch run. The hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side. Above a false ceiling, the centre of the telescopic pipe needs to run at least 120 mm above it. Keep the centre of the nearest burner within 280 mm of the wall.'
   FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Is the V929 strong enough for a high-floor condominium?',
@@ -205,19 +205,17 @@ SELECT id, 6, 'installation', 'Clearance above the hob', '650 mm minimum', 'from
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 7, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum', 'over an 850 mm counter, plus however far the pans stand above it' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 8, 'installation', 'Cabinet opening', '910 mm', '580 mm high, with a removable shelf above the hood', 'opening', 910, 910 FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
+SELECT id, 8, 'installation', 'Cabinet opening', '910 mm', 'with a removable shelf above the hood', 'opening', 910, 910 FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 9, 'installation', 'Ducting hole', '500 to 600 mm above the hood''s air outlet', 'at least 200 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 10, 'installation', 'Hood outlet', '200 mm diameter', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 11, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
-INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 12, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V999?',
-  '895 mm wide and 400 mm deep counting the rubber mats behind it. The body is 305 mm tall and the whole thing stands 734 mm with the chimney closed; the chimney cover is 420 mm wide and draws out between 450 and 790 mm. Built into a cabinet it needs a 910 mm opening, 580 mm high, with a removable shelf above.'
+  '895 mm wide and 400 mm deep counting the rubber mats behind it. The body is 305 mm tall and the whole thing stands 734 mm with the chimney closed; the chimney cover is 420 mm wide and draws out between 450 and 790 mm. Built into a cabinet it needs a 910 mm opening with a removable shelf above.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V999 be installed above the hob?',
@@ -225,7 +223,7 @@ SELECT id, 2, 'How high should the V999 be installed above the hob?',
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V999 need?',
-  'A 7 inch run. The outlet is 200 mm across and the supplied hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 200 mm across. The manual puts it 500 to 600 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side, and the telescopic pipe wants at least 120 mm of clearance to the ceiling.'
+  'A 7 inch run. The outlet is 200 mm across and the supplied hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 200 mm across. The manual puts it 500 to 600 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'What is a side hood, and is it better than a T-shape?',
@@ -289,7 +287,7 @@ SELECT id, 11, 'installation', 'Hood outlet', '235 mm diameter', NULL FROM produ
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 12, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 13, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
+SELECT id, 13, 'installation', 'Telescopic pipe above the false ceiling', '120 mm minimum', 'from the ceiling up to the centre of the pipe' FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 14, 'installation', 'Burner centre from the wall', '280 mm maximum', NULL FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 
@@ -303,7 +301,7 @@ SELECT id, 2, 'How high should the V998 be installed above the hob?',
   FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V998 need?',
-  'A 7 inch run. The outlet is 235 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side, with at least 120 mm of clearance from the telescopic pipe to the ceiling. Keep the centre of the nearest burner within 280 mm of the wall.'
+  'A 7 inch run. The outlet is 235 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side. Above a false ceiling, the centre of the telescopic pipe needs to run at least 120 mm above it. Keep the centre of the nearest burner within 280 mm of the wall.'
   FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'Does a slim hood actually pull as hard as a full one?',
@@ -339,7 +337,7 @@ SELECT id, 1, 'product', 'Width', '896 mm', NULL, 'width', 896, 896 FROM product
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 2, 'product', 'Depth', '500 mm', '512 mm with the back feet' FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 3, 'product', 'Height', '908 mm', 'chimney closed' FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
+SELECT id, 3, 'product', 'Height', '908 mm', 'with the second chimney section; 620 mm with the first only' FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Chimney', '400 mm wide', 'second chimney section, 396 mm' FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -360,11 +358,11 @@ SELECT id, 11, 'installation', 'Hood outlet', '190 mm diameter', NULL FROM produ
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 12, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 13, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
+SELECT id, 13, 'installation', 'Telescopic pipe above the false ceiling', '120 mm minimum', 'from the ceiling up to the centre of the pipe' FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V937?',
-  '896 mm wide, 500 mm deep, or 512 mm counting the back feet, and 908 mm tall with the chimney closed. The chimney is 400 mm wide and adjusts through 320 mm. Built into a cabinet it needs a 910 mm opening.'
+  '896 mm wide, 500 mm deep, or 512 mm counting the back feet, and 620 mm tall, or 908 mm with the second chimney section. The chimney is 400 mm wide. Built into a cabinet it needs a 910 mm opening.'
   FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V937 be installed above the hob?',
@@ -372,7 +370,7 @@ SELECT id, 2, 'How high should the V937 be installed above the hob?',
   FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V937 need?',
-  'A 7 inch run. The outlet is 190 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 to 300 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side, with at least 120 mm from the telescopic pipe to the ceiling.'
+  'A 7 inch run. The outlet is 190 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 to 300 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side. Above a false ceiling, the centre of the telescopic pipe needs to run at least 120 mm above it.'
   FROM product WHERE slug = 'triple-intake-series-t-type-cooker-hood-v937';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'What does the triple intake actually do?',
@@ -476,11 +474,11 @@ SELECT id, 8, 'How much is the V938 and where can I buy it?',
 -- noise figure from the specification slide (Slide13).
 
 UPDATE product SET intro_md =
-  'A slim hood for a cabinet run: 270 to 330mm deep, with a closed underside that holds a low-pressure pocket under the whole canopy. 3,050 m³/h of turbo suction, 450 Pa rated and 1,300 Pa at peak, at 50 dB. It watches the resistance of the shared duct while you cook and adjusts to it, and the oil screen splits in two for the dishwasher.'
+  'A slim hood for a cabinet run: 330mm deep with its front panel open, with a closed underside that holds a low-pressure pocket under the whole canopy. 3,050 m³/h of turbo suction, 450 Pa rated and 1,300 Pa at peak, at 50 dB. It watches the resistance of the shared duct while you cook and adjusts to it, and the oil screen splits in two for the dishwasher.'
   WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 1, 'product', 'Depth', '270 to 330 mm', 'depending on how it is fitted' FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
+SELECT id, 1, 'product', 'Depth', '330 mm', 'with the front panel open' FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 3, 'product', 'Static pressure', '450 Pa rated', '1,300 Pa maximum' FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 
@@ -493,7 +491,7 @@ SELECT id, 6, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s a
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'How deep is the VATTI V919?',
-  '270 to 330 mm, depending on whether it is hung open, set into a cabinet or fully built in.'
+  '330 mm with the front panel open, 315 mm at the chimney and 215 mm at the body, including the mats. Plan the cabinet for at least 330 mm.'
   FROM product WHERE slug = 'vatti-magic-series-cooker-hood-v919';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V919 be installed above the hob?',
@@ -554,7 +552,7 @@ SELECT id, 11, 'installation', 'Hood outlet', '210 mm diameter', NULL FROM produ
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 12, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'vatti-range-hood-v997';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 13, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'vatti-range-hood-v997';
+SELECT id, 13, 'installation', 'Telescopic pipe above the false ceiling', '120 mm minimum', 'from the ceiling up to the centre of the pipe' FROM product WHERE slug = 'vatti-range-hood-v997';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 14, 'installation', 'Burner centre from the wall', '280 mm maximum', NULL FROM product WHERE slug = 'vatti-range-hood-v997';
 
@@ -568,7 +566,7 @@ SELECT id, 2, 'How high should the V997 be installed above the hob?',
   FROM product WHERE slug = 'vatti-range-hood-v997';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V997 need?',
-  'A 7 inch run. The outlet is 210 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side, with at least 120 mm from the telescopic pipe to the ceiling. Keep the centre of the nearest burner within 280 mm of the wall.'
+  'A 7 inch run. The outlet is 210 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side. Above a false ceiling, the centre of the telescopic pipe needs to run at least 120 mm above it. Keep the centre of the nearest burner within 280 mm of the wall.'
   FROM product WHERE slug = 'vatti-range-hood-v997';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'What does the four-chamber system actually change?',
@@ -613,7 +611,7 @@ SELECT id, 5, 'installation', 'Clearance above the hob', '650 mm minimum', 'from
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 6, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum', 'over an 850 mm counter, plus however far the pans stand above it' FROM product WHERE slug = 'slim-series-type-range-hood-v995';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 7, 'installation', 'Cabinet opening', '898 mm', 'with a removable shelf on top of the hood', 'opening', 898, 898 FROM product WHERE slug = 'slim-series-type-range-hood-v995';
+SELECT id, 7, 'installation', 'Cabinet opening', '908 mm minimum', 'at least 5 mm clear each side, with a removable shelf on top of the hood', 'opening', 908, 908 FROM product WHERE slug = 'slim-series-type-range-hood-v995';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 8, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE slug = 'slim-series-type-range-hood-v995';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -623,7 +621,7 @@ SELECT id, 10, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outsid
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V995?',
-  '898 mm wide, 315 mm deep and 911 mm tall with the chimney. The front is only 136 mm deep. Built into a cabinet it needs an 898 mm opening with a removable shelf above the hood.'
+  '898 mm wide, 315 mm deep and 911 mm tall with the chimney. The front is only 136 mm deep. Built into a cabinet it needs an opening of at least 908 mm with a removable shelf above the hood.'
   FROM product WHERE slug = 'slim-series-type-range-hood-v995';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V995 be installed above the hob?',
@@ -653,7 +651,7 @@ SELECT id, 7, 'How much is the V995 and where can I buy it?',
 -- artemis-series-t-type-range-hood-v931 -------------------------------------
 
 UPDATE product SET intro_md =
-  'The entry T-type: a 940mm canopy over a 896mm body, hung 650 to 700mm above the hob with room to stand under it. 1,860 m³/h against 420 Pa at 54 dB, with a hot-pressure steam wash, a nano-coated chamber and a water-proof motor. Ducted or recycled, whichever the kitchen allows.'
+  'The entry T-type: 896mm wide and 620mm tall, or 940mm with the second chimney section, hung 650 to 700mm above the hob with room to stand under it. 1,860 m³/h against 420 Pa at 54 dB, with a hot-pressure steam wash, a nano-coated chamber and a water-proof motor. Ducted or recycled, whichever the kitchen allows.'
   WHERE slug = 'artemis-series-t-type-range-hood-v931';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -661,7 +659,7 @@ SELECT id, 1, 'product', 'Width', '896 mm', NULL, 'width', 896, 896 FROM product
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 2, 'product', 'Depth', '500 mm', '513 mm including the mats' FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 3, 'product', 'Height', '940 mm', 'canopy extended; 620 mm canopy over an 85 mm body' FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
+SELECT id, 3, 'product', 'Height', '940 mm', 'with the second chimney section; 620 mm with the first only' FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Chimney', '400 mm wide', '324 mm deep including the mats, adjustable through 320 mm' FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -677,11 +675,11 @@ SELECT id, 9, 'installation', 'Hood outlet', '200 mm diameter', NULL FROM produc
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 10, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 11, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
+SELECT id, 11, 'installation', 'Telescopic pipe above the false ceiling', '120 mm minimum', 'from the ceiling up to the centre of the pipe' FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V931?',
-  '896 mm wide and 500 mm deep, or 513 mm counting the mats behind it. The canopy stands 620 mm over an 85 mm body and extends to 940 mm. Built into a cabinet it needs a 910 mm opening with a removable shelf above.'
+  '896 mm wide and 500 mm deep, or 513 mm counting the mats behind it. It stands 620 mm tall, or 940 mm with the second chimney section. Built into a cabinet it needs a 910 mm opening with a removable shelf above.'
   FROM product WHERE slug = 'artemis-series-t-type-range-hood-v931';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V931 be installed above the hob?',
@@ -711,7 +709,7 @@ SELECT id, 7, 'How much is the V931 and where can I buy it?',
 -- athena-series-lifting-type-range-hood-v991 --------------------------------
 
 UPDATE product SET intro_md =
-  'A slant hood in piano black with a champagne line along its edge, hung 400 to 500mm over the hob. 2,050 m³/h against 460 Pa at 54 dB, through a patented V-shaped housing, with a baffle plate that closes behind the smoke so the centre tunnel does not leak it back. Five hand gestures run it without touching the glass. 895mm wide.'
+  'A slant hood in piano black with a champagne line along its edge, hung at least 650mm over the hob. 2,050 m³/h against 460 Pa at 54 dB, through a patented V-shaped housing, with a baffle plate that closes behind the smoke so the centre tunnel does not leak it back. Five hand gestures run it without touching the glass. 895mm wide.'
   WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -723,19 +721,17 @@ SELECT id, 3, 'product', 'Height', '622 mm', 'body only, without the chimney cov
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 4, 'product', 'Chimney cover', '420 mm wide', '310 mm deep, adjustable 450 to 790 mm' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 5, 'installation', 'Clearance above the hob', '400 to 500 mm', NULL, 'clearance', 400, 500 FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
+SELECT id, 5, 'installation', 'Clearance above the hob', '650 mm minimum', 'from the surface the pans stand on to the lowest part of the hood', 'clearance', 650, NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 6, 'installation', 'Bottom of hood from the floor', '1,250 to 1,350 mm', 'over an 850 mm cabinet' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
+SELECT id, 6, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum', 'over an 850 mm counter, plus however far the pans stand above it' FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
 SELECT id, 7, 'installation', 'Cabinet opening', '910 mm', 'with a removable shelf on top of the hood', 'opening', 910, 910 FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 8, 'installation', 'Ducting hole from the floor', '2,220 to 2,320 mm', '7 inch, back to back or side way', 'duct_above_counter', 1370, 1470 FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
+SELECT id, 8, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 9, 'installation', 'Hood outlet', '190 mm diameter', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 10, 'installation', 'Ventilation hose', '180 mm inside, 185 mm outside', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
-INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 11, 'installation', 'Telescopic pipe to the ceiling', '120 mm minimum', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
+SELECT id, 10, 'installation', 'Ventilation hose', '170 mm inside, 175 mm outside', NULL FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V991?',
@@ -743,11 +739,11 @@ SELECT id, 1, 'What size is the VATTI V991?',
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V991 be installed above the hob?',
-  '400 to 500 mm from the hob surface to the bottom of the hood, or 1,250 to 1,350 mm off the floor over a standard 850 mm cabinet.'
+  'At least 650 mm, measured from the surface the pans stand on to the lowest part of the hood. Over an 850 mm counter that is at least 1,500 mm off the floor, plus however far the pans stand above the counter. The manual gives a 650 mm minimum (page 3) and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill. VATTI''s dimension drawing and the installation drawing in the manual both show a lower height. Do not use either.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V991 need?',
-  'A 7 inch run, hole 2,220 to 2,320 mm off the floor, outlet 190 mm across, hose 180 mm inside and 185 mm outside, with at least 120 mm from the telescopic pipe to the ceiling.'
+  'A 7 inch run, outlet 190 mm across. The wall hole needs to be at least 190 mm across. The manual puts it 200 to 300 mm above the hood''s air outlet, so mark it once the hood height is settled.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v991';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'How do the hand gestures work?',
@@ -770,7 +766,7 @@ SELECT id, 7, 'What warranty does the V991 carry, and where can I buy it?',
 -- Figures from VATTI-Cooker-Hood-v996-Dimension.pdf.
 
 UPDATE product SET intro_md =
-  'A slim body with two inlets: one on the top that collects smoke as it rises, one on the side that takes it lower down. 1,950 m³/h against 500 Pa at 54 dB, 345mm deep so it fits a cabinet run, and cleaned by heat rather than water, seventeen minutes at a press. 896mm wide, hung 300 to 380mm over the hob.'
+  'A slim body with two inlets: one on the top that collects smoke as it rises, one on the side that takes it lower down. 1,950 m³/h against 500 Pa at 54 dB, 345mm deep so it fits a cabinet run, and cleaned by heat rather than water, seventeen minutes at a press. 896mm wide, hung at least 650mm over the hob.'
   WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -785,13 +781,13 @@ INSERT INTO product_dimension (product_id, position, section, label, value, note
 SELECT id, 5, 'product', 'Chimney', '400 mm wide', '297 mm deep' FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 6, 'installation', 'Clearance above the hob', '300 to 380 mm', NULL, 'clearance', 300, 380 FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
+SELECT id, 6, 'installation', 'Clearance above the hob', '650 mm minimum', 'from the surface the pans stand on to the lowest part of the hood', 'clearance', 650, NULL FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 7, 'installation', 'Bottom of hood from the floor', '1,150 to 1,230 mm', 'over an 850 mm cabinet' FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
+SELECT id, 7, 'installation', 'Bottom of hood from the floor', '1,500 mm minimum', 'over an 850 mm counter, plus however far the pans stand above it' FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 8, 'installation', 'Cabinet opening', '896 mm', 'with a removable shelf on top of the hood', 'opening', 896, 896 FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
+SELECT id, 8, 'installation', 'Cabinet opening', '906 mm minimum', 'at least 5 mm clear each side, with a removable shelf on top of the hood', 'opening', 906, 906 FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
-SELECT id, 9, 'installation', 'Ducting hole from the floor', '2,270 to 2,350 mm', '7 inch, back to back or side way', 'duct_above_counter', 1420, 1500 FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
+SELECT id, 9, 'installation', 'Ducting hole', '200 to 300 mm above the hood''s air outlet', 'at least 190 mm across, back to back or side way; mark it once the hood height is settled', NULL, NULL, NULL FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 10, 'installation', 'Hood outlet', '190 mm diameter', NULL FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -801,15 +797,15 @@ SELECT id, 12, 'installation', 'Burner centre from the wall', '290 mm maximum', 
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V996?',
-  '896 mm wide, 345 mm deep, or 360 mm counting the mats, and 870 mm tall with the chimney. The visible front edge is 77 mm. Built into a cabinet it needs an 896 mm opening with a removable shelf above the hood.'
+  '896 mm wide, 345 mm deep, or 360 mm counting the mats, and 870 mm tall with the chimney. The visible front edge is 77 mm. Built into a cabinet it needs an opening of at least 906 mm with a removable shelf above the hood.'
   FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V996 be installed above the hob?',
-  '300 to 380 mm from the hob surface to the bottom of the hood, or 1,150 to 1,230 mm off the floor over a standard 850 mm cabinet. Keep the centre of the nearest burner within 290 mm of the wall.'
+  'At least 650 mm, measured from the surface the pans stand on to the lowest part of the hood. Over an 850 mm counter that is at least 1,500 mm off the floor, plus however far the pans stand above the counter. The manual gives a 650 mm minimum (page 2) and says to follow the hob''s own height requirement if it is larger. Confirm the height with your dealer before you drill. VATTI''s dimension drawing and the installation drawing in the manual both show a lower height. Do not use either. Keep the centre of the nearest burner within 290 mm of the wall.'
   FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What ducting does the V996 need?',
-  'A 7 inch run. The outlet is 190 mm across and the hose is 180 mm inside, 185 mm outside; the hole sits 2,270 to 2,350 mm off the floor, back to back or to the side.'
+  'A 7 inch run. The outlet is 190 mm across and the hose is 180 mm inside, 185 mm outside. The wall hole needs to be at least 190 mm across. The manual puts it 200 to 300 mm above the hood''s air outlet, so mark it once the hood height is settled. It can go back to back or to the side.'
   FROM product WHERE slug = 'vatti-slim-series-type-range-hood-v996';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'What is a heat auto clean, and is it better than a water wash?',
