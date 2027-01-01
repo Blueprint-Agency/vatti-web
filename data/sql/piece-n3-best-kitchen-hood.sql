@@ -98,7 +98,7 @@ Smoke from the outer burners escapes a hood that only pulls from the middle. The
 [![VATTI V993 cooker hood](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![VATTI V999 cooker hood](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-With a short, direct duct, pressure matters less and capture at the pan matters more. On the Athena lifting-type hoods the intake drops toward the hob, about 350 mm above the pot against roughly 580 mm for a T-type hood. The [V993](/athena-series-lifting-type-range-hood-v993/) and [V999](/athena-series-lifting-type-range-hood-v999/) both move 2,500 m³/h; the V999 adds a hand sensor.
+With a short, direct duct, pressure matters less and capture at the pan matters more. On the lifting-type V993 the intake drops toward the hob, about 350 mm above the pot against roughly 580 mm for a T-type hood. The V999 is a side-suction hood, so its intake stays in place. The [V993](/athena-series-lifting-type-range-hood-v993/) and [V999](/athena-series-lifting-type-range-hood-v999/) both move 2,500 m³/h; the V999 adds a hand sensor.
 
 ### For a small kitchen: V995
 

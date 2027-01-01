@@ -80,7 +80,7 @@ VALUES (114, 'best-kitchen-hood-malaysia', 'buying-guide/best-kitchen-hood-malay
 [![VATTI V993 抽油烟机](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![VATTI V999 抽油烟机](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-烟管短而直，静压就没那么重要，在锅边把油烟吸走才是关键。Athena 升降式抽油烟机的吸烟腔会降向煤气炉，离锅具约 350 mm，T 型机约为 580 mm。[V993](/athena-series-lifting-type-range-hood-v993/) 和 [V999](/athena-series-lifting-type-range-hood-v999/) 的风量都是 2,500 m³/h；V999 多了手势感应。
+烟管短而直，静压就没那么重要，在锅边把油烟吸走才是关键。升降式的 V993，吸烟腔会降向煤气炉，离锅具约 350 mm，T 型机约为 580 mm。V999 是侧吸式，吸烟口位置不变。[V993](/athena-series-lifting-type-range-hood-v993/) 和 [V999](/athena-series-lifting-type-range-hood-v999/) 的风量都是 2,500 m³/h；V999 多了手势感应。
 
 ### 小厨房：V995
 

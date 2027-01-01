@@ -81,7 +81,7 @@ Asap dari tungku di hujung terlepas daripada hood yang hanya menyedut di tengah.
 [![Hood dapur VATTI V993](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v993-front.webp)](/athena-series-lifting-type-range-hood-v993/)
 [![Hood dapur VATTI V999](https://cdn.vattimalaysia.com/2026/08/athena-series-lifting-type-range-hood-v999-front.webp)](/athena-series-lifting-type-range-hood-v999/)
 
-Dengan saluran yang pendek dan terus, tekanan kurang penting dan penyedutan dekat kuali lebih penting. Pada hood jenis angkat siri Athena, bukaan sedutan turun ke arah dapur gas, kira-kira 350 mm di atas periuk berbanding lebih kurang 580 mm untuk hood jenis T. [V993](/athena-series-lifting-type-range-hood-v993/) dan [V999](/athena-series-lifting-type-range-hood-v999/) sama-sama menyedut 2,500 m³/h; V999 menambah sensor tangan.
+Dengan saluran yang pendek dan terus, tekanan kurang penting dan penyedutan dekat kuali lebih penting. Pada V993, hood jenis angkat, bukaan sedutan turun ke arah dapur gas, kira-kira 350 mm di atas periuk berbanding lebih kurang 580 mm untuk hood jenis T. V999 pula ialah hood sedutan sisi, jadi bukaan sedutannya kekal di tempatnya. [V993](/athena-series-lifting-type-range-hood-v993/) dan [V999](/athena-series-lifting-type-range-hood-v999/) sama-sama menyedut 2,500 m³/h; V999 menambah sensor tangan.
 
 ### Untuk dapur kecil: V995
 
