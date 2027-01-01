@@ -106,7 +106,7 @@ Dapur gas baharu perlu muat pada lubang yang ditinggalkan dapur lama pada kabine
 
 Dapur gas yang kuat menghasilkan lebih banyak asap, jadi hood di atasnya sama penting dengan tungkunya. C836G boleh disambungkan dengan hood dapur VATTI terpilih, termasuk V929, jadi menyalakan dapur akan menghidupkan hood dengan sendirinya. Panduan kami tentang [hood dapur terbaik](/ms/panduan-membeli/hood-dapur-terbaik/) memilih satu untuk setiap jenis dapur.
 
-Jika anda masih memilih antara gas dan elektrik, perbandingan kami tentang [dapur induksi dan dapur gas](/buying-guide/induction-cooker-vs-gas-stove/) menerangkan kelebihan masing-masing. VATTI juga mengeluarkan dapur seramik dan induksi, di [halaman dapur gas VATTI](/ms/dapur-gas/).
+Jika anda masih memilih antara gas dan elektrik, perbandingan kami tentang [dapur induksi dan dapur gas](/buying-guide/induction-cooker-vs-gas-stove/) menerangkan kelebihan masing-masing. Jika anda sudah memilih elektrik, baca [beza dapur elektrik dan induction](/ms/panduan-membeli/beza-dapur-elektrik-dan-induction/). VATTI juga mengeluarkan dapur seramik dan induksi, di [halaman dapur gas VATTI](/ms/dapur-gas/).
 
 ## Apa yang disertakan dengan setiap dapur VATTI
 

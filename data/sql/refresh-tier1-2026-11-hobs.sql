@@ -225,7 +225,7 @@ Both stay hot after switching off and both should show a residual heat warning u
 
 ## Energy efficiency
 
-An infrared element loses a little less heat than a coil, so slightly more of its energy reaches the pan. Both lose more to the glass and the air than induction, which heats the pan directly. Our full comparison of [induction versus ceramic](/buying-guide/which-is-better-induction-or-ceramic-cooker/) covers that side.
+An infrared element loses a little less heat than a coil, so slightly more of its energy reaches the pan. Both lose more to the glass and the air than induction, which heats the pan directly. Our full comparison of [induction versus ceramic](/buying-guide/which-is-better-induction-or-ceramic-cooker/) covers that side. For every kind of electric hob in one place, see [induction vs electric cooker](/buying-guide/difference-between-induction-and-electric-cooker/).
 
 ## Which should you buy?
 
@@ -404,7 +404,7 @@ UPDATE article SET
 
 An **induction hob** has a copper coil under the glass. Switch it on and the coil produces a magnetic field. Put a pan with a magnetic base on top and the field induces a current in the base of the pan, and that current heats the metal. The glass itself is not heated; it only picks up warmth from the pan sitting on it.
 
-A **ceramic hob** has a radiant coil, a ribbon element that glows red under the glass. The coil heats the glass, and the glass heats the pan. It works like a traditional electric plate hidden under a smooth surface.
+A **ceramic hob** has a radiant coil, a ribbon element that glows red under the glass. The coil heats the glass, and the glass heats the pan. It works like a traditional electric plate hidden under a smooth surface. Our guide to [induction and electric cookers](/buying-guide/difference-between-induction-and-electric-cooker/) covers the solid plate kind too.
 
 ## Induction vs ceramic at a glance
 

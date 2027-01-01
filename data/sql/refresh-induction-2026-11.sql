@@ -109,7 +109,7 @@ It has no open flame, and the glass is heated only by the pan, so it is less lik
 It stops working. A gas stove keeps going, which is one reason many homes keep a gas burner as well.
 
 **Induction or ceramic?**
-Both have a flat glass top. Induction heats the pan directly and only works with iron or steel pans; ceramic heats the glass, so a flat, smooth pan works even if it is not magnetic. VATTI''s manuals for its ER3601T and ER5902T ceramic hobs rule out cast iron and rough bases. Our guide to [induction or ceramic cookers](/buying-guide/which-is-better-induction-or-ceramic-cooker/) compares them in full, and [common induction cooker problems](/buying-guide/induction-cooker-problems/) covers what to expect.
+Both have a flat glass top. Induction heats the pan directly and only works with iron or steel pans; ceramic heats the glass, so a flat, smooth pan works even if it is not magnetic. VATTI''s manuals for its ER3601T and ER5902T ceramic hobs rule out cast iron and rough bases. Our guide to [induction or ceramic cookers](/buying-guide/which-is-better-induction-or-ceramic-cooker/) compares them in full, and [common induction cooker problems](/buying-guide/induction-cooker-problems/) covers what to expect. For solid plate and hybrid hobs as well, read [induction vs electric cooker](/buying-guide/difference-between-induction-and-electric-cooker/).
 
 ## Final thoughts
 

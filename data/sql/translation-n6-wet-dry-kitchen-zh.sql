@@ -72,7 +72,7 @@ VALUES (123, 'wet-kitchen-vs-dry-kitchen', 'buying-guide/wet-kitchen-vs-dry-kitc
 [![VATTI 华帝 C720S 煤气炉](https://cdn.vattimalaysia.com/2026/08/professional-series-c720s-front.webp)](/professional-series-c720s/)
 [![VATTI 华帝 C836G 煤气炉](https://cdn.vattimalaysia.com/2026/08/vatti-flexi-hob-c836g-front.webp)](/vatti-flexi-hob-c836g/)
 
-**干厨房**很多家庭希望完全没有明火。[ER3601T](/ceramic-cooker-hob-er3601t/) 是三区电陶炉，有童锁和余热提示，平面玻璃一抹就干净。[VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) 一边是电磁炉区，加强火力可达 2,300 W，另一边是最高 2,200 W 的电陶炉区。如果干厨房还是想要煤气，[C835G](/vatti-ai-hob-c835g/) 有定时功能和八段火力，适合较温和的烹饪。更多请看我们的[马来西亚煤气炉推荐](/zh/buying-guide/best-gas-hob-malaysia/)，以及[电磁炉与煤气炉的比较](/buying-guide/induction-cooker-vs-gas-stove/)。
+**干厨房**很多家庭希望完全没有明火。[ER3601T](/ceramic-cooker-hob-er3601t/) 是三区电陶炉，有童锁和余热提示，平面玻璃一抹就干净。[VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) 一边是电磁炉区，加强火力可达 2,300 W，另一边是最高 2,200 W 的电陶炉区。两种怎么选，可以看[电炉和电磁炉的区别](/zh/buying-guide/difference-between-induction-and-electric-cooker/)。如果干厨房还是想要煤气，[C835G](/vatti-ai-hob-c835g/) 有定时功能和八段火力，适合较温和的烹饪。更多请看我们的[马来西亚煤气炉推荐](/zh/buying-guide/best-gas-hob-malaysia/)，以及[电磁炉与煤气炉的比较](/buying-guide/induction-cooker-vs-gas-stove/)。
 
 [![VATTI 华帝 ER3601T 电陶炉](https://cdn.vattimalaysia.com/2024/08/Top-front-View-On.webp)](/ceramic-cooker-hob-er3601t/)
 [![VATTI 华帝 VH-IC9-LA 电磁电陶双头炉](https://cdn.vattimalaysia.com/2026/08/vatti-cooker-hob-vh-ic09al-front.webp)](/vatti-cooker-hob-vh-ic9-la/)

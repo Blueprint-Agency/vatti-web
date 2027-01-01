@@ -71,7 +71,7 @@ Tungku paling kuat dapur gas VATTI dari **4.5 kW hingga 6.0 kW**, hob seramik da
 | Seramik atau induksi | Bunyi dan tapisan minyak | [V929](/vatti-aetheris-series-cooker-hood-v929/) 46.5 dB, hood VATTI paling senyap |
 | Mana-mana hob, dengan saluran panjang atau dikongsi | Tekanan statik | V960 1,700 Pa, V938 1,600 Pa |
 
-Hob elektrik tiada api, jadi kurang haba yang naik daripadanya, tetapi makanan di atasnya tetap berasap: menggoreng di atas hob induksi tetap memerlukan hood, sama seperti di atas dapur gas.
+Hob elektrik tiada api, jadi kurang haba yang naik daripadanya, tetapi makanan di atasnya tetap berasap: menggoreng di atas hob induksi tetap memerlukan hood, sama seperti di atas dapur gas. Untuk mengenal jenis hob elektrik, baca [beza dapur elektrik dan induction](/ms/panduan-membeli/beza-dapur-elektrik-dan-induction/).
 
 ## 3. Tentukan ke mana asap pergi: bersaluran atau kitar semula
 
