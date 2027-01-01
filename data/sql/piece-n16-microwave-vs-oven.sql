@@ -87,7 +87,7 @@ Metal reflects microwaves, so foil and metal dishes stay out of a microwave in m
 
 ## How an oven heats
 
-An oven heats elements in its walls, and in many ovens a fan moves the hot air round, which is what convection means. The heat reaches the food from the outside in: the surface dries, then browns and crisps, while the inside cooks through more slowly. That browning gives bread its crust, a cake its golden top and roast chicken its skin, and it is what a microwave on its own cannot do.
+An oven heats elements in its walls, and in many ovens a fan moves the hot air round, which is what convection means. The heat reaches the food from the outside in: the surface dries, then browns and crisps, while the inside cooks through more slowly. That browning gives bread its crust, a cake its golden top and roast chicken its skin, and it is what a microwave on its own cannot do. Our guide to [convection and conventional ovens](/buying-guide/convection-oven-or-regular-oven/) explains when the fan helps.
 
 The price is time. An oven needs preheating, and most of what you bake or roast takes far longer than anything you would put in a microwave. A combi oven adds steam to the same cavity, so it also steams fish, pau and kuih; our guide to [what a steam oven is](/buying-guide/what-is-a-steam-oven/) explains how.
 

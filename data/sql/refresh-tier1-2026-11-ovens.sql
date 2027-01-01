@@ -96,7 +96,7 @@ Both together. Conventional mode runs the top and bottom elements at once, which
 
 ## Fan or conventional for a cake?
 
-Conventional for anything tall or delicate. The still air lets the cake rise fully before the crust sets. Use the fan for cupcakes, thin layers and several trays at once, where even heat across the shelves matters more than a gentle rise. When you use the fan, lower the temperature by 10 to 20°C and check five minutes early.
+Conventional for anything tall or delicate. The still air lets the cake rise fully before the crust sets. Use the fan for cupcakes, thin layers and several trays at once, where even heat across the shelves matters more than a gentle rise. When you use the fan, lower the temperature by 10 to 20°C and check five minutes early. For roasts, biscuits and other bakes, see [convection oven vs conventional oven](/buying-guide/convection-oven-or-regular-oven/).
 
 ## Which rack for a cake?
 
@@ -208,7 +208,7 @@ Use it for cakes, sponges, cheesecakes, bread and pastries, and for a single roa
 
 The fan symbol, also labelled convection, shows a fan inside a circle. A heating element around the fan at the back of the oven warms the air and the fan pushes it around the cavity. Every shelf gets the same temperature, so three trays of cookies colour evenly at once.
 
-Fan mode cooks faster and browns more, so lower the temperature by 10 to 20°C from a recipe written for a conventional oven. It suits cookies, biscuits, roast vegetables and anything on more than one tray. It does not suit a delicate sponge, which sets on the outside before it has finished rising. The cookie section below gives the setting for each kind of cookie.
+Fan mode cooks faster and browns more, so lower the temperature by 10 to 20°C from a recipe written for a conventional oven. It suits cookies, biscuits, roast vegetables and anything on more than one tray. It does not suit a delicate sponge, which sets on the outside before it has finished rising. The cookie section below gives the setting for each kind of cookie. For when to use the fan on other dishes, see [convection oven vs conventional oven](/buying-guide/convection-oven-or-regular-oven/).
 
 ## Fan with bottom heat: the pizza symbol
 
@@ -377,7 +377,7 @@ Use it for sponges, butter cakes, pound cakes, brownies, loaf cakes, banana brea
 
 ## The fan symbol: when it works and when it does not
 
-The fan symbol circulates hot air, so every shelf bakes at the same temperature. That suits two or three trays of cupcakes, thin sheet cakes and cookies. It is the wrong choice for a tall sponge: the moving air sets the surface before the centre has risen, and the cake domes, cracks or sinks. If a recipe gives a conventional temperature and you use the fan, lower it by 10 to 20°C. For biscuits, our [oven symbols guide](/tips-tricks/oven-symbols-and-meanings/) has a section on cookies.
+The fan symbol circulates hot air, so every shelf bakes at the same temperature. That suits two or three trays of cupcakes, thin sheet cakes and cookies. It is the wrong choice for a tall sponge: the moving air sets the surface before the centre has risen, and the cake domes, cracks or sinks. If a recipe gives a conventional temperature and you use the fan, lower it by 10 to 20°C. For biscuits, our [oven symbols guide](/tips-tricks/oven-symbols-and-meanings/) has a section on cookies. For other dishes, see [when to use the fan](/buying-guide/convection-oven-or-regular-oven/).
 
 ## Bottom heat: cheesecakes and pale bases
 
@@ -503,7 +503,7 @@ The preheat light or beep tells you the sensor near the element has reached the 
 
 ## What makes an oven slow to preheat
 
-- **Oven type:** fan ovens reach temperature fastest because the moving air heats the whole cavity at once. Conventional electric heat is steadier but slower.
+- **Oven type:** fan ovens reach temperature fastest because the moving air heats the whole cavity at once. Conventional electric heat is steadier but slower. Our guide to [convection and conventional ovens](/buying-guide/convection-oven-or-regular-oven/) shows which foods gain from the fan.
 
 - **Size:** a larger cavity has more air to heat. Ovens with a hidden bottom element, common on models with a smooth base for easy cleaning, also take a little longer.
 

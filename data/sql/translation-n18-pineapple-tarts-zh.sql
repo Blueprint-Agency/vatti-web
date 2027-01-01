@@ -85,7 +85,7 @@ VALUES (164, 'pineapple-tart-recipe', 'recipe/pineapple-tart-recipe', 'recipe',
 七十个黄梨饼要分两盘，每盘约35个。想要颜色最漂亮，就用不开风扇的上下火一次烤一盘，烤的时候准备下一盘：每盘约20分钟，节奏很顺。
 
 - **一次一盘：**选上下火、不开风扇的烘烤功能，也就是上下两条横线的图标（见[烘烤用哪个烤箱符号](/tips-tricks/oven-symbol-for-baking/)），170°C，放中层。
-- **两盘同烤：**用带风扇的烘烤功能，150至160°C，两盘分放两层，中途上下对调并前后转向。
+- **两盘同烤：**用带风扇的烘烤功能，150至160°C，两盘分放两层，中途上下对调并前后转向。什么时候该开风扇，可以看[风炉和平炉的区别](/zh/buying-guide/convection-oven-or-regular-oven/)。
 - **预热要足。**预热15分钟。见[烤箱要预热多久](/tips-tricks/how-long-to-preheat-oven/)。
 
 [VATTI O7559 嵌入式空气炸烤箱](/vatti-built-in-air-fryer-oven-07559/)有9种烘烤功能，75公升内腔分五层，VATTI 说它能同时烤好几盘糕点。[VA05](/built-in-combi-oven-va05/) 蒸烤一体机有9种烘烤功能，顶部两根发热管、背部一根、底部一根，另有4D风扇，供同时烤两盘、开风扇时使用，而且上下发热管可以设定不同温度。[VA06](/vatti-magic-series-combi-oven-va06/) 有8种烘烤模式和双温控。VATTI 的规格表只列出烘烤功能的数量，没有逐一命名，请对照说明书上的图标。如果顶部已经金黄、底部还是偏白，在 VA05 上把下管设得比上管稍高，这是我们的建议，并非 VATTI 的设定。

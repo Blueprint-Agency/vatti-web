@@ -56,7 +56,7 @@ Logam memantulkan gelombang mikro, jadi kerajang aluminium dan pinggan logam tid
 
 ## Cara oven memanaskan makanan
 
-Oven memanaskan elemen di dindingnya, dan dalam banyak oven, kipas mengedarkan udara panas, itulah maksud konveksi. Haba sampai ke makanan dari luar ke dalam: permukaannya kering, kemudian menjadi perang dan rangup, sementara bahagian dalam masak dengan lebih perlahan. Warna perang itulah yang memberi roti keraknya, kek bahagian atasnya yang keemasan dan ayam panggang kulitnya, dan itulah yang tidak dapat dilakukan microwave sendirian.
+Oven memanaskan elemen di dindingnya, dan dalam banyak oven, kipas mengedarkan udara panas, itulah maksud konveksi. Haba sampai ke makanan dari luar ke dalam: permukaannya kering, kemudian menjadi perang dan rangup, sementara bahagian dalam masak dengan lebih perlahan. Warna perang itulah yang memberi roti keraknya, kek bahagian atasnya yang keemasan dan ayam panggang kulitnya, dan itulah yang tidak dapat dilakukan microwave sendirian. Panduan [beza convection oven dan oven biasa](/ms/panduan-membeli/beza-convection-oven-dan-oven-biasa/) menerangkan bila kipas membantu.
 
 Harganya ialah masa. Oven perlu dipanaskan dahulu, dan kebanyakan yang anda bakar atau panggang mengambil masa jauh lebih lama daripada apa sahaja yang anda masukkan ke dalam microwave. Oven kombi menambah wap dalam ruang yang sama, jadi ia juga mengukus ikan, pau dan kuih; panduan kami tentang [apa itu ketuhar stim](/ms/panduan-membeli/apa-itu-ketuhar-stim/) menerangkan caranya.
 

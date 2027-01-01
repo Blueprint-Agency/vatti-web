@@ -52,7 +52,7 @@ Anda boleh mendapat hasil yang hampir sama dengan air fryer dalam convection ove
 3. Tinggalkan ruang antara setiap keping.
 4. Sapu sedikit minyak dan balikkan sekali.
 
-Untuk kesan kipas pada bakaran secara umum, baca [convection oven atau oven biasa](/buying-guide/convection-oven-or-regular-oven/) (dalam bahasa Inggeris).
+Untuk kesan kipas pada bakaran secara umum, baca [convection oven atau oven biasa](/ms/panduan-membeli/beza-convection-oven-dan-oven-biasa/).
 
 ## Air fryer atau oven: masa memasak dan tenaga
 

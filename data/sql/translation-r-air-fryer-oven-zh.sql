@@ -52,7 +52,7 @@ VALUES (186, 'air-fryer-vs-convection-oven', 'buying-guide/air-fryer-vs-convecti
 3. 每一块之间留空隙。
 4. 薄薄刷一点油，中途翻一次面。
 
-想知道风扇对烘焙和烤肉有什么影响，可以看[风炉和平炉的比较](/buying-guide/convection-oven-or-regular-oven/)（英文）。
+想知道风扇对烘焙和烤肉有什么影响，可以看[风炉和平炉的比较](/zh/buying-guide/convection-oven-or-regular-oven/)。
 
 ## 空气炸锅还是烤箱：时间和用电
 

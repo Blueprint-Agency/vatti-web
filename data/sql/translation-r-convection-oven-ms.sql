@@ -154,7 +154,7 @@ Ketiga-tiga oven terbina dalam yang dijual sekarang boleh membakar dengan kipas 
 [![Oven kombi VATTI VA05](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![Oven kombi VATTI VA06](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 
-O7559 sesuai untuk rumah yang lebih banyak membakar dan memanggang. VA05 dan VA06 menambah stim untuk ikan, pau dan kuih. Jika anda sebenarnya memilih antara convection oven dan air fryer, baca [perbandingan air fryer dan convection oven](/buying-guide/air-fryer-vs-convection-oven/) (dalam bahasa Inggeris).
+O7559 sesuai untuk rumah yang lebih banyak membakar dan memanggang. VA05 dan VA06 menambah stim untuk ikan, pau dan kuih. Jika anda sebenarnya memilih antara convection oven dan air fryer, baca [perbandingan air fryer dan convection oven](/ms/panduan-membeli/beza-air-fryer-dan-oven/).
 
 ## Soalan lazim convection oven dan oven biasa
 

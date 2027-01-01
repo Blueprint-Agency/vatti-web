@@ -153,7 +153,7 @@ O7559 两种都有。说明书说，同时用两层时要选环绕风扇的发�
 [![VATTI VA05 蒸烤箱](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 蒸烤箱](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 
-O7559 适合以烘焙和烤肉为主的家庭。VA05 和 VA06 多了蒸的功能，可以蒸鱼、蒸包和做糕点。如果你其实在风炉烤箱和空气炸锅之间选，可以看[空气炸锅和风炉烤箱比较](/buying-guide/air-fryer-vs-convection-oven/)（英文）。
+O7559 适合以烘焙和烤肉为主的家庭。VA05 和 VA06 多了蒸的功能，可以蒸鱼、蒸包和做糕点。如果你其实在风炉烤箱和空气炸锅之间选，可以看[空气炸锅和风炉烤箱比较](/zh/buying-guide/air-fryer-vs-convection-oven/)。
 
 ## 风炉和平炉常见问题
 
