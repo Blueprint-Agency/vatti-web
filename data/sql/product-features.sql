@@ -203,7 +203,7 @@ SELECT id, 9, 'split', '79% more smoke collection area',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 10, 'split', '1.2 cm of panel',
-  'The visible edge is 12mm, divided on the golden ratio. Over an island, where the hood hangs at eye level, that edge is most of what anyone actually sees.',
+  'The visible edge is 12mm, divided on the golden ratio.',
   'https://cdn.vattimalaysia.com/2026/08/v929-slim-panel.webp',
   'The slim front edge of the V929 panel', 1080, 594
   FROM product WHERE slug = 'vatti-aetheris-series-cooker-hood-v929';
@@ -352,7 +352,7 @@ SELECT id, 2, 'split', '12.6 cm of panel',
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'split', 'Flat into any cabinet run',
-  'Because nothing protrudes, the hood follows the line of the cabinets rather than interrupting it. That is the whole argument for a hidden hood: the kitchen reads as joinery, not as appliances.',
+  'Because nothing protrudes, the hood follows the line of the cabinets rather than interrupting it. That is the whole argument for a slim hood: the kitchen reads as joinery, not as appliances.',
   'https://cdn.vattimalaysia.com/2026/08/v998-flat-install.webp',
   'The V998 installed flat in a run of pale kitchen cabinets', 1024, 609
   FROM product WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
@@ -959,8 +959,8 @@ SELECT id, 1, 'banner', NULL, NULL,
   FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 2, 'split', '225mm slim, and it opens without protruding',
-  'The body is 225mm deep and the panel opens downward rather than outward, so nothing swings into the room and the line of the cabinets is unbroken.',
+SELECT id, 2, 'split', '225mm slim, and 350mm with the panel open',
+  'The body is 225mm deep. The panel opens down and forward, which takes it to 350mm, and closes back into the line of the cabinets.',
   'https://cdn.vattimalaysia.com/2026/08/v960-slim.webp',
   'The V960 open above a hob, its depth marked 225mm', 1054, 895
   FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';

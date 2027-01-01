@@ -229,7 +229,7 @@ SELECT id, 3, 'What ducting does the V999 need?',
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'What is a side hood, and is it better than a T-shape?',
-  'The intake is on the underside of a domed canopy rather than on a flat plate hung out over the hob. The dome holds the smoke in a chamber instead of letting it roll off the edges, and nothing projects at head height. It is the better shape for a small kitchen where the cook stands close to the wall; a T-shape still suits an island where the hood is approached from both sides.'
+  'The intake is on the underside of a domed canopy rather than on a flat plate hung out over the hob. The dome holds the smoke in a chamber instead of letting it roll off the edges, and nothing projects at head height. It is the better shape for a small kitchen where the cook stands close to the wall.'
   FROM product WHERE slug = 'athena-series-lifting-type-range-hood-v999';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 5, 'Is 2,500 m³/h enough for wok cooking?',
@@ -260,7 +260,7 @@ UPDATE product_video SET
 -- outlet from the specification panel that shipped as V998-PG15.
 
 UPDATE product SET intro_md =
-  'A hidden hood: 136mm deep at the front, so it sits flush inside a wall cabinet instead of hanging out of it, and the kitchen reads as joinery. Behind that panel is the strongest pairing in the slim range, 2,850 m³/h against 1,250 Pa at 49 dB, taking smoke from above and from the side at once. A PM2.5 sensor decides when it has finished, and the wash cycle runs steam and hot water together. 898mm wide.'
+  'A slim hood: 136mm deep at the front, so it sits flush inside a wall cabinet instead of hanging out of it, and the kitchen reads as joinery. Behind that panel is the strongest pairing in the slim range, 2,850 m³/h against 1,250 Pa at 49 dB, taking smoke from above and from the side at once. A PM2.5 sensor decides when it has finished, and the wash cycle runs steam and hot water together. 898mm wide.'
   WHERE slug = 'vatti-smart-oxygen-range-hood-v998';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -835,7 +835,7 @@ SELECT id, 7, 'How much is the V996 and where can I buy it?',
 -- specification poster (V960-PG13).
 
 UPDATE product SET intro_md =
-  'The most air and the most pressure VATTI Malaysia sells, in a body 225mm deep: 3,690 m³/h against 1,700 Pa, at 48 dB, with a chamber and an exhaust for each burner. The panel opens downward so nothing swings into the room, the display wakes when you walk in, and microwave radar reads a hand well enough to tell gestures apart. 896mm wide.'
+  'The most air and the most pressure VATTI Malaysia sells, in a body 225mm deep: 3,690 m³/h against 1,700 Pa, at 48 dB, with a chamber and an exhaust for each burner. The panel opens down and forward, to 350mm deep, the display wakes when you walk in, and microwave radar reads a hand well enough to tell gestures apart. 896mm wide.'
   WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm)
@@ -858,7 +858,7 @@ SELECT id, 8, 'installation', 'Ducting hole from the floor', '2,400 mm', '7 inch
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What size is the VATTI V960?',
-  '896 mm wide, 225 mm deep and 542 mm tall, with a 400 mm chimney and a 160 mm front panel. The depth is the point: it is one of the slimmest bodies in the range, and the panel opens downward rather than outward.'
+  '896 mm wide, 225 mm deep and 542 mm tall, with a 400 mm chimney and a 160 mm front panel. The depth is the point: it is one of the slimmest bodies in the range. With the panel open it is 350 mm deep.'
   FROM product WHERE slug = 'vatti-stellar-series-cooker-hood-v960';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'How high should the V960 be installed above the hob?',
