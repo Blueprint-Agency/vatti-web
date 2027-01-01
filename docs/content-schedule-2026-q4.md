@@ -110,6 +110,7 @@ tracker name. January is not counted in the Q4 totals in the Scorecard.
 | # | Piece | EN keyword | MS keyword | ZH keyword | Status | Evidence |
 |---|---|---|---|---|---|---|
 | N20 | Induction cookware: which pots work on an induction hob | induction cookware (720, SD 22); induction pot (260); induction cookware wok (260) | periuk untuk induction cooker (competitor); kuali untuk induction cooker | 电磁炉可以用什么锅 (competitor); 电磁炉适用锅具 | Done 1 Jan | `/buying-guide/induction-cookware/`, `/ms/panduan-membeli/periuk-untuk-induction-cooker/`, `/zh/buying-guide/induction-cookware/` (`piece-n20-induction-cookware.sql`, `translation-n20-*`, `keyword-map.sql`). Supports the hob pillar and the VH-IC9-LA, whose left zone only is induction. VATTI publishes no zone diameter, minimum pan size, cookware list or manual for it, and the page says so. Three guides it links to or overlaps were corrected first, the same day (`refresh-induction-problems-2027-01.sql`, `refresh-induction-2026-11.sql`, `refresh-tier1-2026-11-hobs.sql`). 3 URLs |
+| N21 | Dishwasher detergent: which type to use, and how much | dishwasher detergent (480, SD 16); dishwasher tablet (170); dishwasher detergent liquid (50) | sabun dishwasher (competitor); detergen mesin pencuci pinggan | 洗碗机清洁剂 (competitor); 洗碗粉; 洗碗块 | Done 1 Jan | `/buying-guide/dishwasher-detergent/`, `/ms/panduan-membeli/sabun-dishwasher/`, `/zh/buying-guide/dishwasher-detergent/` (`piece-n21-dishwasher-detergent.sql`, `translation-n21-*`, `keyword-map.sql`). Supports the dishwasher pillar, the DWBB7 and the DWID3; every gram figure is from their manuals. Dishwasher salt queries stay with the salt alternatives article. The dishwasher pages it links to were corrected to the manuals the same day. 3 URLs |
 | N22 | How to clean an oven | clean oven (260, SD 28); clean oven with baking soda (260, SD 33); oven cleaner (260, SD 12, a section only) | cara bersihkan oven (competitor); cara cuci oven | 清洗烤箱的方法 (competitor); 烤箱清洁; 烤箱怎么清洗 | Done 1 Jan | `/tips-tricks/how-to-clean-an-oven/`, `/ms/tip-petua/cara-bersihkan-oven/`, `/zh/tips-tricks/how-to-clean-an-oven/` (`piece-n22-how-to-clean-an-oven.sql`, `translation-n22-how-to-clean-an-oven-{ms,zh}.sql`). Supports the oven pillar, the O7559, the VA05 and the VA06; every rule is from their manuals. The oven racks article (0 clicks, 1 impression since September 2025) 301s here in `refresh-n22-oven-racks-merge.sql`. 3 URLs |
 
 ## Improvements to existing pages
@@ -182,7 +183,7 @@ N7 was dropped on 5 November, N11 became improvement 28 on 2 December and N12 wa
 
 Improvements: 22 rows, 21 done, 0 partly done, 1 not started.
 
-January 2027, outside the quarter: N20 and N22 done 1 January, 6 URLs planned, 6 live. Improvements 32 to 36 done 1 January, with 6 new Malay and Chinese URLs.
+January 2027, outside the quarter: N20, N21 and N22 done 1 January, 9 URLs planned, 9 live. Improvements 32 to 36 done 1 January, with 6 new Malay and Chinese URLs.
 
 October's new pieces and improvements are all done.
 

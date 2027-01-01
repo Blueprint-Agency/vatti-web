@@ -304,6 +304,18 @@ INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, 
   ('article:how-to-clean-an-oven', 'zh-MY', '清洗烤箱的方法', '烤箱清洁; 烤箱怎么清洗; 烤箱清洁 小苏打', NULL, 'competitor',
    'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
    'Unmeasured: 烤箱清洁, 烤箱怎么清洗 and 清洗烤箱 return no figure. 清洗烤箱的方法 is an autocomplete phrase for the how-to intent; 烤箱清洁 also completes to cleaning products (烤箱清洁剂推荐), so it is carried in the body and not led with.');
+-- N21, dishwasher detergent (content schedule, January 2027). English target,
+-- recorded in the article header too (see piece-n21-dishwasher-detergent.sql):
+-- `dishwasher detergent` 480 (SD 16), Ubersuggest MY en, 2027-01-01; dishwasher
+-- tablet 170 (SD 49), dishwasher detergent liquid 50. dishwasher salt (110, SD
+-- 45) and its substitutes stay with the salt alternatives article.
+INSERT INTO keyword_map (page, lang, keyword, secondary, volume, basis, source, pulled_on, note) VALUES
+  ('article:dishwasher-detergent', 'ms-MY', 'sabun dishwasher', 'detergen mesin pencuci pinggan; sabun mesin basuh pinggan', NULL, 'competitor',
+   'Ubersuggest MY ms (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured: sabun dishwasher, sabun mesin basuh pinggan, detergen mesin basuh pinggan and sabun mesin pencuci pinggan return no figure. The Malay data measures the English loanword instead: dishwasher detergent 480 (SD 20). Autocomplete offers sabun dishwasher tablet, terbaik, cair and serbuk, and Malaysian posts, group questions and marketplace tags write sabun dishwasher. No full Malay guide ranks. The category page keeps mesin basuh pinggan.'),
+  ('article:dishwasher-detergent', 'zh-MY', '洗碗机清洁剂', '洗碗机用什么洗碗液; 洗碗粉; 洗碗块', NULL, 'competitor',
+   'Ubersuggest MY zh (autocomplete); Firecrawl KL', '2027-01-01',
+   'Unmeasured: Ubersuggest MY zh returns no figure for 洗碗机清洁剂, 洗碗机洗涤剂, 洗碗块 or 洗碗粉. 洗碗机清洁剂 has the richest autocomplete (推荐, 使用方法, 怎么用, 残留, 有毒吗, 成分). It can also mean a cleaner for the machine itself, so the opening sentence defines it as the detergent for dishes.');
 
 -- The kitchen visualiser (/kitchen-visualiser/, 2026-12-10). A tool, not a
 -- guide: nobody in Malaysia searches for "kitchen visualiser" in any language
