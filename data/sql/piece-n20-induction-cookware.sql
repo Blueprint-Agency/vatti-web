@@ -197,7 +197,7 @@ No. A ceramic hob looks the same, but its zone glows red and heats a flat pan wh
 
 ## Final thoughts
 
-Test before you buy. A fridge magnet and a ruler will tell you which of your pots work on induction, and you may need to replace only a few. Keep the round wok and the claypot for gas, choose a flat-bottomed wok for the induction zone, and match the base to the ring on the glass. For more on the hob itself, read our guides to [induction cooker problems](/buying-guide/induction-cooker-problems/) and the [difference between induction and electric cookers](/buying-guide/difference-between-induction-and-electric-cooker/). To compare hobs side by side, see all [VATTI cooker hobs](/cooker-hob-in-malaysia/), induction, ceramic and gas.
+Test before you buy. A fridge magnet and a ruler will tell you which of your pots work on induction, and you may need to replace only a few. Keep the round wok and the claypot for gas, choose a flat-bottomed wok for the induction zone, and match the base to the ring on the glass. For more on the hob itself, read our guides to [induction cooker problems](/buying-guide/induction-cooker-problems/) and the [difference between induction and electric cookers](/buying-guide/difference-between-induction-and-electric-cooker/). To compare the hobs, see VATTI''s [electric hobs](/electric-hob-in-malaysia/), or the [cooker hob page](/cooker-hob-in-malaysia/) for gas.
 
 [Compare VATTI cooker hobs](/cooker-hob-in-malaysia/)
 

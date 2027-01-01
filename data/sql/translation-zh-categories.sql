@@ -211,7 +211,7 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 'zh-MY', 4,
    '电陶炉或电磁炉，要的是平整台面',
-   '电炉加热均匀、没有明火，整个表面平整，一抹就干净。电陶炉区最高 2,200 W，配备触控操作和余热提示；VH-IC9-LA 则在电陶炉区旁配一个加强火力可达 2,300 W 的电磁炉区。适合干厨房、烹饪节奏较慢的厨房，或没有煤气接口的地方。',
+   '电炉加热均匀、没有明火，整个表面平整，一抹就干净。电陶炉区最高 2,200 W，配备触控操作和余热提示；VH-IC9-LA 则在电陶炉区旁配一个加强火力可达 2,300 W 的电磁炉区。适合干厨房、烹饪节奏较慢的厨房，或没有煤气接口的地方。可以看我们的[嵌入式电炉](/zh/electric-hob-in-malaysia/)。',
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 'zh-MY', 5,
    '不用您操心的安全保护',
@@ -278,7 +278,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
    '锅要配炉：小锅放在 6 kW 的炉头上，大部分热力都会沿着锅边散走。清洁炉头盖、保持出火孔畅通，并用定时功能代替盯着时钟。'),
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 'zh-MY', 10,
    '该选煤气炉、电陶炉还是电磁炉？',
-   '用炒锅煮食就选煤气炉：旋钮一转火力马上反应，停电时照样能用。电陶炉或电磁炉适合干厨房，或不想要明火的家庭，VH-IC9-LA 更是两者合一。我们的[湿厨房 vs 干厨房](/zh/buying-guide/wet-kitchen-vs-dry-kitchen/)一文说明了哪种炉放在哪里，[电磁炉与煤气炉比较](/buying-guide/induction-cooker-vs-gas-stove/)则把两者并列分析。');
+   '用炒锅煮食就选煤气炉：旋钮一转火力马上反应，停电时照样能用。电陶炉或电磁炉适合干厨房，或不想要明火的家庭，VH-IC9-LA 更是两者合一，可以比较我们的[嵌入式电炉](/zh/electric-hob-in-malaysia/)。我们的[湿厨房 vs 干厨房](/zh/buying-guide/wet-kitchen-vs-dry-kitchen/)一文说明了哪种炉放在哪里，[电磁炉与煤气炉比较](/buying-guide/induction-cooker-vs-gas-stove/)则把两者并列分析。');
 
 -- ═══════════════════════════════════════════════════════════════════════════
 -- COMBI AND STEAM OVEN

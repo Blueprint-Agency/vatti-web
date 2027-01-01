@@ -171,7 +171,7 @@ VALUES (170, 'induction-cookware', 'buying-guide/induction-cookware', 'buying-gu
 
 ## 总结
 
-先测再买。一块冰箱磁铁加一把尺，就知道家里哪些锅能用在电磁炉上，可能只需要换几个。圆底镬和砂煲留给煤气炉，电磁炉区配平底炒锅，锅底对准炉面上的圆圈。想多了解炉具本身，可以看[电磁炉常见问题](/buying-guide/induction-cooker-problems/)和[电磁炉与电炉的分别](/buying-guide/difference-between-induction-and-electric-cooker/)（英文）。想比较炉具，可以看 [VATTI 炉具](/zh/cooker-hob-in-malaysia/)全系列，电磁炉、电陶炉和煤气炉都有。
+先测再买。一块冰箱磁铁加一把尺，就知道家里哪些锅能用在电磁炉上，可能只需要换几个。圆底镬和砂煲留给煤气炉，电磁炉区配平底炒锅，锅底对准炉面上的圆圈。想多了解炉具本身，可以看[电磁炉常见问题](/buying-guide/induction-cooker-problems/)和[电磁炉与电炉的分别](/buying-guide/difference-between-induction-and-electric-cooker/)（英文）。想比较炉具，可以看 [VATTI 电炉](/zh/electric-hob-in-malaysia/)；想用煤气，可以看[煤气炉](/zh/cooker-hob-in-malaysia/)。
 
 [比较 VATTI 炉具](/zh/cooker-hob-in-malaysia/)
 

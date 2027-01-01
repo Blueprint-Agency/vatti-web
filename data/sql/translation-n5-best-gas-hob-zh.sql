@@ -104,7 +104,7 @@ VALUES (120, 'best-gas-hob-malaysia', 'buying-guide/best-gas-hob-malaysia', 'buy
 
 火力越猛，油烟越多，所以炉头上方的抽油烟机和炉头本身一样重要。C836G 可以和指定的 VATTI 抽油烟机联动，包括 V929，一点火抽油烟机就自己启动。我们的[抽油烟机推荐](/zh/buying-guide/best-kitchen-hood-malaysia/)按厨房类型各挑了一款。
 
-如果你还在煤气和电炉之间犹豫，我们的[电磁炉与煤气炉比较](/buying-guide/induction-cooker-vs-gas-stove/)说明了各自的长处。如果已经决定用电，可以看[电炉和电磁炉的区别](/zh/buying-guide/difference-between-induction-and-electric-cooker/)。VATTI 也有陶瓷炉和电磁炉，可在[煤气炉页面](/zh/cooker-hob-in-malaysia/)查看。
+如果你还在煤气和电炉之间犹豫，我们的[电磁炉与煤气炉比较](/buying-guide/induction-cooker-vs-gas-stove/)说明了各自的长处。如果已经决定用电，可以看[电炉和电磁炉的区别](/zh/buying-guide/difference-between-induction-and-electric-cooker/)。VATTI 也有电陶炉和电磁炉，可在[电炉页面](/zh/electric-hob-in-malaysia/)查看。
 
 ## 每一台 VATTI 炉头都包括
 

@@ -260,7 +260,7 @@ They are alike. Both stay hot after use, both should show a residual heat warnin
 
 ## Final thoughts
 
-Ceramic and electric infrared cookers are two versions of one idea, a glowing element under glass, and the infrared version is the quicker of the two. Choose either over induction only if cookware freedom matters more than speed and efficiency. The [VATTI cooker hob range](/cooker-hob-in-malaysia/) lists ceramic, induction and gas hobs side by side, with the zones and burners of each model.
+Ceramic and electric infrared cookers are two versions of one idea, a glowing element under glass, and the infrared version is the quicker of the two. Choose either over induction only if cookware freedom matters more than speed and efficiency. The [electric hob page](/electric-hob-in-malaysia/) lists the zones and power of each VATTI model. For gas, see the [cooker hob page](/cooker-hob-in-malaysia/).
 
 [Explore VATTI cooker hob](/cooker-hob-in-malaysia/)'
 WHERE path = 'buying-guide/ceramic-cooker-vs-infrared-cooker-what-is-the-difference' AND lang = 'en-MY';
@@ -514,7 +514,7 @@ Yes, if you value cookware freedom and steady, silent heat. It is slower to heat
 
 ## Final thoughts
 
-Induction is the better hob for speed, efficiency, safety and cleaning. Ceramic is the better hob for cookware freedom and quiet, steady heat. Decide which of those matters more in your kitchen and the choice is made. The [VATTI cooker hob range](/cooker-hob-in-malaysia/) has induction, ceramic and gas side by side, so you can compare the zones and burners model by model.
+Induction is the better hob for speed, efficiency, safety and cleaning. Ceramic is the better hob for cookware freedom and quiet, steady heat. Decide which of those matters more in your kitchen and the choice is made. The [electric hob page](/electric-hob-in-malaysia/) compares VATTI''s ceramic and induction zones model by model. For gas, see the [cooker hob page](/cooker-hob-in-malaysia/).
 
 [Explore VATTI cooker hob](/cooker-hob-in-malaysia/)'
 WHERE path = 'buying-guide/which-is-better-induction-or-ceramic-cooker' AND lang = 'en-MY';
@@ -643,7 +643,7 @@ A thin film of cooking oil on bare steel parts slows rust, but keep any oil or s
 
 ## Final thoughts
 
-Most stove rust is surface rust and comes off with baking soda, vinegar or lemon and salt. Match the method to the part, keep abrasives off glass and enamel, and dry everything afterwards so it does not return. If you are replacing an old coil stove, the [VATTI cooker hob range](/cooker-hob-in-malaysia/) has sealed ceramic, induction and gas hobs side by side.
+Most stove rust is surface rust and comes off with baking soda, vinegar or lemon and salt. Match the method to the part, keep abrasives off glass and enamel, and dry everything afterwards so it does not return. If you are replacing an old coil stove, VATTI''s [electric hobs](/electric-hob-in-malaysia/) have a flat glass top. For gas, see the [cooker hob page](/cooker-hob-in-malaysia/).
 
 [Explore VATTI cooker hob](/cooker-hob-in-malaysia/)'
 WHERE path = 'tips-tricks/how-to-remove-rust-from-electric-stove-step-by-step-guide' AND lang = 'en-MY';

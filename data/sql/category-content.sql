@@ -95,9 +95,9 @@ UPDATE product_category SET meta_description =
 -- N5 guide. The Malay and Chinese heads are untouched: they lead on dapur gas
 -- and 煤气炉 already, and the Chinese page ranks 4.0 for 煤气炉.
 UPDATE product_category SET
-  seo_title = 'Gas Hob Malaysia | VATTI Built-in Gas, Ceramic & Induction Hobs',
+  seo_title = 'Gas Hob Malaysia | VATTI Built-in Gas Hobs for Wok Cooking',
   meta_description =
-    'VATTI built-in gas hobs in Malaysia, 4.5 to 6 kW on the main burner, plus ceramic and induction hobs. Compare burner power, cut-out size and safety.',
+    'VATTI built-in gas hobs in Malaysia, 4.5 to 6 kW on the main burner. Compare burner power, cut-out size and safety.',
   intro_md =
     'Built-in gas hobs for a kitchen that cooks with a wok, from 4.5 to 6 kW on the main burner, with a flame-failure safety device on every one. For a kitchen that wants no flame, two ceramic hobs and one that pairs induction with ceramic.'
   WHERE slug = 'cooker-hob-in-malaysia';
@@ -715,7 +715,7 @@ INSERT INTO category_guide (category_id, position, heading, body_md, figure, fig
 
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 4,
    'Ceramic or induction, for a flat top',
-   'An electric hob heats evenly, has no open flame, and wipes down in one pass because the whole surface is flat. The ceramic zones run up to 2,200 W, with touch control and a residual heat warning, and the VH-IC9-LA sets an induction zone that boosts to 2,300 W beside a ceramic one. Choose one for a dry kitchen, a kitchen that cooks more slowly, or where a gas point is not available.',
+   'An electric hob heats evenly, has no open flame, and wipes down in one pass because the whole surface is flat. The ceramic zones run up to 2,200 W, with touch control and a residual heat warning, and the VH-IC9-LA sets an induction zone that boosts to 2,300 W beside a ceramic one. Choose one for a dry kitchen, a kitchen that cooks more slowly, or where a gas point is not available. See our [built-in electric hobs](/electric-hob-in-malaysia/).',
    NULL, NULL),
 
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 5,
@@ -810,7 +810,7 @@ INSERT INTO category_faq (category_id, position, question, answer_md) VALUES
 
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 10,
    'Should I choose a gas, ceramic or induction hob?',
-   'Gas, if you cook with a wok: the flame answers the knob instantly and keeps working through a power cut. Ceramic or induction suits a dry kitchen or a home that wants no open flame, and the VH-IC9-LA puts both on one hob. Our guide to [wet and dry kitchens](/buying-guide/wet-kitchen-vs-dry-kitchen/) sets out which hob goes where, and our [induction versus gas comparison](/buying-guide/induction-cooker-vs-gas-stove/) weighs the two.');
+   'Gas, if you cook with a wok: the flame answers the knob instantly and keeps working through a power cut. Ceramic or induction suits a dry kitchen or a home that wants no open flame, and the VH-IC9-LA puts both on one hob. Compare our [built-in electric hobs](/electric-hob-in-malaysia/). Our guide to [wet and dry kitchens](/buying-guide/wet-kitchen-vs-dry-kitchen/) sets out which hob goes where, and our [induction versus gas comparison](/buying-guide/induction-cooker-vs-gas-stove/) weighs the two.');
 
 -- ── cooker hob: the "Best for" row ─────────────────────────────────────────
 -- One line per model for the comparison table, written against the measured

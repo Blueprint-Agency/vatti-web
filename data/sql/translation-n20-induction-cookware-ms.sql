@@ -172,7 +172,7 @@ Tidak. Hob seramik kelihatan sama, tetapi zonnya menyala merah dan memanaskan pe
 
 ## Kesimpulan
 
-Uji sebelum membeli. Magnet peti sejuk dan pembaris sudah cukup untuk menunjukkan periuk mana yang sesuai untuk induction cooker, dan mungkin hanya beberapa buah yang perlu ditukar. Simpan kuali bulat dan periuk tanah untuk dapur gas, pilih kuali bertapak rata untuk zon induksi, dan padankan tapak dengan bulatan pada kaca. Untuk mengetahui lebih lanjut tentang hob, baca panduan kami tentang [masalah induction cooker](/buying-guide/induction-cooker-problems/) dan [perbezaan induction cooker dan dapur elektrik](/buying-guide/difference-between-induction-and-electric-cooker/) (dalam bahasa Inggeris). Untuk membandingkan hob, lihat semua [dapur gas dan hob VATTI](/ms/dapur-gas/), termasuk dapur induksi dan seramik.
+Uji sebelum membeli. Magnet peti sejuk dan pembaris sudah cukup untuk menunjukkan periuk mana yang sesuai untuk induction cooker, dan mungkin hanya beberapa buah yang perlu ditukar. Simpan kuali bulat dan periuk tanah untuk dapur gas, pilih kuali bertapak rata untuk zon induksi, dan padankan tapak dengan bulatan pada kaca. Untuk mengetahui lebih lanjut tentang hob, baca panduan kami tentang [masalah induction cooker](/buying-guide/induction-cooker-problems/) dan [perbezaan induction cooker dan dapur elektrik](/buying-guide/difference-between-induction-and-electric-cooker/) (dalam bahasa Inggeris). Untuk membandingkan hob, lihat [dapur elektrik VATTI](/ms/dapur-elektrik/), atau [dapur gas VATTI](/ms/dapur-gas/) jika anda mahu gas.
 
 [Bandingkan hob VATTI](/ms/dapur-gas/)
 

@@ -185,7 +185,7 @@ INSERT INTO category_guide (category_id, lang, position, heading, body_md, figur
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 'ms-MY', 4,
    'Seramik atau induksi, untuk permukaan rata',
-   'Dapur elektrik memanaskan secara sekata, tiada api terbuka, dan boleh dilap sekali lalu kerana seluruh permukaannya rata. Zon seramik mencapai 2,200 W, dengan kawalan sentuh dan amaran haba baki, dan VH-IC9-LA meletakkan zon induksi dengan rangsangan sehingga 2,300 W di sebelah zon seramik. Pilih ia untuk dapur kering, dapur yang memasak dengan lebih perlahan, atau di tempat yang tiada bekalan gas.',
+   'Dapur elektrik memanaskan secara sekata, tiada api terbuka, dan boleh dilap sekali lalu kerana seluruh permukaannya rata. Zon seramik mencapai 2,200 W, dengan kawalan sentuh dan amaran haba baki, dan VH-IC9-LA meletakkan zon induksi dengan rangsangan sehingga 2,300 W di sebelah zon seramik. Pilih ia untuk dapur kering, dapur yang memasak dengan lebih perlahan, atau di tempat yang tiada bekalan gas. Lihat [dapur elektrik terbina dalam](/ms/dapur-elektrik/) kami.',
    NULL, NULL),
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 'ms-MY', 5,
    'Keselamatan yang berfungsi tanpa anda',
@@ -252,7 +252,7 @@ INSERT INTO category_faq (category_id, lang, position, question, answer_md) VALU
    'Padankan periuk dengan tungku: periuk kecil di atas tungku 6 kW menghantar kebanyakan haba ke tepinya. Bersihkan penutup tungku, pastikan lubang api tidak tersumbat, dan gunakan pemasa daripada memerhati jam.'),
   ((SELECT id FROM product_category WHERE slug = 'cooker-hob-in-malaysia'), 'ms-MY', 10,
    'Patutkah saya pilih dapur gas, seramik atau induksi?',
-   'Dapur gas, jika anda memasak dengan kuali: api bertindak balas serta-merta pada tombol dan terus berfungsi semasa bekalan elektrik terputus. Seramik atau induksi sesuai untuk dapur kering atau rumah yang tidak mahu api terbuka, dan VH-IC9-LA menggabungkan kedua-duanya pada satu dapur. Panduan [dapur basah dan dapur kering](/ms/panduan-membeli/dapur-basah-dan-dapur-kering/) kami menerangkan dapur mana di mana, dan [perbandingan dapur induksi dan dapur gas](/buying-guide/induction-cooker-vs-gas-stove/) kami menimbang kedua-duanya.');
+   'Dapur gas, jika anda memasak dengan kuali: api bertindak balas serta-merta pada tombol dan terus berfungsi semasa bekalan elektrik terputus. Seramik atau induksi sesuai untuk dapur kering atau rumah yang tidak mahu api terbuka, dan VH-IC9-LA menggabungkan kedua-duanya pada satu dapur. Bandingkan [dapur elektrik terbina dalam](/ms/dapur-elektrik/) kami. Panduan [dapur basah dan dapur kering](/ms/panduan-membeli/dapur-basah-dan-dapur-kering/) kami menerangkan dapur mana di mana, dan [perbandingan dapur induksi dan dapur gas](/buying-guide/induction-cooker-vs-gas-stove/) kami menimbang kedua-duanya.');
 
 -- ── ketuhar kombi ──────────────────────────────────────────────────────────
 -- Nothing dropped. "Combi" stays as the loanword where it names the oven type.

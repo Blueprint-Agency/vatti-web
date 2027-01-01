@@ -124,7 +124,7 @@ A new hob has to fit the opening the old one leaves in the countertop. The Flexi
 
 A strong hob makes more smoke, so the hood above it matters as much as the burners. The C836G links with selected VATTI cooker hoods, including the V929, so lighting the hob starts the hood by itself. Our guide to the [best kitchen hood in Malaysia](/buying-guide/best-kitchen-hood-malaysia/) picks one for each kind of kitchen.
 
-If you are still deciding between gas and electric, our comparison of [induction cookers and gas stoves](/buying-guide/induction-cooker-vs-gas-stove/) sets out where each one wins. If you have settled on electric, [induction vs electric cooker](/buying-guide/difference-between-induction-and-electric-cooker/) explains the types. VATTI also makes ceramic and induction hobs, on the [cooker hob page](/cooker-hob-in-malaysia/).
+If you are still deciding between gas and electric, our comparison of [induction cookers and gas stoves](/buying-guide/induction-cooker-vs-gas-stove/) sets out where each one wins. If you have settled on electric, [induction vs electric cooker](/buying-guide/difference-between-induction-and-electric-cooker/) explains the types. VATTI also makes ceramic and induction hobs, on the [electric hob page](/electric-hob-in-malaysia/).
 
 ## What every VATTI hob comes with
 

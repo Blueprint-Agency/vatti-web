@@ -194,7 +194,7 @@ Tidak. Kedua-duanya memerlukan elektrik untuk setiap zon. Jika kawasan anda kera
 
 ## Kesimpulan
 
-Induction dan dapur elektrik membuat kerja yang sama dengan langkah pertama yang berbeza: satu memanaskan periuk, satu lagi memanaskan kaca atau plat. Uji periuk anda dengan magnet peti sejuk. Jika kebanyakannya melekat, induction memberi masakan yang lebih cepat dan mudah dikawal. Jika kebanyakannya tidak melekat tetapi tapaknya rata, hob seramik membolehkan anda terus menggunakannya. Untuk membandingkan zon, lebar dan saiz lubang, lihat semua [hob dan dapur gas VATTI](/ms/dapur-gas/).
+Induction dan dapur elektrik membuat kerja yang sama dengan langkah pertama yang berbeza: satu memanaskan periuk, satu lagi memanaskan kaca atau plat. Uji periuk anda dengan magnet peti sejuk. Jika kebanyakannya melekat, induction memberi masakan yang lebih cepat dan mudah dikawal. Jika kebanyakannya tidak melekat tetapi tapaknya rata, hob seramik membolehkan anda terus menggunakannya. Untuk membandingkan zon, lebar dan saiz lubang, lihat [dapur elektrik VATTI](/ms/dapur-elektrik/). Untuk gas, lihat [dapur gas VATTI](/ms/dapur-gas/).
 
 [Bandingkan hob VATTI](/ms/dapur-gas/)
 

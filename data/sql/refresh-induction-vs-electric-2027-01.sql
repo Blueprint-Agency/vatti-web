@@ -242,7 +242,7 @@ No. Both need electricity for every zone. If your area loses power often, keep a
 
 ## Final thoughts
 
-Induction and electric cookers do the same job with a different first step: one heats the pan, the other heats the glass or plate. Test your pots with a fridge magnet. If most pass, induction gives you faster, more responsive cooking. If most fail but sit flat, a ceramic hob lets you keep them. To compare zones, widths and cut-outs, see all [VATTI cooker hobs](/cooker-hob-in-malaysia/).
+Induction and electric cookers do the same job with a different first step: one heats the pan, the other heats the glass or plate. Test your pots with a fridge magnet. If most pass, induction gives you faster, more responsive cooking. If most fail but sit flat, a ceramic hob lets you keep them. To compare zones, widths and cut-outs, see VATTI''s [electric hobs](/electric-hob-in-malaysia/). For gas, see the [cooker hob page](/cooker-hob-in-malaysia/).
 
 [Compare VATTI cooker hobs](/cooker-hob-in-malaysia/)
 
