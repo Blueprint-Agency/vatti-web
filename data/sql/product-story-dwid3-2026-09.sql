@@ -22,6 +22,14 @@
 --     user manual's spec table says 18. The owner's sheet wins, flagged 2026-09-14.
 --   * main programmes: the info sheet lists Independent Dry as the sixth; the
 --     sales kit lists Sanitize. The info sheet wins for the same reason.
+-- Corrected against the manuals on 2027-01-01, with the owner's approval
+-- ("quick" is the quick start guide, dwid3-user-manual.pdf; "full" is the
+-- instruction manual, dwid3-installation-manual.pdf):
+--   * the detergent reservoir is 265 ml, not the sales kit's 250 ml: it is
+--     printed on the dispenser (quick p.7 and p.11, full p.13).
+--   * Intensive has its own key on the panel (quick p.2 and p.4), so it is no
+--     longer described as an app-only programme.
+--   * bottles with narrow openings may not wash clean inside (full p.16).
 
 -- ── intro and best-for ───────────────────────────────────────────────────────
 UPDATE product SET intro_md =
@@ -55,7 +63,7 @@ SELECT p.id, s.pos, NULL, NULL, s.txt
   UNION ALL SELECT 1, '6 wash programs'
   UNION ALL SELECT 2, '55,000 Pa variable-pressure pump'
   UNION ALL SELECT 3, 'Smart Wash, Fruit & Veg Wash, Independent Dry, Power Wash, Standard Wash, Eco Wash'
-  UNION ALL SELECT 4, '4 app programs: Glass Care 60°C, Intensive 70°C, Toy Care 50°C, Self Clean 65°C'
+  UNION ALL SELECT 4, '4 app programs: Glass Care 60°C, Intensive 70°C (also on the panel), Toy Care 50°C, Self Clean 65°C'
   UNION ALL SELECT 5, '6 additional functions: UV, Smart Dosing, Extra Wash, Half Load Upper, Half Load Lower, 24-hour delay'
   UNION ALL SELECT 6, 'BLDC motor'
   UNION ALL SELECT 7, '150 L cavity, three-level rack with pull-out cutlery tray'
@@ -64,7 +72,7 @@ SELECT p.id, s.pos, NULL, NULL, s.txt
   UNION ALL SELECT 10, '105°C independent hot air drying'
   UNION ALL SELECT 11, 'UVC sterilisation, up to 99.9%'
   UNION ALL SELECT 12, '168 hours air ventilation, 7-day fresh storage'
-  UNION ALL SELECT 13, 'Smart detergent dosing, 250 ml reservoir, about two weeks a fill'
+  UNION ALL SELECT 13, 'Smart detergent dosing, 265 ml reservoir, about two weeks a fill'
   UNION ALL SELECT 14, 'Patented 3-way air circulation'
   UNION ALL SELECT 15, 'Patented dual pump, zero residual water'
   UNION ALL SELECT 16, 'Automatic drain seal'
@@ -241,7 +249,7 @@ SELECT id, 11, 'split', 'Seven days of fresh air',
 -- p.21 and p.22: the dispenser.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 12, 'split', 'Smart detergent dosing, refilled every fortnight',
-  'A 250 ml reservoir of liquid detergent and another of rinse aid. Each wash is dosed to its soil level, so one fill lasts about two weeks of normal use, and the same dispenser still takes a tablet or powder for a single wash. Standard dishwasher detergent, nothing proprietary.',
+  'A 265 ml reservoir of liquid detergent and another of rinse aid. Each wash is dosed to its soil level, so one fill lasts about two weeks of normal use, and the same dispenser still takes a tablet or powder for a single wash. Standard dishwasher detergent, nothing proprietary.',
   'https://cdn.vattimalaysia.com/2026/09/dwid3-smart-dosing.webp',
   'The DWID3 dispenser with its detergent and rinse-aid reservoirs', 970, 489
   FROM product WHERE variant_group = 'dwid3';
@@ -362,15 +370,15 @@ SELECT id, 5, 'Can dishes be left in it?',
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 6, 'Can it wash fruit and vegetables, or toys?',
-  'Both. The fruit and vegetable programme runs 26 minutes in soft water in the supplied basket, and VATTI measures it at 95% of pesticide residue removed. Toy Care is a 50°C wash from the app for plastic and silicone toys; wooden, plush, paper and battery toys stay out. Baby bottles go in on a normal wash or the independent dry.'
+  'Both. The fruit and vegetable programme runs 26 minutes in soft water in the supplied basket, and VATTI measures it at 95% of pesticide residue removed. Toy Care is a 50°C wash from the app for plastic and silicone toys; wooden, plush, paper and battery toys stay out. Baby bottles go in on a normal wash or the independent dry, but the manual warns that the spray may not reach inside a bottle with a narrow opening, so it may not come out clean.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 7, 'How does the detergent dosing work?',
-  'Fill the 250 ml liquid detergent reservoir and the rinse-aid reservoir and the machine doses each wash by how dirty the load is, which comes to about two weeks of normal use per fill. It takes any standard dishwasher detergent. For a single wash you can still drop a tablet or powder in the dispenser instead; the two modes are not used together.'
+  'Fill the 265 ml liquid detergent reservoir and the rinse-aid reservoir and the machine doses each wash by how dirty the load is, which comes to about two weeks of normal use per fill. It takes any standard dishwasher detergent. For a single wash you can still drop a tablet or powder in the dispenser instead; the two modes are not used together.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 8, 'What does the app add?',
-  'Four programmes that are not on the panel: Glass Care at 60°C, Intensive at 70°C, Toy Care at 50°C and Self Clean at 65°C. It also starts a wash remotely over Wi-Fi and sets the self-clean reminder at 30, 60 or 90 days.'
+  'Three programmes that are not on the panel: Glass Care at 60°C, Toy Care at 50°C and Self Clean at 65°C. Intensive, at 70°C, is on the panel as well as in the app. The app also starts a wash remotely over Wi-Fi and sets the self-clean reminder at 30, 60 or 90 days.'
   FROM product WHERE variant_group = 'dwid3';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 9, 'How is the DWID3 itself cleaned?',

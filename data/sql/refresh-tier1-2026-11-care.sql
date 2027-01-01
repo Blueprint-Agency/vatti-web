@@ -64,6 +64,12 @@
 --
 
 -- tips-tricks/dishwasher-salt-alternative
+-- Corrected 2027-01-01 against the DWBB7 and DWID3 manuals: both models have a
+-- salt container (DWBB7 quick p.2, DWID3 quick p.1); the DWID3 reservoir is
+-- 265 ml; the vinegar goes into the tub 5 minutes into an Eco programme (DWBB7
+-- quick p.12, DWID3 quick p.13; DWID3 quick p.11 says 15 minutes). The claim
+-- that much of Malaysia's piped water is soft had no source and is out.
+-- modified_at is unchanged: corrected sentences are not a refresh.
 UPDATE article SET
   title = 'Dishwasher Salt Alternative: What to Use Instead of Salt',
   h1 = 'Dishwasher Salt Alternative: What to Use Instead of Salt',
@@ -92,7 +98,7 @@ The salt never touches your dishes. It stays in its own compartment at the botto
 
 ## Do you need dishwasher salt in Malaysia?
 
-It depends on two things: whether your machine has a softener, and how hard your water is. Much of the piped water in Malaysia is on the soft side, but hardness varies from state to state and from building to building. If your glasses come out clear and the tub has no white crust, your water is soft enough. If you see chalky film after every wash, your machine needs its softener, and the softener needs salt.
+It depends on two things: whether your machine has a softener, and how hard your water is. Hardness varies from state to state and from building to building. If your glasses come out clear and the tub has no white crust, your water is soft enough. If you see chalky film after every wash, your machine needs its softener, and the softener needs salt.
 
 Most machines with a salt compartment let you set the water hardness in the menu. Set it to match your area, as your manual describes, and the machine uses only as much salt as it needs.
 
@@ -104,7 +110,7 @@ Most machines with a salt compartment let you set the water hardness in the menu
 
 - **Descaling dishwasher cleaner:** Run it in a hot cycle with the machine empty, about once a month. It removes limescale that has already formed.
 
-- **White vinegar:** Stand a cup of it upright on the top rack and run a hot cycle with the machine empty. Use it occasionally, not every wash, because strong acid can wear rubber seals over time.
+- **White vinegar:** With the machine empty, start the Eco programme. After 5 minutes, pause it, open the door slowly and pour in a cup of vinegar, then let the programme run to the end. Repeat if white scale remains. Use it occasionally, not every wash, because strong acid can wear rubber seals over time.
 
 - **Citric acid:** Works the same way as vinegar for descaling. A couple of spoonfuls in the detergent cup on an empty hot cycle is enough.
 
@@ -130,7 +136,7 @@ For more on what goes in the machine, see [what can you wash in a dishwasher](/t
 
 ## Keeping limescale down in a VATTI dishwasher
 
-Whatever you use for hard water, a hot wash and a clean filter keep scale from building up. The [VATTI DWID3](/vatti-dishwasher-dwid3-ag-grey/) washes at 75°C, has a self-cleaning three-layer filter and a Self Clean programme at 65°C, and doses detergent itself from a 250 ml reservoir. The [VATTI DWBB7](/vatti-dishwasher-dwbb7/) also washes at 75°C, and self clean is one of its eight auto menus. Check your model''s manual for whether it has a salt compartment and how to set the water hardness.
+Whatever you use for hard water, a hot wash and a clean filter keep scale from building up. The [VATTI DWID3](/vatti-dishwasher-dwid3-ag-grey/) washes at 75°C, has a self-cleaning three-layer filter and a Self Clean programme at 65°C, and doses detergent itself from a 265 ml reservoir. The [VATTI DWBB7](/vatti-dishwasher-dwbb7/) also washes at 75°C, and self clean is one of its eight auto menus. Both have a salt container, and your model''s manual shows how to fill it and set the water hardness.
 
 [![VATTI DWID3 dishwasher](https://cdn.vattimalaysia.com/2026/08/vatti-dishwasher-dwid3-ag-grey-front.webp)](/vatti-dishwasher-dwid3-ag-grey/)
 [![VATTI DWBB7 dishwasher](https://cdn.vattimalaysia.com/2024/08/Vatti-DWBB7-Dishwasher-photo-2.webp)](/vatti-dishwasher-dwbb7/)
@@ -150,7 +156,7 @@ In soft to moderately hard water, usually yes. In hard water, keep the salt topp
 Refill it when the salt indicator lights up. How often that happens depends on how hard your water is, the hardness setting, and how often you run the machine.
 
 **Is vinegar a good dishwasher salt alternative?**
-Not for softening. Vinegar removes limescale that has already formed, so it is useful as an occasional descaler on an empty hot cycle, but it does not stop scale forming during a wash.
+Not for softening. Vinegar removes limescale that has already formed, so it is useful as an occasional descaler in an empty machine, but it does not stop scale forming during a wash.
 
 ## Final thoughts
 

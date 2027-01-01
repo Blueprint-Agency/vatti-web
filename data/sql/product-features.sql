@@ -1315,10 +1315,13 @@ SELECT id, 9, 'split', 'Two pumps, no standing water',
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 10, 'split', 'Zero residual detergent',
-  'Nothing left of the wash water or the detergent at the end of the cycle, which matters on a machine that is also asked to store clean dishes for a week.',
+-- The poster says "Zero residual waste water & detergent". The manual does not:
+-- too much powder leaves residue, and a little water at the end is normal (full
+-- p.25). Reworded 2027-01-01.
+SELECT id, 10, 'split', 'Detergent rinsed away',
+  'The load is rinsed and the water drained before the cycle ends, which matters on a machine that is also asked to store clean dishes for a week. Match the detergent to the load: the manual says too much powder can leave residue behind.',
   'https://cdn.vattimalaysia.com/2026/08/dwbb7-zero-residual.webp',
-  'A zero shaped from water, for zero residue', 595, 657
+  'A clear figure zero standing over still water', 595, 657
   FROM product WHERE slug = 'vatti-dishwasher-dwbb7';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)

@@ -723,7 +723,7 @@ INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
 -- DWID3 (AG Grey)
 INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  3, 'zh-MY', '智能洗、蔬果洗、独立烘干、强力洗、标准洗、ECO 洗'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  4, 'zh-MY', '4 个 App 程序：玻璃护理 60°C、强力洗 70°C、玩具护理 50°C、自洁 65°C'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  4, 'zh-MY', '4 个 App 程序：玻璃护理 60°C、强力洗 70°C（面板上也有）、玩具护理 50°C、自洁 65°C'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  5, 'zh-MY', '6 项附加功能：UV 杀菌、智能投放、加强洗、上层半载、下层半载、24 小时预约'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  6, 'zh-MY', 'BLDC 无刷电机'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'),  7, 'zh-MY', '150 L 内胆，三层碗篮，附抽拉式餐具盘'),
@@ -732,7 +732,7 @@ INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 10, 'zh-MY', '105°C 独立热风烘干'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 11, 'zh-MY', 'UVC 杀菌，高达 99.9%'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 12, 'zh-MY', '168 小时通风，7 天保鲜存放'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 13, 'zh-MY', '智能洗涤剂投放，250 ml 储液盒，加满一次约可用两星期'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 13, 'zh-MY', '智能洗涤剂投放，265 ml 储液盒，加满一次约可用两星期'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 14, 'zh-MY', '专利 3 向空气循环'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 15, 'zh-MY', '专利双水泵，零残留积水'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 16, 'zh-MY', '排水自动密封'),

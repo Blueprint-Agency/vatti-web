@@ -682,7 +682,7 @@ INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06'), 20, 'ms-MY', 'Sistem kawalan aplikasi pada varian AI App System'),
   -- DWID3 (AG Grey)
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 3, 'ms-MY', 'Basuhan Pintar, Basuhan Buah & Sayur, Pengeringan Berasingan, Basuhan Kuat, Basuhan Standard, Basuhan Eko'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 4, 'ms-MY', '4 program aplikasi: Penjagaan Kaca 60°C, Intensif 70°C, Penjagaan Mainan 50°C, Pembersihan Sendiri 65°C'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 4, 'ms-MY', '4 program aplikasi: Penjagaan Kaca 60°C, Intensif 70°C (juga pada panel), Penjagaan Mainan 50°C, Pembersihan Sendiri 65°C'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 5, 'ms-MY', '6 fungsi tambahan: UV, Sukatan Pintar, Basuhan Tambahan, Separuh Muatan Atas, Separuh Muatan Bawah, tangguh 24 jam'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 6, 'ms-MY', 'Motor BLDC'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 7, 'ms-MY', 'Ruang 150 L, rak tiga tingkat dengan dulang kutleri tarik keluar'),
@@ -691,7 +691,7 @@ INSERT INTO product_spec_i18n (product_id, position, lang, raw_text) VALUES
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 10, 'ms-MY', 'Pengeringan udara panas berasingan 105°C'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 11, 'ms-MY', 'Pensterilan UVC, sehingga 99.9%'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 12, 'ms-MY', 'Pengudaraan 168 jam, simpanan segar 7 hari'),
-  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 13, 'ms-MY', 'Sukatan detergen pintar, takungan 250 ml, kira-kira dua minggu setiap isian'),
+  ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 13, 'ms-MY', 'Sukatan detergen pintar, takungan 265 ml, kira-kira dua minggu setiap isian'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 14, 'ms-MY', 'Edaran udara 3 hala yang dipatenkan'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 15, 'ms-MY', 'Pam dwi yang dipatenkan, tiada air bertakung'),
   ((SELECT id FROM product WHERE slug = 'vatti-dishwasher-dwid3-ag-grey'), 16, 'ms-MY', 'Pengedap saluran pembuangan automatik'),
