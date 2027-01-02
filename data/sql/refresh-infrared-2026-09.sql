@@ -18,7 +18,7 @@
 -- The efficiency and temperature figures for the burner type in general are
 -- given as ranges and attributed to manufacturers' ratings.
 
-INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES (9103, 'https://cdn.vattimalaysia.com/2026/08/m822g-microflame.webp', NULL, 'The infrared plate burner of the VATTI Olympic Hob M822G glowing red', 1280, 562);
+INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES (9103, 'https://cdn.vattimalaysia.com/2027/01/vatti-infrared-burner-glowing.webp', NULL, 'A VATTI infrared burner glowing red', 750, 482);
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES (9104, 'https://cdn.vattimalaysia.com/2026/08/m822g-plate.webp', NULL, 'The perforated plate of an infrared gas burner, glowing', 576, 475);
 INSERT INTO image (id, url, legacy_url, alt, width, height) VALUES (9105, 'https://cdn.vattimalaysia.com/2026/08/m822g-oxygen.webp', NULL, 'The air intakes of the VATTI micro-flame burner', 1280, 490);
 
@@ -30,7 +30,7 @@ UPDATE article SET
 
 This guide explains how the burner works, what it saves, where it falls short, whether it is safe, and who should buy one. It ends with a plain answer.
 
-![infrared gas stove](https://cdn.vattimalaysia.com/2026/08/m822g-microflame.webp)
+![A VATTI infrared burner glowing red](https://cdn.vattimalaysia.com/2027/01/vatti-infrared-burner-glowing.webp)
 
 ### Quick Answer: Is an infrared gas stove worth it?
 

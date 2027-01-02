@@ -2142,11 +2142,14 @@ SELECT id, 4, 'split', 'The valve closes itself',
 -- the V999 animations were. The Olympic torch imagery is VATTI's own story
 -- about this burner and stays as the picture it is.
 
--- No picture since 2 January 2027: m822g-microflame has "3.5KW" printed in it, and the
--- plate is 3.8 kW (manual, PDF pp. 6 and 11; catalogue p.12). The file stays on R2.
-INSERT INTO product_feature (product_id, position, layout, title, body_md)
+-- The picture replaces m822g-microflame, which has "3.5KW" printed in it; the plate is
+-- 3.8 kW (manual, PDF pp. 6 and 11; catalogue p.12). It may show the older M821G's
+-- burner, so the alt text names no model.
+INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 1, 'split', 'Micro-flame combustion',
-  'Nearly ten thousand precision fire holes across the plate instead of a ring of jets: 3.8 kW that reaches 1,000°C, with the heat spread evenly rather than concentrated in a circle.'
+  'Nearly ten thousand precision fire holes across the plate instead of a ring of jets: 3.8 kW that reaches 1,000°C, with the heat spread evenly rather than concentrated in a circle.',
+  'https://cdn.vattimalaysia.com/2027/01/vatti-infrared-burner-glowing.webp',
+  'A VATTI infrared burner glowing red', 750, 482
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)

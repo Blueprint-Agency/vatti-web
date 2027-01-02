@@ -69,7 +69,7 @@ UPDATE article SET
 
 [Ask us which hob suits your kitchen](https://wa.me/60123366082)
 
-![infrared gas stove](https://cdn.vattimalaysia.com/2026/08/m822g-microflame.webp)
+![A VATTI infrared burner glowing red](https://cdn.vattimalaysia.com/2027/01/vatti-infrared-burner-glowing.webp)
 
 ## What an infrared gas stove is
 

@@ -15,6 +15,18 @@
       "why": "animation; heading printed across the top"
     },
     {
+      "from": "2023/02/JPEG-5.gif",
+      "to": "2027/01/vatti-infrared-burner-glowing.webp",
+      "frame": -1,
+      "box": [
+        0.4140625,
+        0.3305556,
+        1,
+        1
+      ],
+      "why": "replaces m822g-microflame: cuts out the printed '3.5KW PRODUCE 1000' and '13s'; may show the M821G's burner, so the key names no model"
+    },
+    {
       "from": "2023/11/VATTI-Oylimpic-Hob-M821G_3.webp",
       "to": "2026/08/m822g-partition.webp",
       "box": [
