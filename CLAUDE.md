@@ -321,7 +321,8 @@ product shot. There is no image record left in that file.
 ## Gotchas inherited from the source site
 
 - `vatti-built-in-air-fryer-oven-07559` — the slug uses digit `0`, not letter `O`. It is wrong, and
-  it is the live URL. Keep it; the letter-`O` spelling is a 301 source pointing at it. It was
+  it is the live URL. Keep it; the letter-`O` spelling is a 301 source pointing at it. Only the
+  address and file names keep the zero: everything a visitor reads says O7559 (2027-01-02). It was
   retired in `retired-products-2026-08.sql` for a month and restored on 2026-09-15 with the V937,
   the two ceramic hobs and the DWBB7, when the 2026 catalogue turned out to still carry all five;
   the file's header records which seven stay retired.

@@ -182,11 +182,11 @@ A steady low flame makes the drying step easy to control; any of the [VATTI cook
 
 Pipe 4 cm mounds onto a lined tray, 5 cm apart, and smooth any peaks with a wet finger. Bake at 200°C with top and bottom heat for 15 minutes, so the water in the dough turns to steam and blows the puffs up, then lower to 180°C for 15 to 20 minutes to dry the shells. Do not open the door in the first 25 minutes. When they are deep golden, turn the oven off, poke a small hole in the side of each puff and leave them in the oven with the door ajar for 10 minutes to dry out.
 
-The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens list dual temperature control, which sets the top and bottom elements apart: useful if the tops brown before the puffs have finished rising. The [VATTI 07559](/vatti-built-in-air-fryer-oven-07559/) has nine baking functions in a 75 litre cavity, room for two trays of puffs at once. Our guide to [oven settings for baking](/tips-tricks/baking-cake-oven-setting/) explains top and bottom heat.
+The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens list dual temperature control, which sets the top and bottom elements apart: useful if the tops brown before the puffs have finished rising. The [VATTI O7559](/vatti-built-in-air-fryer-oven-07559/) has nine baking functions in a 75 litre cavity, room for two trays of puffs at once. Our guide to [oven settings for baking](/tips-tricks/baking-cake-oven-setting/) explains top and bottom heat.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## The custard filling
 
@@ -232,7 +232,7 @@ Good cream puffs come down to a dry dough, a hot oven and a door kept shut. Once
 [Explore VATTI ovens](/combi-and-steam-oven-in-malaysia/)'
 WHERE id = 3 AND lang = 'en-MY';
 UPDATE image SET alt = 'Golden choux cream puffs dusted with icing sugar, each topped with a swirl of piped yellow custard and a flake of gold leaf, on a baking tray.' WHERE id = 414;
-UPDATE recipe SET name = 'Cream Puffs with Custard Filling', description = 'Crisp, hollow choux pastry shells filled with a smooth vanilla custard pastry cream.', prep_minutes = 40, cook_minutes = 35, total_minutes = 75, yield_qty = '20', yield_label = '20 cream puffs', cuisine = 'French, Malaysian bakery', meal_category = 'Dessert', calories = NULL, notes = 'Chill the custard for at least 2 hours before filling. For a lighter filling, fold 200 ml whipped cream into the cold custard. Fill the puffs only when they are completely cool.', appliance_md = '[VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, or the [07559](/vatti-built-in-air-fryer-oven-07559/) built-in oven, top and bottom heat', keywords = 'cream puff recipe, custard cream puff, choux pastry, custard filling for cream puffs, easy cream puffs' WHERE id = 1 AND article_id = 3;
+UPDATE recipe SET name = 'Cream Puffs with Custard Filling', description = 'Crisp, hollow choux pastry shells filled with a smooth vanilla custard pastry cream.', prep_minutes = 40, cook_minutes = 35, total_minutes = 75, yield_qty = '20', yield_label = '20 cream puffs', cuisine = 'French, Malaysian bakery', meal_category = 'Dessert', calories = NULL, notes = 'Chill the custard for at least 2 hours before filling. For a lighter filling, fold 200 ml whipped cream into the cold custard. Fill the puffs only when they are completely cool.', appliance_md = '[VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, or the [O7559](/vatti-built-in-air-fryer-oven-07559/) built-in oven, top and bottom heat', keywords = 'cream puff recipe, custard cream puff, choux pastry, custard filling for cream puffs, easy cream puffs' WHERE id = 1 AND article_id = 3;
 DELETE FROM recipe_ingredient WHERE recipe_id = 1;
 DELETE FROM recipe_step WHERE recipe_id = 1;
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
@@ -292,9 +292,9 @@ UPDATE article SET
 
 Low heat is the whole trick. At 150°C the oats toast slowly and evenly, and the honey caramelises without burning; at 180°C the edges burn before the middle is dry. Spread the granola in a thin, even layer, no more than 1 cm deep, and bake it on the middle shelf.
 
-If you use the fan, take the temperature down to 140°C and check five minutes early, because moving air browns the edges faster. In a 75 litre oven such as the [VATTI 07559 built-in oven](/vatti-built-in-air-fryer-oven-07559/), two trays fit side by side, so a double batch takes no longer. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens bake it the same way on a conventional setting.
+If you use the fan, take the temperature down to 140°C and check five minutes early, because moving air browns the edges faster. In a 75 litre oven such as the [VATTI O7559 built-in oven](/vatti-built-in-air-fryer-oven-07559/), two trays fit side by side, so a double batch takes no longer. The [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens bake it the same way on a conventional setting.
 
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 
 ## How to get big granola clusters
@@ -344,7 +344,7 @@ Homemade granola needs a low oven, a thin layer and patience while it cools. Mak
 [Explore VATTI ovens](/combi-and-steam-oven-in-malaysia/)'
 WHERE id = 45 AND lang = 'en-MY';
 UPDATE image SET alt = 'A glass bowl of homemade granola with oats, almonds and dark chocolate pieces on a wooden board, with a spoon, mandarin segments and whole nuts beside it.' WHERE id = 505;
-UPDATE recipe SET name = 'Crunchy Homemade Granola', description = 'Rolled oats, nuts and seeds tossed with honey and oil and baked low and slow until golden and crunchy.', prep_minutes = 10, cook_minutes = 30, total_minutes = 40, yield_qty = '12', yield_label = '12 servings (about 6 cups)', cuisine = 'Western', meal_category = 'Breakfast', calories = NULL, notes = 'For big clusters, stir in one frothy egg white before baking, press the mixture flat and do not stir it. Add dried fruit and chocolate only after the granola has cooled.', appliance_md = '[07559](/vatti-built-in-air-fryer-oven-07559/) built-in oven, or the [VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, conventional bake', keywords = 'homemade granola, how to prepare granola, baked granola, oven granola, granola clusters, granola temperature' WHERE id = 10 AND article_id = 45;
+UPDATE recipe SET name = 'Crunchy Homemade Granola', description = 'Rolled oats, nuts and seeds tossed with honey and oil and baked low and slow until golden and crunchy.', prep_minutes = 10, cook_minutes = 30, total_minutes = 40, yield_qty = '12', yield_label = '12 servings (about 6 cups)', cuisine = 'Western', meal_category = 'Breakfast', calories = NULL, notes = 'For big clusters, stir in one frothy egg white before baking, press the mixture flat and do not stir it. Add dried fruit and chocolate only after the granola has cooled.', appliance_md = '[O7559](/vatti-built-in-air-fryer-oven-07559/) built-in oven, or the [VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, conventional bake', keywords = 'homemade granola, how to prepare granola, baked granola, oven granola, granola clusters, granola temperature' WHERE id = 10 AND article_id = 45;
 DELETE FROM recipe_ingredient WHERE recipe_id = 10;
 DELETE FROM recipe_step WHERE recipe_id = 10;
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
@@ -408,11 +408,11 @@ No-boil sheets need the sauce to cook in, so make sure every sheet is fully cove
 
 Cover the dish with foil and bake at 190°C with top and bottom heat for 25 minutes, so the pasta softens in the steam under the foil. Take the foil off and bake for 15 to 20 minutes more, until the edges bubble and the top is golden. For a browner top, finish with 3 to 5 minutes of top heat or grill.
 
-An oven that sets the top and bottom elements separately makes that finish easy: the [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens list dual temperature control, so the top can brown the cheese while the base stays steady. The [VATTI 07559](/vatti-built-in-air-fryer-oven-07559/) has a 75 litre cavity that takes a large lasagna dish with room to spare.
+An oven that sets the top and bottom elements separately makes that finish easy: the [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens list dual temperature control, so the top can brown the cheese while the base stays steady. The [VATTI O7559](/vatti-built-in-air-fryer-oven-07559/) has a 75 litre cavity that takes a large lasagna dish with room to spare.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## What to serve with chicken lasagna
 
@@ -454,7 +454,7 @@ A good chicken lasagna needs a thick sauce, a proper white sauce and a rest befo
 [Explore VATTI ovens](/combi-and-steam-oven-in-malaysia/)'
 WHERE id = 51 AND lang = 'en-MY';
 UPDATE image SET alt = 'A slice of baked chicken lasagna on a white serving tray, with shredded chicken in tomato sauce between pasta layers under a browned, bubbling cheese and white sauce top.' WHERE id = 514;
-UPDATE recipe SET name = 'Easy Chicken Lasagna', description = 'Layers of pasta, tomato chicken sauce, creamy white sauce and mozzarella, baked until golden and bubbling.', prep_minutes = 30, cook_minutes = 45, total_minutes = 75, yield_qty = '6-8', yield_label = '6 to 8 servings', cuisine = 'Italian', meal_category = 'Main Course', calories = NULL, notes = 'Rest the lasagna for 15 minutes before cutting. To make ahead, assemble and chill for up to a day, then bake 10 minutes longer.', appliance_md = '[VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, or the [07559](/vatti-built-in-air-fryer-oven-07559/) built-in oven, top and bottom heat', keywords = 'chicken lasagna, chicken lasagna recipe, easy chicken lasagna, chicken lasagna with red sauce, baked chicken lasagna' WHERE id = 16 AND article_id = 51;
+UPDATE recipe SET name = 'Easy Chicken Lasagna', description = 'Layers of pasta, tomato chicken sauce, creamy white sauce and mozzarella, baked until golden and bubbling.', prep_minutes = 30, cook_minutes = 45, total_minutes = 75, yield_qty = '6-8', yield_label = '6 to 8 servings', cuisine = 'Italian', meal_category = 'Main Course', calories = NULL, notes = 'Rest the lasagna for 15 minutes before cutting. To make ahead, assemble and chill for up to a day, then bake 10 minutes longer.', appliance_md = '[VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, or the [O7559](/vatti-built-in-air-fryer-oven-07559/) built-in oven, top and bottom heat', keywords = 'chicken lasagna, chicken lasagna recipe, easy chicken lasagna, chicken lasagna with red sauce, baked chicken lasagna' WHERE id = 16 AND article_id = 51;
 DELETE FROM recipe_ingredient WHERE recipe_id = 16;
 DELETE FROM recipe_step WHERE recipe_id = 16;
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES

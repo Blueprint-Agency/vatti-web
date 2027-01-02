@@ -51,11 +51,11 @@ Kepingan tanpa rebus perlukan sos untuk masak, jadi pastikan setiap kepingan dit
 
 Tutup bekas dengan kerajang aluminium dan bakar pada 190°C api atas dan bawah selama 25 minit, supaya pasta lembut dalam wap di bawah kerajang. Buka kerajang dan bakar 15 hingga 20 minit lagi sehingga tepinya menggelegak dan atasnya keemasan. Untuk atas yang lebih perang, habiskan dengan 3 hingga 5 minit api atas atau gril.
 
-Ketuhar yang boleh menetapkan elemen atas dan bawah secara berasingan memudahkan langkah akhir ini: ketuhar kombi [VATTI VA05](/built-in-combi-oven-va05/) dan [VA06](/vatti-magic-series-combi-oven-va06/) menyenaraikan kawalan suhu berganda, jadi bahagian atas boleh memerangkan keju sementara bahagian bawah kekal stabil. [VATTI 07559](/vatti-built-in-air-fryer-oven-07559/) mempunyai ruang 75 liter yang muat bekas lasagna besar dengan selesa.
+Ketuhar yang boleh menetapkan elemen atas dan bawah secara berasingan memudahkan langkah akhir ini: ketuhar kombi [VATTI VA05](/built-in-combi-oven-va05/) dan [VA06](/vatti-magic-series-combi-oven-va06/) menyenaraikan kawalan suhu berganda, jadi bahagian atas boleh memerangkan keju sementara bahagian bawah kekal stabil. [VATTI O7559](/vatti-built-in-air-fryer-oven-07559/) mempunyai ruang 75 liter yang muat bekas lasagna besar dengan selesa.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Hidangkan dengan
 
@@ -95,7 +95,7 @@ Lasagna ayam yang sedap perlukan sos yang pekat, sos putih yang betul dan rehat 
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (140, (SELECT id FROM blog_category WHERE slug = 'recipe'), 1);
 
 INSERT INTO recipe (id, article_id, position, name, description, prep_minutes, cook_minutes, total_minutes, yield_qty, yield_label, cuisine, meal_category, calories, notes, hero_image_id, appliance_md, keywords) VALUES
-  (30, 140, 1, 'Lasagna Ayam Mudah', 'Lapisan pasta, sos tomato ayam, sos putih berkrim dan mozzarella, dibakar sehingga keemasan dan menggelegak.', 30, 45, 75, '6-8', '6 hingga 8 hidangan', 'Itali', 'Hidangan Utama', NULL, 'Rehatkan lasagna 15 minit sebelum dipotong. Untuk dibuat awal, susun dan simpan dalam peti sejuk sehingga sehari, kemudian bakar 10 minit lebih lama.', 514, 'Ketuhar kombi [VA05](/built-in-combi-oven-va05/) atau [VA06](/vatti-magic-series-combi-oven-va06/), atau ketuhar terbina dalam [07559](/vatti-built-in-air-fryer-oven-07559/), api atas dan bawah', 'resepi lasagna ayam, lasagna ayam mudah, lasagna sos putih, lasagna bakar, resepi lasagna');
+  (30, 140, 1, 'Lasagna Ayam Mudah', 'Lapisan pasta, sos tomato ayam, sos putih berkrim dan mozzarella, dibakar sehingga keemasan dan menggelegak.', 30, 45, 75, '6-8', '6 hingga 8 hidangan', 'Itali', 'Hidangan Utama', NULL, 'Rehatkan lasagna 15 minit sebelum dipotong. Untuk dibuat awal, susun dan simpan dalam peti sejuk sehingga sehari, kemudian bakar 10 minit lebih lama.', 514, 'Ketuhar kombi [VA05](/built-in-combi-oven-va05/) atau [VA06](/vatti-magic-series-combi-oven-va06/), atau ketuhar terbina dalam [O7559](/vatti-built-in-air-fryer-oven-07559/), api atas dan bawah', 'resepi lasagna ayam, lasagna ayam mudah, lasagna sos putih, lasagna bakar, resepi lasagna');
 
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
   (30, 1, 'Sos ayam: 2 sudu besar minyak masak'),

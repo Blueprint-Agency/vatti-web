@@ -59,9 +59,9 @@ At 200°C a 250 g potato takes 50 to 60 minutes. Squeeze it in a cloth: it shoul
 
 An air-fry mode moves hot air quickly round the potatoes, which crisps the skin faster than a conventional bake. Lay the potatoes on the air fry rack with space between them and turn them once halfway.
 
-Three VATTI ovens air-fry in the oven cavity itself, so a whole tray cooks at once instead of a basket at a time. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) comes with an air fry rack and has a 75 litre cavity. The [VA06](/vatti-magic-series-combi-oven-va06/) combi oven has two air-fry modes, one for root crops and one for meat; use the root crops mode for potatoes. The [VA05](/built-in-combi-oven-va05/) combi oven lists an air-fryer function alongside its baking modes.
+Three VATTI ovens air-fry in the oven cavity itself, so a whole tray cooks at once instead of a basket at a time. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) comes with an air fry rack and has a 75 litre cavity. The [VA06](/vatti-magic-series-combi-oven-va06/) combi oven has two air-fry modes, one for root crops and one for meat; use the root crops mode for potatoes. The [VA05](/built-in-combi-oven-va05/) combi oven lists an air-fryer function alongside its baking modes.
 
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 
 ## Making the cheesy filling
@@ -106,7 +106,7 @@ A good baked potato needs a floury potato, a bare skin and enough time. The chee
 [Explore VATTI ovens](/combi-and-steam-oven-in-malaysia/)'
 WHERE id = 48 AND lang = 'en-MY';
 UPDATE image SET alt = 'Two twice-baked cheesy potatoes with golden melted cheddar and chopped parsley on baking paper.' WHERE id = 511;
-UPDATE recipe SET name = 'Cheesy Baked Potatoes', description = 'Whole potatoes baked until crisp-skinned and fluffy, filled with a cheesy mash and baked again until golden.', prep_minutes = 15, cook_minutes = 70, total_minutes = 85, yield_qty = '4', yield_label = '4 servings', cuisine = 'Western', meal_category = 'Side Dish', calories = NULL, notes = 'In an air-fry mode, bake the potatoes for about 40 to 45 minutes, turning once, then fill and finish as below. Greek yoghurt or cream cheese can replace the sour cream.', appliance_md = '[07559](/vatti-built-in-air-fryer-oven-07559/) built-in air fryer oven, or the [VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, bake or air-fry', keywords = 'baked potato, cheesy baked potato, twice baked potato, baked potato in oven, air fryer baked potato' WHERE id = 13 AND article_id = 48;
+UPDATE recipe SET name = 'Cheesy Baked Potatoes', description = 'Whole potatoes baked until crisp-skinned and fluffy, filled with a cheesy mash and baked again until golden.', prep_minutes = 15, cook_minutes = 70, total_minutes = 85, yield_qty = '4', yield_label = '4 servings', cuisine = 'Western', meal_category = 'Side Dish', calories = NULL, notes = 'In an air-fry mode, bake the potatoes for about 40 to 45 minutes, turning once, then fill and finish as below. Greek yoghurt or cream cheese can replace the sour cream.', appliance_md = '[O7559](/vatti-built-in-air-fryer-oven-07559/) built-in air fryer oven, or the [VA05](/built-in-combi-oven-va05/) or [VA06](/vatti-magic-series-combi-oven-va06/) combi oven, bake or air-fry', keywords = 'baked potato, cheesy baked potato, twice baked potato, baked potato in oven, air fryer baked potato' WHERE id = 13 AND article_id = 48;
 DELETE FROM recipe_ingredient WHERE recipe_id = 13;
 DELETE FROM recipe_step WHERE recipe_id = 13;
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
@@ -159,9 +159,9 @@ Heat the oil in the roasting tray in the oven for 5 minutes first, so the potato
 
 In an air-fry mode, fast-moving hot air crisps the potatoes with about half the oil, and they are ready in roughly 25 minutes. Spread them on the air fry rack or tray in one layer and shake or turn them halfway.
 
-Three VATTI ovens air-fry in the oven cavity itself, so a whole tray cooks at once instead of a basket at a time. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) comes with an air fry rack and has a 75 litre cavity. The [VA06](/vatti-magic-series-combi-oven-va06/) combi oven has two air-fry modes, one for root crops and one for meat; use the root crops mode for potatoes. The [VA05](/built-in-combi-oven-va05/) combi oven lists an air-fryer function alongside its baking modes.
+Three VATTI ovens air-fry in the oven cavity itself, so a whole tray cooks at once instead of a basket at a time. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) comes with an air fry rack and has a 75 litre cavity. The [VA06](/vatti-magic-series-combi-oven-va06/) combi oven has two air-fry modes, one for root crops and one for meat; use the root crops mode for potatoes. The [VA05](/built-in-combi-oven-va05/) combi oven lists an air-fryer function alongside its baking modes.
 
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 
@@ -203,7 +203,7 @@ Parboil, rough up, hot oil, one layer: that is the whole method for crispy roast
 [Explore VATTI ovens](/combi-and-steam-oven-in-malaysia/)'
 WHERE id = 49 AND lang = 'en-MY';
 UPDATE image SET alt = 'Golden, crisp-edged roasted potato cubes in a white baking dish, with a bottle of olive oil and a sprig of rosemary beside it.' WHERE id = 512;
-UPDATE recipe SET name = 'Crispy Roasted Potatoes', description = 'Parboiled potato chunks roughed up and roasted in hot oil until deep golden and crunchy outside, fluffy inside.', prep_minutes = 15, cook_minutes = 40, total_minutes = 55, yield_qty = '4', yield_label = '4 servings', cuisine = 'Western', meal_category = 'Side Dish', calories = NULL, notes = 'In an air-fry mode, use 2 tbsp oil and cook for about 25 minutes, shaking halfway. With a fan oven, roast at 200°C.', appliance_md = '[07559](/vatti-built-in-air-fryer-oven-07559/) built-in air fryer oven, or the [VA06](/vatti-magic-series-combi-oven-va06/) (root crops air-fry mode) or [VA05](/built-in-combi-oven-va05/) combi oven', keywords = 'roasted potatoes, crispy roasted potatoes, oven roasted potatoes, air fryer potatoes, roast potatoes recipe' WHERE id = 14 AND article_id = 49;
+UPDATE recipe SET name = 'Crispy Roasted Potatoes', description = 'Parboiled potato chunks roughed up and roasted in hot oil until deep golden and crunchy outside, fluffy inside.', prep_minutes = 15, cook_minutes = 40, total_minutes = 55, yield_qty = '4', yield_label = '4 servings', cuisine = 'Western', meal_category = 'Side Dish', calories = NULL, notes = 'In an air-fry mode, use 2 tbsp oil and cook for about 25 minutes, shaking halfway. With a fan oven, roast at 200°C.', appliance_md = '[O7559](/vatti-built-in-air-fryer-oven-07559/) built-in air fryer oven, or the [VA06](/vatti-magic-series-combi-oven-va06/) (root crops air-fry mode) or [VA05](/built-in-combi-oven-va05/) combi oven', keywords = 'roasted potatoes, crispy roasted potatoes, oven roasted potatoes, air fryer potatoes, roast potatoes recipe' WHERE id = 14 AND article_id = 49;
 DELETE FROM recipe_ingredient WHERE recipe_id = 14;
 DELETE FROM recipe_step WHERE recipe_id = 14;
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
@@ -253,9 +253,9 @@ Scrub and dry the sweet potatoes, prick them a few times, and bake them on a tra
 
 An air-fry mode bakes a sweet potato faster and gives a firmer, slightly crisp skin. Place them on the air fry rack with space between them and turn them once. For sweet potato fries, cut 1 cm batons, toss them in a spoon of oil and a little cornflour, and air-fry in one layer, shaking halfway.
 
-Three VATTI ovens air-fry in the oven cavity itself, so a whole tray cooks at once instead of a basket at a time. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) comes with an air fry rack and has a 75 litre cavity. The [VA06](/vatti-magic-series-combi-oven-va06/) combi oven has two air-fry modes, one for root crops and one for meat; use the root crops mode for potatoes. The [VA05](/built-in-combi-oven-va05/) combi oven lists an air-fryer function alongside its baking modes.
+Three VATTI ovens air-fry in the oven cavity itself, so a whole tray cooks at once instead of a basket at a time. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) comes with an air fry rack and has a 75 litre cavity. The [VA06](/vatti-magic-series-combi-oven-va06/) combi oven has two air-fry modes, one for root crops and one for meat; use the root crops mode for potatoes. The [VA05](/built-in-combi-oven-va05/) combi oven lists an air-fryer function alongside its baking modes.
 
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 
 ## Ways to serve baked sweet potato
@@ -296,7 +296,7 @@ A baked sweet potato needs nothing but heat and time: a lined tray, 200°C and a
 [Explore VATTI ovens](/combi-and-steam-oven-in-malaysia/)'
 WHERE id = 50 AND lang = 'en-MY';
 UPDATE image SET alt = 'Baked orange sweet potatoes split open on a wooden board, the soft flesh fluffed with a fork and topped with melting butter.' WHERE id = 513;
-UPDATE recipe SET name = 'Baked Sweet Potatoes', description = 'Whole sweet potatoes baked until soft and caramelised, split open and finished with butter and salt.', prep_minutes = 5, cook_minutes = 55, total_minutes = 60, yield_qty = '4', yield_label = '4 servings', cuisine = 'Western, Malaysian', meal_category = 'Side Dish', calories = NULL, notes = 'In an air-fry mode, cook for about 35 to 40 minutes, turning once. For 2.5 cm cubes, toss in 1 tbsp oil and roast at 200°C for 25 to 30 minutes.', appliance_md = '[07559](/vatti-built-in-air-fryer-oven-07559/) built-in air fryer oven, or the [VA06](/vatti-magic-series-combi-oven-va06/) (root crops air-fry mode) or [VA05](/built-in-combi-oven-va05/) combi oven', keywords = 'baked sweet potato, how to bake sweet potato, keledek bakar, sweet potato in oven, air fryer sweet potato' WHERE id = 15 AND article_id = 50;
+UPDATE recipe SET name = 'Baked Sweet Potatoes', description = 'Whole sweet potatoes baked until soft and caramelised, split open and finished with butter and salt.', prep_minutes = 5, cook_minutes = 55, total_minutes = 60, yield_qty = '4', yield_label = '4 servings', cuisine = 'Western, Malaysian', meal_category = 'Side Dish', calories = NULL, notes = 'In an air-fry mode, cook for about 35 to 40 minutes, turning once. For 2.5 cm cubes, toss in 1 tbsp oil and roast at 200°C for 25 to 30 minutes.', appliance_md = '[O7559](/vatti-built-in-air-fryer-oven-07559/) built-in air fryer oven, or the [VA06](/vatti-magic-series-combi-oven-va06/) (root crops air-fry mode) or [VA05](/built-in-combi-oven-va05/) combi oven', keywords = 'baked sweet potato, how to bake sweet potato, keledek bakar, sweet potato in oven, air fryer sweet potato' WHERE id = 15 AND article_id = 50;
 DELETE FROM recipe_ingredient WHERE recipe_id = 15;
 DELETE FROM recipe_step WHERE recipe_id = 15;
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
@@ -347,7 +347,7 @@ Roll each piece of dough into a thin rectangle, spread the paste, scatter the sp
 
 Heat a thin film of oil in a flat pan over a medium flame. Fry each pancake for 3 to 4 minutes a side until golden and crisp, pressing it gently. Too high a flame browns the outside before the inner layers cook; too low and the pancake soaks up oil. As soon as it comes off the heat, push the sides in towards the centre with two spatulas. The scrunch breaks the layers apart and makes them flaky.
 
-A gas hob that holds a steady medium flame makes this easy, and a hood on high pulls away the frying smoke. See the [VATTI cooker hobs](/cooker-hob-in-malaysia/) and [kitchen hoods](/kitchen-hood-in-malaysia/). To reheat leftovers, a few minutes in an air-fry mode, as on the [VATTI 07559 oven](/vatti-built-in-air-fryer-oven-07559/), brings back the crunch without more oil.
+A gas hob that holds a steady medium flame makes this easy, and a hood on high pulls away the frying smoke. See the [VATTI cooker hobs](/cooker-hob-in-malaysia/) and [kitchen hoods](/kitchen-hood-in-malaysia/). To reheat leftovers, a few minutes in an air-fry mode, as on the [VATTI O7559 oven](/vatti-built-in-air-fryer-oven-07559/), brings back the crunch without more oil.
 
 ## Dipping sauce and serving
 

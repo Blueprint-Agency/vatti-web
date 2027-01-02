@@ -29,7 +29,7 @@
 --   wok hei 镬气; litres in prose 公升, but L where the English prints L.
 -- * Brand: "VATTI 华帝" on first mention in a field, 华帝 or VATTI after.
 -- * Series names and model codes stay in Latin letters exactly as the English
---   name has them ('Athena 系列', 'Flexi', 'One Tap', 'O7559' vs '07559').
+--   name has them ('Athena 系列', 'Flexi', 'One Tap', 'O7559').
 --
 -- Dropped or reworded on purpose (house rules for the translated editions: no
 -- prices, no running-cost / energy / water-saving claims, no installation
@@ -646,7 +646,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
 
   -- combi and steam oven
   ((SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559'), 'zh-MY',
-   'VATTI 华帝嵌入式空气炸烤箱 07559', '全尺寸烤箱空气炸', NULL),
+   'VATTI 华帝嵌入式空气炸烤箱 O7559', '全尺寸烤箱空气炸', NULL),
   ((SELECT id FROM product WHERE slug = 'built-in-combi-oven-va05'), 'zh-MY',
    '嵌入式蒸烤箱 VA05', '烘焙、蒸汽与空气炸', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06'), 'zh-MY',

@@ -621,7 +621,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
   ((SELECT id FROM product WHERE slug = 'built-in-microwave-m626'), 'ms-MY',
    'Ketuhar Gelombang Mikro Terbina Dalam VATTI M626', 'Memanaskan semula, dengan gril', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559'), 'ms-MY',
-   'Ketuhar Penggoreng Udara Terbina Dalam VATTI 07559', 'Goreng udara pada saiz ketuhar penuh', NULL),
+   'Ketuhar Penggoreng Udara Terbina Dalam VATTI O7559', 'Goreng udara pada saiz ketuhar penuh', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-combi-oven-va06'), 'ms-MY',
    'Ketuhar Kombi Siri Magic VA06', 'Semuanya dalam satu ruang 70L',
    'Lima perkakas dalam satu ruang 70 liter: mengukus, merebus, membakar, menggoreng udara dan membakar stim, dikawal dari skrin sentuh berwarna dengan 68 resipi sedia ada. Dua penyejat tersembunyi memberinya stim sebenar pada tiga tahap kelembapan, dan itulah yang membolehkannya memanggang tanpa mengeringkan makanan dan membakar roti yang naik dengan sempurna. Lebar hadapan 595mm, untuk bukaan 570 hingga 600mm.'),

@@ -42,11 +42,11 @@ Api perlahan yang stabil memudahkan langkah ini; mana-mana [dapur gas VATTI](/ms
 
 Paipkan bulatan 4 cm di atas dulang beralas, 5 cm jarak antara satu sama lain, dan licinkan puncaknya dengan jari yang dibasahkan. Bakar pada 200°C api atas dan bawah selama 15 minit supaya air dalam doh menjadi wap dan mengembangkan puff, kemudian turunkan ke 180°C selama 15 hingga 20 minit untuk mengeringkan kulitnya. Jangan buka pintu dalam 25 minit pertama. Apabila perang keemasan, matikan ketuhar, cucuk lubang kecil di tepi setiap puff dan biarkan dalam ketuhar dengan pintu sedikit terbuka selama 10 minit supaya kering.
 
-Ketuhar kombi [VATTI VA05](/built-in-combi-oven-va05/) dan [VA06](/vatti-magic-series-combi-oven-va06/) menyenaraikan kawalan suhu berasingan untuk elemen atas dan bawah: berguna jika bahagian atas cepat perang sebelum puff habis naik. [VATTI 07559](/vatti-built-in-air-fryer-oven-07559/) mempunyai sembilan fungsi membakar dalam ruang 75 liter, cukup untuk dua dulang puff sekali gus.
+Ketuhar kombi [VATTI VA05](/built-in-combi-oven-va05/) dan [VA06](/vatti-magic-series-combi-oven-va06/) menyenaraikan kawalan suhu berasingan untuk elemen atas dan bawah: berguna jika bahagian atas cepat perang sebelum puff habis naik. [VATTI O7559](/vatti-built-in-air-fryer-oven-07559/) mempunyai sembilan fungsi membakar dalam ruang 75 liter, cukup untuk dua dulang puff sekali gus.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Inti kastard
 
@@ -90,7 +90,7 @@ Cream puff yang baik bergantung pada doh yang kering, ketuhar yang panas dan pin
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (138, (SELECT id FROM blog_category WHERE slug = 'recipe'), 1);
 
 INSERT INTO recipe (id, article_id, position, name, description, prep_minutes, cook_minutes, total_minutes, yield_qty, yield_label, cuisine, meal_category, calories, notes, hero_image_id, appliance_md, keywords) VALUES
-  (28, 138, 1, 'Cream Puff Inti Kastard', 'Kulit pastri choux yang rangup dan berongga, diisi krim pastri kastard vanila yang lembut.', 40, 35, 75, '20', '20 biji cream puff', 'Perancis, kedai roti Malaysia', 'Pencuci Mulut', NULL, 'Sejukkan kastard sekurang-kurangnya 2 jam sebelum mengisi. Untuk inti lebih ringan, gaulkan 200 ml krim putar ke dalam kastard sejuk. Isi puff hanya apabila ia sejuk sepenuhnya.', 414, 'Ketuhar kombi [VA05](/built-in-combi-oven-va05/) atau [VA06](/vatti-magic-series-combi-oven-va06/), atau ketuhar terbina dalam [07559](/vatti-built-in-air-fryer-oven-07559/), api atas dan bawah', 'resepi cream puff, cream puff kastard, inti kastard cream puff, pastri choux, cream puff mudah');
+  (28, 138, 1, 'Cream Puff Inti Kastard', 'Kulit pastri choux yang rangup dan berongga, diisi krim pastri kastard vanila yang lembut.', 40, 35, 75, '20', '20 biji cream puff', 'Perancis, kedai roti Malaysia', 'Pencuci Mulut', NULL, 'Sejukkan kastard sekurang-kurangnya 2 jam sebelum mengisi. Untuk inti lebih ringan, gaulkan 200 ml krim putar ke dalam kastard sejuk. Isi puff hanya apabila ia sejuk sepenuhnya.', 414, 'Ketuhar kombi [VA05](/built-in-combi-oven-va05/) atau [VA06](/vatti-magic-series-combi-oven-va06/), atau ketuhar terbina dalam [O7559](/vatti-built-in-air-fryer-oven-07559/), api atas dan bawah', 'resepi cream puff, cream puff kastard, inti kastard cream puff, pastri choux, cream puff mudah');
 
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
   (28, 1, 'Doh choux: 125 ml air'),

@@ -49,11 +49,11 @@ VALUES (141, 'simple-chicken-lasagna-recipe', 'recipe/simple-chicken-lasagna-rec
 
 烤盘盖上锡纸，用上下火190°C烤25分钟，让面片在锡纸下的蒸汽里软化。揭开锡纸再烤15至20分钟，直到边缘冒泡、表面金黄。想要表面更焦香，最后用上火或烧烤功能烤3至5分钟。
 
-能分开设定上下火的烤箱，做这最后一步特别方便：[VATTI VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机都有上下管独立控温，可以让上火把芝士焗香，下火保持稳定。[VATTI 07559](/vatti-built-in-air-fryer-oven-07559/) 有75升大容量，放大号千层面烤盘也绰绰有余。
+能分开设定上下火的烤箱，做这最后一步特别方便：[VATTI VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机都有上下管独立控温，可以让上火把芝士焗香，下火保持稳定。[VATTI O7559](/vatti-built-in-air-fryer-oven-07559/) 有75升大容量，放大号千层面烤盘也绰绰有余。
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## 搭配建议
 
@@ -93,7 +93,7 @@ VALUES (141, 'simple-chicken-lasagna-recipe', 'recipe/simple-chicken-lasagna-rec
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (141, (SELECT id FROM blog_category WHERE slug = 'recipe'), 1);
 
 INSERT INTO recipe (id, article_id, position, name, description, prep_minutes, cook_minutes, total_minutes, yield_qty, yield_label, cuisine, meal_category, calories, notes, hero_image_id, appliance_md, keywords) VALUES
-  (31, 141, 1, '简易鸡肉千层面', '面片、番茄鸡肉酱、奶香白酱和马苏里拉芝士层层叠起，焗到金黄冒泡。', 30, 45, 75, '6-8', '6至8人份', '意式', '主菜', NULL, '切之前静置15分钟。如要提前准备，铺好后冷藏最多一天，烘烤时间多加10分钟。', 514, '[VA05](/built-in-combi-oven-va05/) 或 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机，或 [07559](/vatti-built-in-air-fryer-oven-07559/) 嵌入式烤箱，上下火', '鸡肉千层面, 千层面做法, 焗千层面, 白酱千层面, lasagna');
+  (31, 141, 1, '简易鸡肉千层面', '面片、番茄鸡肉酱、奶香白酱和马苏里拉芝士层层叠起，焗到金黄冒泡。', 30, 45, 75, '6-8', '6至8人份', '意式', '主菜', NULL, '切之前静置15分钟。如要提前准备，铺好后冷藏最多一天，烘烤时间多加10分钟。', 514, '[VA05](/built-in-combi-oven-va05/) 或 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机，或 [O7559](/vatti-built-in-air-fryer-oven-07559/) 嵌入式烤箱，上下火', '鸡肉千层面, 千层面做法, 焗千层面, 白酱千层面, lasagna');
 
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
   (31, 1, '鸡肉酱：食油2汤匙'),

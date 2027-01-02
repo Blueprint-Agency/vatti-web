@@ -1666,7 +1666,7 @@ INSERT INTO product_dimension (product_id, position, section, label, value, note
 SELECT id, 5, 'installation', 'Cabinet column', '60 cm built-in', 'a cabinet at least 600 mm wide on the outside' FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
-SELECT id, 1, 'What size cabinet does the 07559 need?',
+SELECT id, 1, 'What size cabinet does the O7559 need?',
   'An opening 565 mm wide inside, 590 to 600 mm high and at least 585 mm deep, in a cabinet at least 600 mm wide on the outside. The oven itself is 598 mm wide and 598 mm high at the front, and 577 mm deep: a 555 mm body plus a 22 mm door. That opening is narrower and deeper than the one VATTI''s combi ovens take, so a cabinet made for one of those needs checking first. [Please confirm the cabinet size with us before you build.](https://wa.me/60123366082)'
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_faq (product_id, position, question, answer_md)
@@ -1701,7 +1701,7 @@ SELECT id, 1, 'What size cabinet does the O7549 need?',
   FROM product WHERE slug = 'vatti-built-in-oven-o7549';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Which VATTI oven should I choose?',
-  'The O7549 is the plain convection oven: 75 litres, nine modes. The O755P adds eleven modes, a ceramic cavity, telescopic runners and a soft-close door. The 07559 adds air-frying, and the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) add steam.'
+  'The O7549 is the plain convection oven: 75 litres, nine modes. The O755P adds eleven modes, a ceramic cavity, telescopic runners and a soft-close door. The O7559 adds air-frying, and the [VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) add steam.'
   FROM product WHERE slug = 'vatti-built-in-oven-o7549';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What warranty does the O7549 carry, and where can I buy it?',

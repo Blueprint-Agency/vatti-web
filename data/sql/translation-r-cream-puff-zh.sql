@@ -40,11 +40,11 @@ VALUES (139, 'cream-puff-with-custard-filing-recipe', 'recipe/cream-puff-with-cu
 
 在铺了烘焙纸的烤盘上挤出直径4厘米的面糊，间隔5厘米，用沾水的手指压平尖角。先用上下火200°C烤15分钟，让面糊里的水分变成蒸汽把泡芙撑起来，再转180°C烤15至20分钟把外壳烤干。前25分钟千万不要开炉门。烤到深金黄色后关火，在每颗泡芙侧面戳一个小洞，炉门微开，留在烤箱里10分钟让它干透。
 
-[VATTI VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机都有上下管独立控温：如果泡芙还没膨胀完顶部就先上色，可以把上下火分开设定。[VATTI 07559](/vatti-built-in-air-fryer-oven-07559/) 有九种烘烤功能、75升容量，一次能放两盘泡芙。
+[VATTI VA05](/built-in-combi-oven-va05/) 和 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机都有上下管独立控温：如果泡芙还没膨胀完顶部就先上色，可以把上下火分开设定。[VATTI O7559](/vatti-built-in-air-fryer-oven-07559/) 有九种烘烤功能、75升容量，一次能放两盘泡芙。
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## 卡仕达馅
 
@@ -88,7 +88,7 @@ VALUES (139, 'cream-puff-with-custard-filing-recipe', 'recipe/cream-puff-with-cu
 INSERT INTO article_category (article_id, category_id, is_primary) VALUES (139, (SELECT id FROM blog_category WHERE slug = 'recipe'), 1);
 
 INSERT INTO recipe (id, article_id, position, name, description, prep_minutes, cook_minutes, total_minutes, yield_qty, yield_label, cuisine, meal_category, calories, notes, hero_image_id, appliance_md, keywords) VALUES
-  (29, 139, 1, '卡仕达奶油泡芙', '酥脆空心的泡芙壳，填入顺滑的香草卡仕达酱。', 40, 35, 75, '20', '20颗泡芙', '法式，马来西亚面包店', '甜点', NULL, '卡仕达酱填馅前至少冷藏2小时。想要更轻盈，可拌入200毫升打发鲜奶油。泡芙壳完全放凉后才填馅。', 414, '[VA05](/built-in-combi-oven-va05/) 或 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机，或 [07559](/vatti-built-in-air-fryer-oven-07559/) 嵌入式烤箱，上下火', '泡芙做法, 奶油泡芙, 卡仕达泡芙, 卡仕达酱, 泡芙面糊');
+  (29, 139, 1, '卡仕达奶油泡芙', '酥脆空心的泡芙壳，填入顺滑的香草卡仕达酱。', 40, 35, 75, '20', '20颗泡芙', '法式，马来西亚面包店', '甜点', NULL, '卡仕达酱填馅前至少冷藏2小时。想要更轻盈，可拌入200毫升打发鲜奶油。泡芙壳完全放凉后才填馅。', 414, '[VA05](/built-in-combi-oven-va05/) 或 [VA06](/vatti-magic-series-combi-oven-va06/) 蒸烤一体机，或 [O7559](/vatti-built-in-air-fryer-oven-07559/) 嵌入式烤箱，上下火', '泡芙做法, 奶油泡芙, 卡仕达泡芙, 卡仕达酱, 泡芙面糊');
 
 INSERT INTO recipe_ingredient (recipe_id, position, text) VALUES
   (29, 1, '泡芙面糊：清水125毫升'),

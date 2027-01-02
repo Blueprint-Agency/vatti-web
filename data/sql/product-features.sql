@@ -2270,35 +2270,35 @@ SELECT id, 9, 'banner', NULL, NULL,
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 1, 'banner', NULL, NULL,
   'https://cdn.vattimalaysia.com/2026/08/o7559-hero.webp',
-  'The 07559 air-fryer oven built into a kitchen column', 720, 896
+  'The O7559 air-fryer oven built into a kitchen column', 720, 896
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 2, 'split', 'Air-fry, in a full-size oven',
   'Double wall-mounted M-shaped elements across the top and one at the back: even heat, and the top of the cavity left clear. It air-fries a tray rather than a basket.',
   'https://cdn.vattimalaysia.com/2026/08/o7559-airfry.webp',
-  'The 07559 heating elements, each labelled', 720, 1075
+  'The O7559 heating elements, each labelled', 720, 1075
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 3, 'split', '75 litres',
   'Several dishes and trays at once, which is the reason to give an air fryer a whole cabinet instead of a corner of the worktop.',
   'https://cdn.vattimalaysia.com/2026/08/o7559-capacity.webp',
-  'The 07559 loaded on several levels', 720, 998
+  'The O7559 loaded on several levels', 720, 998
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 4, 'split', 'Nine baking modes',
   'The air-fry programme sits alongside eight conventional ones, so it is an oven that also air-fries rather than an air fryer pretending to be an oven.',
   'https://cdn.vattimalaysia.com/2026/08/o7559-modes.webp',
-  'Eight dishes the 07559 cooks, arranged in a grid', 691, 973
+  'Eight dishes the O7559 cooks, arranged in a grid', 691, 973
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
 SELECT id, 5, 'split', 'The door comes off without tools',
   'Special latches release it, and the glass is three-layer low-E with high heat resistance. Taking the door off is how the inside of the glass gets cleaned.',
   'https://cdn.vattimalaysia.com/2026/08/o7559-door.webp',
-  'The 07559 door being lifted off, its glass layers labelled', 691, 1024
+  'The O7559 door being lifted off, its glass layers labelled', 691, 1024
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
 -- vatti-built-in-oven-o7549 -------------------------------------------------

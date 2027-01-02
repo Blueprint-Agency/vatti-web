@@ -123,11 +123,11 @@ A kitchen at 30°C softens butter and speeds up raising agents, so batters are l
 
 ## Ovens with separate top and bottom control
 
-Most ovens run the top and bottom elements at the same temperature in conventional mode. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens list dual temperature control, so the two can be set apart: useful when a cake browns on top before the base is done. The VA05 has 9 baking and 3 steam functions and the VA06 has 8 baking and 3 steaming modes, both in a 70 litre cavity with 68 auto cooking menus. For baking without steam, the [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in a 75 litre cavity. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
+Most ovens run the top and bottom elements at the same temperature in conventional mode. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens list dual temperature control, so the two can be set apart: useful when a cake browns on top before the base is done. The VA05 has 9 baking and 3 steam functions and the VA06 has 8 baking and 3 steaming modes, both in a 70 litre cavity with 68 auto cooking menus. For baking without steam, the [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in a 75 litre cavity. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Cake oven setting FAQs
 
@@ -254,11 +254,11 @@ Newer ovens add a handful of icons on top of the classic set. These vary more be
 
 - **Meat probe:** a thermometer icon means the oven stops when the probe inside the joint reaches the temperature you set.
 
-Combi ovens carry most of these. The [VATTI VA06](/vatti-magic-series-combi-oven-va06/) has 8 baking modes, 3 steaming modes, 2 air-fryer modes and 3 stew modes in a 70 litre cavity. The [VATTI VA05](/built-in-combi-oven-va05/) has 9 baking and 3 steam functions, an air-fryer function and a meat probe. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in 75 litres, including air fry. See the full range on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
+Combi ovens carry most of these. The [VATTI VA06](/vatti-magic-series-combi-oven-va06/) has 8 baking modes, 3 steaming modes, 2 air-fryer modes and 3 stew modes in a 70 litre cavity. The [VATTI VA05](/built-in-combi-oven-va05/) has 9 baking and 3 steam functions, an air-fryer function and a meat probe. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in 75 litres, including air fry. See the full range on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
 
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Cleaning and safety symbols
 
@@ -409,11 +409,11 @@ For a map of every icon on the dial, not just the baking ones, see [oven symbols
 
 ## Baking symbols on a VATTI oven
 
-A VATTI spec sheet counts an oven''s modes rather than drawing them, and each model''s manual shows its icons. The [VATTI VA06](/vatti-magic-series-combi-oven-va06/) has 8 baking modes and 3 steaming modes, and the [VA05](/built-in-combi-oven-va05/) has 9 baking and 3 steam functions, both with 68 auto cooking menus that choose the mode and time for you. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions, one of them air fry. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
+A VATTI spec sheet counts an oven''s modes rather than drawing them, and each model''s manual shows its icons. The [VATTI VA06](/vatti-magic-series-combi-oven-va06/) has 8 baking modes and 3 steaming modes, and the [VA05](/built-in-combi-oven-va05/) has 9 baking and 3 steam functions, both with 68 auto cooking menus that choose the mode and time for you. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions, one of them air fry. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
 
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Oven symbol for baking FAQs
 
@@ -525,11 +525,11 @@ For the full settings by cake type, see our guide to the [best oven setting for 
 
 ## Preheating in a combi oven or built-in oven
 
-A combi oven''s auto menus include the preheat in the programme, so you choose the dish and the oven sets the mode, temperature and timing. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens carry 68 auto cooking menus each in a 70 litre cavity, with steam modes alongside the baking modes. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in a 75 litre cavity. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/). Whichever you use, the steps above still apply for manual baking: right mode, full preheat, door shut.
+A combi oven''s auto menus include the preheat in the programme, so you choose the dish and the oven sets the mode, temperature and timing. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens carry 68 auto cooking menus each in a 70 litre cavity, with steam modes alongside the baking modes. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in a 75 litre cavity. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/). Whichever you use, the steps above still apply for manual baking: right mode, full preheat, door shut.
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Oven preheating FAQs
 
@@ -634,11 +634,11 @@ For frozen pizza, fan mode works reliably. Frozen pizza is partly cooked already
 
 ## Ovens with separate top and bottom control
 
-Some ovens let you set the top and bottom elements to different temperatures, so the base can run hotter than the toppings. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens both list dual temperature control, in a 70 litre cavity with 68 auto cooking menus; the VA06 also lists steam bake as a combination function, for doughs that benefit from steam early in the bake. The [VATTI 07559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in a 75 litre cavity. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
+Some ovens let you set the top and bottom elements to different temperatures, so the base can run hotter than the toppings. The [VATTI VA05](/built-in-combi-oven-va05/) and [VA06](/vatti-magic-series-combi-oven-va06/) combi ovens both list dual temperature control, in a 70 litre cavity with 68 auto cooking menus; the VA06 also lists steam bake as a combination function, for doughs that benefit from steam early in the bake. The [VATTI O7559 built-in air fryer oven](/vatti-built-in-air-fryer-oven-07559/) has 9 baking functions in a 75 litre cavity. All three are on our [combi and steam oven page](/combi-and-steam-oven-in-malaysia/).
 
 [![VATTI VA05 combi oven](https://cdn.vattimalaysia.com/2026/08/built-in-combi-oven-va05-front.webp)](/built-in-combi-oven-va05/)
 [![VATTI VA06 combi oven](https://cdn.vattimalaysia.com/2026/08/vatti-magic-series-combi-oven-va06-front.webp)](/vatti-magic-series-combi-oven-va06/)
-[![VATTI 07559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
+[![VATTI O7559 built-in air fryer oven](https://cdn.vattimalaysia.com/2024/08/Built-in-air-fryer-oven-07559-product-photo.webp)](/vatti-built-in-air-fryer-oven-07559/)
 
 ## Pizza oven setting FAQs
 
