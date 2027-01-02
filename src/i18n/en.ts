@@ -150,7 +150,7 @@ export const en = {
       ingredients: "Ingredients",
       method: "Method",
       note: "Note",
-      appliance: "Cooked in",
+      appliance: "Suitable for",
     },
   },
 

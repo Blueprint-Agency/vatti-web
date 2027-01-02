@@ -639,7 +639,7 @@ CREATE TABLE recipe (
   hero_image_id INTEGER REFERENCES image(id),
   -- The VATTI appliance the method is written for, as one line of inline
   -- markdown with links: '[VA05](/built-in-combi-oven-va05/) or [VA06](/…/)
-  -- combi oven, high steam'. Shown on the card as "Cooked in" and, stripped of
+  -- combi oven, high steam'. Shown on the card as "Suitable for" and, stripped of
   -- links, as the Recipe node's `tool`. NULL on the generic recipes that name
   -- no appliance; the card and the schema leave it out.
   appliance_md  TEXT,
