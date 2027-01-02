@@ -1944,49 +1944,42 @@ SELECT id, 3, 'split', 'Which means it wipes flat',
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 4, 'split', 'And it gives back the drawer',
-  'Folded down the hob sits shallow, so the drawer beneath it is a drawer rather than a cupboard built around a gas box.',
-  'https://cdn.vattimalaysia.com/2026/08/c861g-save-space.webp',
-  'A drawer under the C861G, open and usable', 478, 274
-  FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
-
-INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 5, 'split', 'Oxygen from three sides',
+SELECT id, 4, 'split', 'Oxygen from three sides',
   'Multiple suspension O2 injection: air is fed to the flame from around the burner rather than only underneath it, which is what keeps combustion clean in a hob that folds.',
   'https://cdn.vattimalaysia.com/2026/08/c861g-oxygen.webp',
   'The C861G burner mount and its air paths', 478, 360
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 6, 'split', '4.8 kW, in seven gears',
+SELECT id, 5, 'split', '4.8 kW, in seven gears',
   '65% thermal efficiency, first-class energy band, and seven steps of flame rather than a smooth sweep: stir-fry, deep fry, boil, steam, stew, grill and keep warm, each a position you can find by feel.',
   'https://cdn.vattimalaysia.com/2026/08/c861g-power.webp',
   'A wok over the C861G beside its seven cooking positions', 1040, 446
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 7, 'split', 'It reads the pot',
+SELECT id, 6, 'split', 'It reads the pot',
   'A sensor watches what is in the pan: cold contents get the highest setting, and as they come up to temperature the flame comes down. The three panels are that sequence.',
   'https://cdn.vattimalaysia.com/2026/08/c861g-sensor.webp',
   'The same pot at three temperatures, each with the sensor response captioned', 1040, 518
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 8, 'split', 'Left and right, managed separately',
+SELECT id, 7, 'split', 'Left and right, managed separately',
   'Assisted cooking on both zones, each holding its own set temperature against the actual one, with overflow and burn-dry detection watching the pot.',
   'https://cdn.vattimalaysia.com/2026/08/c861g-management.webp',
   'The C861G temperature trace beside a boiling and a dry pot', 1040, 446
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 9, 'split', 'Three protections on the left burner',
+SELECT id, 8, 'split', 'Three protections on the left burner',
   'A temperature probe in the left burner watches for the three ways a hob starts a fire: an empty pot, a dry burn and oil past its point. Each cuts the flame and says why.',
   'https://cdn.vattimalaysia.com/2026/08/c861g-temperature.webp',
   'The C861G protection modes, each labelled', 1040, 504
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 10, 'split', 'A full touch interface',
+SELECT id, 9, 'split', 'A full touch interface',
   'The controls are printed under the glass rather than standing proud of it, so there are no knobs to work around: 360 degrees of flat surface, and nowhere for grease to collect.',
   'https://cdn.vattimalaysia.com/2026/08/c861g-touch.webp',
   'The C861G touch control strip lit under the glass', 1040, 518
@@ -2149,11 +2142,11 @@ SELECT id, 4, 'split', 'The valve closes itself',
 -- the V999 animations were. The Olympic torch imagery is VATTI's own story
 -- about this burner and stays as the picture it is.
 
-INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
+-- No picture since 2 January 2027: m822g-microflame has "3.5KW" printed in it, and the
+-- plate is 3.8 kW (manual, PDF pp. 6 and 11; catalogue p.12). The file stays on R2.
+INSERT INTO product_feature (product_id, position, layout, title, body_md)
 SELECT id, 1, 'split', 'Micro-flame combustion',
-  'Nearly ten thousand precision fire holes across the plate instead of a ring of jets: 3.5 kW that reaches 1,000°C, with the heat spread evenly rather than concentrated in a circle.',
-  'https://cdn.vattimalaysia.com/2026/08/m822g-microflame.webp',
-  'The M822G micro-flame plate glowing red', 1280, 562
+  'Nearly ten thousand precision fire holes across the plate instead of a ring of jets: 3.8 kW that reaches 1,000°C, with the heat spread evenly rather than concentrated in a circle.'
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
@@ -2170,11 +2163,13 @@ SELECT id, 3, 'split', 'It was a torch first',
   'The Beijing Olympic torch beside the M822G burner', 1280, 518
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 
+-- m822g-partition showed the open flame on the left; the M822G has it on the right
+-- (manual, PDF p.11), so this is the hob's own photograph.
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)
-SELECT id, 4, 'split', 'Steam on the left, stir-fry on the right',
-  'The two sides are partitioned rather than identical: one burner is set up to hold a steady steam or simmer, the other to take a wok hard. Most cooking is both at once.',
-  'https://cdn.vattimalaysia.com/2026/08/m822g-partition.webp',
-  'A steamer and a wok going together on the M822G', 1280, 490
+SELECT id, 4, 'split', 'Infrared burner on the left, open burner on the right',
+  'The left side is an infrared wok burner, 3.8 kW. The right side is an open wok burner, 4.5 kW.',
+  'https://cdn.vattimalaysia.com/2025/03/Vatti-Olympic-Hob-M822G-photo-1.webp',
+  'The M822G at an angle, infrared burner on the left and open burner on the right', 1080, 608
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 
 INSERT INTO product_feature (product_id, position, layout, title, body_md, image_url, image_alt, image_w, image_h)

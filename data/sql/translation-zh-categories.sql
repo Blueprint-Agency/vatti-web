@@ -636,7 +636,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    'VATTI 华帝三头煤气炉 C830G', '三个炉头，家庭烹饪', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g'), 'zh-MY',
    'Magic 系列煤气炉 C861G', '四种烹饪模式，翻转炉头',
-   '炉头可以折起来的煤气炉。专利 90 度翻转炉头在不煮食时竖起，台面一抹就平整干净，下方的抽屉也照样能当抽屉用。4.8 kW 火力、65% 热效率，七档触感调节，配备锅具感应器，左炉头另有三重保护。'),
+   '炉头可以折起来的煤气炉。专利 90 度翻转炉头在不煮食时竖起，台面一抹就平整干净。4.8 kW 火力、65% 热效率，七档触感调节，配备锅具感应器，左炉头另有三重保护。'),
   ((SELECT id FROM product WHERE slug = 'ceramic-cooker-hob-er3601t'), 'zh-MY',
    'VATTI 华帝电陶炉 ER3601T', '三个电陶炉区，无明火', NULL),
   ((SELECT id FROM product WHERE slug = 'ceramic-cooker-hob-er5902t'), 'zh-MY',

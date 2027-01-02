@@ -114,7 +114,7 @@ Yes, for the reason above: more of the heat reaches the pan. The saving depends 
 
 Stay with open flame, or take a hob that has both, if most of your cooking is slow simmering, if you often boil over, or if the budget is tight.
 
-The hob that settles this for most Malaysian kitchens is the two-sided one: one infrared plate for the wok and one open burner for the pot of soup. VATTI builds the [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/) that way, with the 3.8 kW plate burner on the left and a 4.5 kW open burner on the right, on a tempered glass top with a safety valve on both.
+The hob that settles this for most Malaysian kitchens is the two-sided one: one infrared plate and one open burner. VATTI builds the [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/) that way, with the 3.8 kW plate burner on the left and a 4.5 kW open burner on the right, on a tempered glass top with a safety valve on both.
 
 ## Infrared gas stove FAQs
 
@@ -244,7 +244,7 @@ Ports blocked by a spill, or the plate wet. Let it cool, brush it clean, dry it,
 At the plate surface, yes, around 1,000°C. At the pan, it depends on the burner''s rating; the practical difference is that more of the infrared burner''s heat reaches the pan.
 
 **Which VATTI hob has both?**
-The [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/): a 3.8 kW infrared plate on the left and a 4.5 kW open burner on the right, partitioned so one can steam while the other stir-fries.
+The [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/): a 3.8 kW infrared plate on the left and a 4.5 kW open burner on the right.
 
 ## Final thoughts
 
@@ -425,7 +425,7 @@ The plate is the only part that needs care, and the two rules are: never while i
 
 ## VATTI''s version of the burner
 
-VATTI calls its plate burner micro-flame combustion. It was first built for the Beijing Olympic torch, which had to stay lit in 65 km/h wind and 55 mm of rain an hour, and the same combustion design now sits on the left side of the [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/): a 3.8 kW plate that reaches 1,000°C, beside a 4.5 kW open burner on the right for the pot. The two sides are partitioned so a wok on one does not disturb a simmer on the other, and the safety valve closes the gas on either if its flame goes out.
+VATTI calls its plate burner micro-flame combustion. It was first built for the Beijing Olympic torch, which had to stay lit in 65 km/h wind and 55 mm of rain an hour, and the same combustion design now sits on the left side of the [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/): a 3.8 kW plate that reaches 1,000°C, beside a 4.5 kW open burner on the right. The safety valve closes the gas on either if its flame goes out.
 
 ## Infrared gas burner FAQs
 

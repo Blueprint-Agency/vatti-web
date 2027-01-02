@@ -612,7 +612,7 @@ INSERT INTO product_i18n (product_id, lang, name, best_for, intro_md) VALUES
    'Dapur Gas Flexi VATTI C836G', 'Tungku paling cekap di sini', NULL),
   ((SELECT id FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g'), 'ms-MY',
    'Dapur Gas Siri Magic C861G', 'Empat mod memasak, tungku boleh lipat',
-   'Dapur gas yang tungkunya boleh dilipat. Kepala tungku boleh balik 90 darjah yang dipatenkan berdiri tegak apabila anda tidak memasak, jadi permukaannya boleh dilap rata dan laci di bawahnya kekal sebagai laci. 4.8 kW pada kecekapan terma 65% dalam tujuh gear sentuhan, dengan sensor yang mengesan periuk dan tiga perlindungan pada tungku kiri.'),
+   'Dapur gas yang tungkunya boleh dilipat. Kepala tungku boleh balik 90 darjah yang dipatenkan berdiri tegak apabila anda tidak memasak, jadi permukaannya boleh dilap rata. 4.8 kW pada kecekapan terma 65% dalam tujuh gear sentuhan, dengan sensor yang mengesan periuk dan tiga perlindungan pada tungku kiri.'),
   ((SELECT id FROM product WHERE slug = 'vatti-oylimpic-hob-m822g'), 'ms-MY',
    'Dapur Gas Olympic VATTI M822G', 'Tungku tembaga, penyokong besi tuang', NULL),
   -- ketuhar kombi

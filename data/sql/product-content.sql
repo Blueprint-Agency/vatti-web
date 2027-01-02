@@ -1406,7 +1406,7 @@ SELECT id, 5, 'How much is the C823G and where can I buy it?',
 -- vatti-magic-series-cooker-hob-c861g ---------------------------------------
 
 UPDATE product SET intro_md =
-  'The hob whose burners fold up. A patented 90 degree reversible burner head stands vertical when you are not cooking, so the top wipes flat and the drawer underneath stays a drawer. 4.8 kW at 65% thermal efficiency in seven tactile gears, with a sensor that reads the pot and three protections on the left burner.'
+  'The hob whose burners fold up. A patented 90 degree reversible burner head stands vertical when you are not cooking, so the top wipes flat. 4.8 kW at 65% thermal efficiency in seven tactile gears, with a sensor that reads the pot and three protections on the left burner.'
   WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -1422,7 +1422,7 @@ SELECT id, 5, 'product', 'Patent', 'ZL201921462957.2', 'the reversible burner he
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What does the flip-up burner actually do?',
-  'The burner head turns 90 degrees and stands vertical when the hob is off. Two things follow: the glass top wipes flat with no burner ring to clean around, and the shallow body leaves the drawer under the counter usable. It is patented, ZL201921462957.2.'
+  'The burner head turns 90 degrees and stands vertical when the hob is off, so the glass top wipes flat with no burner ring to clean around. It is patented, ZL201921462957.2.'
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'What cut-out does the C861G need?',
@@ -1578,11 +1578,11 @@ SELECT id, 4, 'What warranty does the C821G carry, and where can I buy it?',
 -- vatti-oylimpic-hob-m822g --------------------------------------------------
 
 UPDATE product SET intro_md =
-  'The hob built on the burner VATTI made for the Beijing Olympic torch: nearly ten thousand precision fire holes across an angled plate instead of a ring of jets, 3.5 kW reaching 1,000°C, with the heat spread evenly rather than ringed. The two sides are partitioned, one for a steady steam and one for a wok, and the safety valve closes the gas on an accidental shutdown.'
+  'The hob built on the burner VATTI made for the Beijing Olympic torch: nearly ten thousand precision fire holes across an angled plate instead of a ring of jets, 3.8 kW reaching 1,000°C, with the heat spread evenly rather than ringed. This infrared wok burner is on the left, and an open 4.5 kW wok burner is on the right. The safety valve closes the gas on an accidental shutdown.'
   WHERE slug = 'vatti-oylimpic-hob-m822g';
 
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
-SELECT id, 1, 'product', 'Burners', 'Two', 'partitioned, left and right' FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
+SELECT id, 1, 'product', 'Burners', 'Two', 'infrared on the left, open on the right' FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
 SELECT id, 2, 'product', 'Power', '4.5 kW and 3.8 kW', 'the open burner on the right and the infrared plate on the left, as the spec sheet gives them' FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 INSERT INTO product_dimension (product_id, position, section, label, value, note)
@@ -1592,7 +1592,7 @@ SELECT id, 4, 'product', 'Panel', 'Tempered glass', 'high temperature and impact
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What is micro-flame combustion?',
-  'Instead of a ring of gas jets, the burner plate carries nearly ten thousand tiny holes at a 13.6 degree angle. The flame is spread across the whole plate rather than concentrated in a circle, which is why 3.5 kW reaches 1,000°C at the surface without a hot ring and a cold middle.'
+  'Instead of a ring of gas jets, the burner plate carries nearly ten thousand tiny holes at a 13.6 degree angle. The flame is spread across the whole plate rather than concentrated in a circle, which is why 3.8 kW reaches 1,000°C at the surface without a hot ring and a cold middle.'
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'What does the Olympic torch have to do with it?',

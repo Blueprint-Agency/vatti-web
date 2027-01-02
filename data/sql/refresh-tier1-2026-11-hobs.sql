@@ -133,7 +133,7 @@ It puts more of the heat from the same gas into the pan, for the reason above. H
 
 Stay with open flame, or take a hob that has both, if most of your cooking is slow simmering or you often boil over.
 
-The hob that settles this for most Malaysian kitchens is the two-sided one: one infrared plate for the wok and one open burner for the pot of soup. The VATTI [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/) is built that way: a 3.8 kW plate burner on the left that reaches up to 1,000°C, and a 4.5 kW brass burner on the right, on black tempered glass with a cast iron stand, a safety device and a child lock control knob.
+The hob that settles this for most Malaysian kitchens is the two-sided one: one infrared plate and one open burner. The VATTI [Olympic Hob M822G](/vatti-oylimpic-hob-m822g/) is built that way: a 3.8 kW plate burner on the left that reaches up to 1,000°C, and a 4.5 kW brass burner on the right, on black tempered glass with a cast iron stand, a safety device and a child lock control knob.
 
 [![VATTI M822G gas hob](https://cdn.vattimalaysia.com/2026/08/vatti-oylimpic-hob-m822g-front.webp)](/vatti-oylimpic-hob-m822g/)
 
