@@ -66,10 +66,10 @@ Every VATTI cooker hood is 895 to 898 mm wide, so the question is only how much 
 | [ER5902T](/ceramic-cooker-hob-er5902t/) | Ceramic, 5 zones | 900 mm | 700 to 2,200 W per zone | Same 90 cm size (hob 4 mm wider) |
 | [C836G](/vatti-flexi-hob-c836g/) | Gas, 2 burners | 860 mm | 5.5 kW | Hood 36 mm wider |
 | [C861G](/vatti-magic-series-cooker-hob-c861g/) | Gas, 2 burners | 820 mm | 4.8 kW | Hood 76 mm wider |
+| [M822G](/vatti-oylimpic-hob-m822g/) | Gas and infrared | 800 mm | 4.5 kW, plus 3.8 kW infrared | Hood 96 mm wider |
 | [C720S](/professional-series-c720s/) | Gas, 3 burners | 780 mm | 5.2 kW | Hood 116 mm wider |
 | [C822G](/vatti-flexi-hob-c822g/) | Gas, 2 burners | 780 mm | 5.2 kW | Hood 116 mm wider |
 | [C835G](/vatti-ai-hob-c835g/) | Gas, 2 burners | 780 mm | 4.5 kW | Hood 116 mm wider |
-| [M822G](/vatti-oylimpic-hob-m822g/) | Gas and infrared | 780 mm | 4.5 kW, plus 3.8 kW infrared | Hood 116 mm wider |
 | [C821G](/professional-series-c821g/) | Gas, 2 burners | 750 mm | 4.8 kW | Hood 146 mm wider |
 | [C823G](/vatti-flexi-hob-c823g/) | Gas, 2 burners | 750 mm | 4.8 kW | Hood 146 mm wider |
 | [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) | Induction and ceramic | 750 mm | 2,000 / 2,300 W induction | Hood 146 mm wider |

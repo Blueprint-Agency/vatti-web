@@ -47,10 +47,10 @@ Setiap cooker hood VATTI selebar 895 hingga 898 mm, jadi soalannya cuma berapa b
 | [ER5902T](/ceramic-cooker-hob-er5902t/) | Seramik, 5 zon | 900 mm | 700 hingga 2,200 W setiap zon | Saiz 90 cm yang sama (hob 4 mm lebih lebar) |
 | [C836G](/vatti-flexi-hob-c836g/) | Gas, 2 tungku | 860 mm | 5.5 kW | Hood 36 mm lebih lebar |
 | [C861G](/vatti-magic-series-cooker-hob-c861g/) | Gas, 2 tungku | 820 mm | 4.8 kW | Hood 76 mm lebih lebar |
+| [M822G](/vatti-oylimpic-hob-m822g/) | Gas dan inframerah | 800 mm | 4.5 kW, serta 3.8 kW inframerah | Hood 96 mm lebih lebar |
 | [C720S](/professional-series-c720s/) | Gas, 3 tungku | 780 mm | 5.2 kW | Hood 116 mm lebih lebar |
 | [C822G](/vatti-flexi-hob-c822g/) | Gas, 2 tungku | 780 mm | 5.2 kW | Hood 116 mm lebih lebar |
 | [C835G](/vatti-ai-hob-c835g/) | Gas, 2 tungku | 780 mm | 4.5 kW | Hood 116 mm lebih lebar |
-| [M822G](/vatti-oylimpic-hob-m822g/) | Gas dan inframerah | 780 mm | 4.5 kW, serta 3.8 kW inframerah | Hood 116 mm lebih lebar |
 | [C821G](/professional-series-c821g/) | Gas, 2 tungku | 750 mm | 4.8 kW | Hood 146 mm lebih lebar |
 | [C823G](/vatti-flexi-hob-c823g/) | Gas, 2 tungku | 750 mm | 4.8 kW | Hood 146 mm lebih lebar |
 | [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) | Induksi dan seramik | 750 mm | 2,000 / 2,300 W induksi | Hood 146 mm lebih lebar |

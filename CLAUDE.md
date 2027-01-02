@@ -226,9 +226,9 @@ anything still open in the commit message under **Open** for the owner.
   `db:check` verifies) and the metadata columns on `product_video`. The template renders whichever
   of them a product has. **All 39 published products are done.** Nothing is left on the caption
   stack; `product_image.caption_md` is now a transcription record rather than a rendering source.
-  Five products have no dimension figures because VATTI publishes none for them (V936, C830G,
-  C861G, C835G, M822G, ER3601T, ER5902T, M626 and the O7549 among them state only what their own
-  panels state) and their FAQ says so rather than borrowing another model's numbers. One hood, V936, has no published
+  Every published product has its own figures, from the 2026 catalogue's drawings (pp. 20 to 22) or its
+  manual. Check both, as page images, before writing that VATTI publishes none, and never borrow another
+  model's numbers. The retired O7549 states only what its panels state. One retired hood, V936, has no published
   dimension drawing and therefore no `product_dimension` rows: the table and the fit checker stay
   off that page rather than being filled with a guess.
 - **Cutting the picture out of a composite is a manifest, not a script.** Boxes live in

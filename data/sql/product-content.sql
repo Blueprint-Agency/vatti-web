@@ -1236,7 +1236,7 @@ SELECT id, 5, 'product', 'Safety', 'Flame failure device', 'thermocouple, per bu
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What is a "free die-cut size" fit, and will it fit my counter?',
-  'It means the base is not fixed to one cut-out size: the hob is designed to sit over a range of existing openings rather than one exact hole, so replacing an older hob usually does not mean re-cutting stone. VATTI publishes no millimetre range for this model, so have your dealer measure the opening before ordering. The [C836G](/vatti-flexi-hob-c836g/) states its range outright: 650 to 710 mm by 350 to 400 mm.'
+  'It means the base is not fixed to one cut-out size: the hob is designed to sit over a range of existing openings rather than one exact hole, so replacing an older hob usually does not mean re-cutting stone. The cut-out is 650 to 710 mm wide and 350 to 400 mm deep. Ask your dealer to measure the opening before you order.'
   FROM product WHERE slug = 'vatti-flexi-hob-c822g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Is 5.2 kW enough for wok cooking?',
@@ -1337,7 +1337,7 @@ SELECT id, 5, 'product', 'Panel', 'Three-layer tempered glass', 'explosion-proof
 
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 1, 'What cut-out does the C830G need?',
-  'VATTI publishes neither a drawing nor a specification panel for this model, so we have not put a figure on the page. It is a three-burner hob and therefore wider than the two-burner models; have your dealer measure the opening before ordering. The [C823G](/vatti-flexi-hob-c823g/) and [C836G](/vatti-flexi-hob-c836g/) both state their ranges outright.'
+  'The cut-out is 700 mm wide and 400 mm deep. Ask your dealer to measure the opening before you order. The C830G is a three-burner hob, so it is wider than the two-burner models.'
   FROM product WHERE slug = 'vatti-3-burner-gas-hob-c830g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'Is three burners better than two?',
@@ -1426,7 +1426,7 @@ SELECT id, 1, 'What does the flip-up burner actually do?',
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'What cut-out does the C861G need?',
-  'VATTI publishes no drawing or specification panel for this model, so we have not put a figure on the page. Because of the folding mechanism the body is unusually shallow; have your dealer measure both the opening and the cabinet depth before ordering.'
+  'The cut-out is 700 mm wide and 400 mm deep. Ask your dealer to measure the opening before you order. Have them measure the cabinet depth as well.'
   FROM product WHERE slug = 'vatti-magic-series-cooker-hob-c861g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'Is 4.8 kW enough for wok cooking?',
@@ -1468,7 +1468,7 @@ SELECT id, 1, 'What makes the C835G an "AI" hob?',
   FROM product WHERE slug = 'vatti-ai-hob-c835g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 2, 'What cut-out does the C835G need?',
-  'VATTI publishes no drawing or specification panel for this model, so there is no figure on this page to work from. Have your dealer measure the opening before ordering; the [C823G](/vatti-flexi-hob-c823g/) and [C836G](/vatti-flexi-hob-c836g/) both state their ranges outright if a stated fit matters to you.'
+  'The cut-out is 680 mm wide and 350 mm deep. Ask your dealer to measure the opening before you order.'
   FROM product WHERE slug = 'vatti-ai-hob-c835g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'How much can the flame be turned down?',
@@ -1600,7 +1600,7 @@ SELECT id, 2, 'What does the Olympic torch have to do with it?',
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 3, 'What cut-out does the M822G need?',
-  'VATTI publishes no drawing or specification panel for this model, so there is no figure on this page. Have your dealer measure the opening before ordering; the [C823G](/vatti-flexi-hob-c823g/) and [C821G](/professional-series-c821g/) both state theirs.'
+  'The cut-out is 680 mm wide and 350 mm deep. Ask your dealer to measure the opening before you order.'
   FROM product WHERE slug = 'vatti-oylimpic-hob-m822g';
 INSERT INTO product_faq (product_id, position, question, answer_md)
 SELECT id, 4, 'What warranty does the M822G carry, and where can I buy it?',

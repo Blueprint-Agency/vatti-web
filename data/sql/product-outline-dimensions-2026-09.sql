@@ -158,10 +158,12 @@ INSERT INTO product_dimension (product_id, position, section, label, value, note
   (19,  9, 'installation', 'Cut-out depth', '350 mm', NULL, NULL, NULL, NULL),
   (19, 10, 'installation', 'Power', '13 amp plug', NULL, NULL, NULL, NULL);
 
--- M822G (id 20) — 4 existing product rows become 3..6
+-- M822G (id 20) — 4 existing product rows become 3..6. Width is the manual's
+-- 800 mm (PDF p.4, the glass panel edge to edge), not the catalogue's 780: owner's
+-- decision, 2027-01-02.
 UPDATE product_dimension SET position = position + 1000 WHERE product_id = 20;
 INSERT INTO product_dimension (product_id, position, section, label, value, note, metric, min_mm, max_mm) VALUES
-  (20, 1, 'product', 'Width', '780 mm', NULL, 'width', 780, 780),
+  (20, 1, 'product', 'Width', '800 mm', NULL, 'width', 800, 800),
   (20, 2, 'product', 'Depth', '450 mm', NULL, NULL, NULL, NULL);
 UPDATE product_dimension SET position = position - 1000 + 2
   WHERE product_id = 20 AND position >= 1000;

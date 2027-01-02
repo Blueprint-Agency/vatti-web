@@ -47,10 +47,10 @@ VALUES (161, 'hood-and-hob', 'buying-guide/hood-and-hob', 'buying-guide',
 | [ER5902T](/ceramic-cooker-hob-er5902t/) | 电陶炉，5 炉区 | 900 mm | 每区 700 至 2,200 W | 同属 90 cm（炉具宽 4 mm） |
 | [C836G](/vatti-flexi-hob-c836g/) | 煤气炉，2 炉头 | 860 mm | 5.5 kW | 抽油烟机宽 36 mm |
 | [C861G](/vatti-magic-series-cooker-hob-c861g/) | 煤气炉，2 炉头 | 820 mm | 4.8 kW | 抽油烟机宽 76 mm |
+| [M822G](/vatti-oylimpic-hob-m822g/) | 煤气炉加红外线 | 800 mm | 4.5 kW，另有 3.8 kW 红外线 | 抽油烟机宽 96 mm |
 | [C720S](/professional-series-c720s/) | 煤气炉，3 炉头 | 780 mm | 5.2 kW | 抽油烟机宽 116 mm |
 | [C822G](/vatti-flexi-hob-c822g/) | 煤气炉，2 炉头 | 780 mm | 5.2 kW | 抽油烟机宽 116 mm |
 | [C835G](/vatti-ai-hob-c835g/) | 煤气炉，2 炉头 | 780 mm | 4.5 kW | 抽油烟机宽 116 mm |
-| [M822G](/vatti-oylimpic-hob-m822g/) | 煤气炉加红外线 | 780 mm | 4.5 kW，另有 3.8 kW 红外线 | 抽油烟机宽 116 mm |
 | [C821G](/professional-series-c821g/) | 煤气炉，2 炉头 | 750 mm | 4.8 kW | 抽油烟机宽 146 mm |
 | [C823G](/vatti-flexi-hob-c823g/) | 煤气炉，2 炉头 | 750 mm | 4.8 kW | 抽油烟机宽 146 mm |
 | [VH-IC9-LA](/vatti-cooker-hob-vh-ic9-la/) | 电磁炉加电陶炉 | 750 mm | 电磁炉区 2,000 / 2,300 W | 抽油烟机宽 146 mm |
