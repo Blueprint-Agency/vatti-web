@@ -5,8 +5,7 @@
 -- in place.
 --
 -- Unchanged on purpose: the slug vatti-built-in-air-fryer-oven-07559 (the live
--- URL, see CLAUDE.md), image URLs and bucket keys, and the FAQ that explains the
--- zero in the address.
+-- URL, see CLAUDE.md), image URLs and bucket keys.
 
 UPDATE product SET
   name = replace(name, '07559', 'O7559'),

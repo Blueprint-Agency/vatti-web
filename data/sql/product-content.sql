@@ -1674,11 +1674,7 @@ SELECT id, 2, 'Does it really air-fry, or is it a fan oven with a label?',
   'It air-fries a tray. Two M-shaped elements are wall-mounted across the top with a third at the back, which gives the fast circulating heat an air fryer needs while keeping the top of the cavity clear. The gain over a basket fryer is quantity: a family portion in one go.'
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 INSERT INTO product_faq (product_id, position, question, answer_md)
-SELECT id, 3, 'Is the URL of this page misspelled?',
-  'The slug reads 07559 with a zero where the model has the letter O. It is wrong and it is the address the page has always had, so it stays: changing it would break every link and search result pointing at it.'
-  FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
-INSERT INTO product_faq (product_id, position, question, answer_md)
-SELECT id, 4, 'What warranty does it carry, and where can I buy it?',
+SELECT id, 3, 'What warranty does it carry, and where can I buy it?',
   'Two years, as a built-in oven under the VATTI agreement, for the original buyer from an authorised dealer; register it at [VATTI eWarranty](/vatti-ewarranty/) at purchase. VATTI Malaysia does not sell online, so find the nearest dealer in the [dealer directory](/store-locations/).'
   FROM product WHERE slug = 'vatti-built-in-air-fryer-oven-07559';
 
