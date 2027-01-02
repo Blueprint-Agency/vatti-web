@@ -523,14 +523,8 @@ function ProductView({ product }: { product: Product }) {
             >
               Dimensions and installation
             </h2>
-            {/* Deliberately not "millimetres": a dishwasher's table carries place
-                settings and a water pressure, and a purifier's carries three
-                boxes. What every one of them has in common is that the figures
-                came off the manufacturer's own drawing. */}
             <p className="mt-3 max-w-[62ch] text-ink-muted">
-              The figures off the {product.model_code} drawing, in full{product.kind === "range hood" && ", with the height from its manual"}. Whether it fits is the
-              question that ends a shortlist, so it is answered here rather than four megabytes
-              into a PDF.
+              Check these sizes against your kitchen before you order.
             </p>
 
             {dimensions.length > 0 && (
@@ -818,9 +812,13 @@ function ProductView({ product }: { product: Product }) {
               </h2>
               <p className="mt-3 max-w-[62ch] text-ink-muted">
                 VATTI Malaysia does not sell online. The {product.model_code} is sold and installed
-                by authorised dealers, who quote their own installed price against the ducting your
-                kitchen needs. Tell us your layout and we will point you to the nearest one that
-                stocks it. Replies within 48 hours.
+                by authorised dealers, who quote their own installed price{" "}
+                {/* Only a hood has ducting to price. */}
+                {product.category_slug === "kitchen-hood-in-malaysia"
+                  ? "against the ducting your kitchen needs"
+                  : "for your kitchen"}
+                . Tell us your layout and we will point you to the nearest one that stocks it.
+                Replies within 48 hours.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
